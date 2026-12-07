@@ -229,3 +229,15 @@ textarea{min-height:140px;resize:vertical}
 .svc p{font-size:14.5px;color:var(--slate);margin-bottom:10px}
 .svc .meta{font-size:13px;color:var(--steel);font-weight:600}
 @media(max-width:900px){.service-list{grid-template-columns:1fr}}
+
+/* Mobile : tableaux larges scrollables, pas de débordement horizontal */
+@media(max-width:900px){
+  table.pricing{display:block;width:100%;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+  .service-hero{padding:44px 0 38px}
+  .hero{padding:52px 0 56px}
+  h1{overflow-wrap:anywhere}
+  .container{padding:0 18px}
+  .btn{width:100%;justify-content:center}
+  .btn-row{flex-direction:column}
+  .mock{display:none}
+}
