@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tableau de bord de production Excel : le modèle en 6 onglets | ProdPilot</title>
+<meta name="description" content="Comment construire un tableau de bord de production Excel utile en 6 onglets : paramètres, saisie, dashboard, Pareto, actions, rapport de quart.">
+<link rel="canonical" href="https://eljayayoub.github.io/prodpilot/tableau-de-bord-production-excel.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tableau de bord de production Excel : le modèle en 6 onglets | ProdPilot">
+<meta property="og:description" content="Comment construire un tableau de bord de production Excel utile en 6 onglets : paramètres, saisie, dashboard, Pareto, actions, rapport de quart.">
+<meta property="og:url" content="https://eljayayoub.github.io/prodpilot/tableau-de-bord-production-excel.html">
+<meta property="og:image" content="https://eljayayoub.github.io/prodpilot/assets/img/og.png">
+<meta property="og:site_name" content="ProdPilot">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"ProdPilot",
+"url":"https://eljayayoub.github.io/prodpilot/","logo":"https://eljayayoub.github.io/prodpilot/assets/img/logo-mark.svg",
+"email":"eljayayoub5@gmail.com","description":"Production management tools and services for manufacturing SMEs.",
+"founder":{"@type":"Person","name":"Ayoub Eljay","jobTitle":"Production Supervisor"},
+"areaServed":["MA","FR","BE","CA","TN","SN"],"knowsLanguage":["fr","ar","en"]}
+</script>
+<script type="application/ld+json">{
+"@context":"https://schema.org","@type":"Article",
+"headline":"Tableau de bord de production Excel : le modèle en 6 onglets","description":"Comment construire un tableau de bord de production Excel utile en 6 onglets : paramètres, saisie, dashboard, Pareto, actions, rapport de quart.",
+"datePublished":"2026-12-07","dateModified":"2026-12-07",
+"author":{"@type":"Person","name":"Ayoub Eljay"},
+"publisher":{"@type":"Organization","name":"ProdPilot","logo":{"@type":"ImageObject","url":"https://eljayayoub.github.io/prodpilot/assets/img/logo-mark.svg"}},
+"mainEntityOfPage":"https://eljayayoub.github.io/prodpilot/blog/tableau-de-bord-production-excel.html"}</script>
+</head>
+<body>
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="ProdPilot">
+      <img src="assets/img/logo-mark.svg" alt="" width="34" height="34">
+      <span>Prod<b>Pilot</b></span>
+    </a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    <ul id="menu"><li><a href="index.html">Accueil</a></li><li><a href="produits.html">Produits</a></li><li><a href="services.html">Services</a></li><li><a href="outil-trs.html">Outil gratuit</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li>
+      <li><a href="en/index.html">EN</a></li>
+      <li><a class="cta" href="commander.html">Commander</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <article class="post">
+      <div class="eyebrow">Article · Pilotage de production</div>
+      <h1>Tableau de bord de production Excel : le modèle en 6 onglets</h1>
+      <div class="meta">Par Ayoub Eljay · 7 décembre 2026 · 5 min de lecture</div>
+      <p class="lead">Un tableau de bord de production n'a pas besoin de trente indicateurs ni d'un logiciel. Six onglets suffisent pour passer de la saisie au plan d'action, sans macro et sans formation de trois jours.</p>
+      
+<h2>Pourquoi six onglets, et pas un seul</h2>
+<p>Un fichier unique où l'on saisit et où l'on calcule au même endroit devient rapidement faux : une ligne supprimée, une formule écrasée, et les totaux ne veulent plus rien dire. Séparer les rôles — données, calculs, restitution — protège le fichier et permet de le partager.</p>
+
+<h2>Onglet 1 — Paramètres</h2>
+<p>Les listes fermées : lignes, équipes, produits avec leur temps de cycle, causes d'arrêt, types de défaut. C'est ce qui alimente les menus déroulants et garantit que tout le monde parle le même langage. Dix causes maximum, sinon le Pareto devient illisible.</p>
+
+<h2>Onglet 2 — Saisie</h2>
+<p>Une ligne par date + ligne + équipe. Les colonnes jaunes sont les seules à remplir : temps d'ouverture, arrêts planifiés, arrêts non planifiés, pièces bonnes, rebuts, cause principale, défaut principal. Les colonnes de calcul (temps requis, temps de marche, disponibilité, performance, qualité, TRS) sont des formules.</p>
+<p>Objectif : moins de deux minutes par quart. Au-delà, la saisie ne sera pas tenue.</p>
+
+<h2>Onglet 3 — Dashboard</h2>
+<p>Une page, quatre chiffres en haut (TRS, disponibilité, performance, qualité), une courbe sur 14 jours, un comparatif des lignes, et les trois pertes principales. Tout se calcule à partir de la saisie : aucune recopie.</p>
+<table>
+  <tr><th>Zone</th><th>Contenu</th></tr>
+  <tr><td>KPI</td><td>TRS, D, P, Q, pièces bonnes, rebut, heures d'arrêt</td></tr>
+  <tr><td>Tendance</td><td>TRS par jour sur 14 jours</td></tr>
+  <tr><td>Comparaison</td><td>TRS par ligne</td></tr>
+  <tr><td>Priorités</td><td>Top 3 des pertes</td></tr>
+</table>
+
+<h2>Onglet 4 — Pareto</h2>
+<p>Deux tableaux : arrêts par cause (en minutes) et défauts par type (en pièces ou en coût). Le pourcentage cumulé montre où s'arrêter : quand la courbe atteint 80 %, les causes suivantes attendront.</p>
+
+<h2>Onglet 5 — Plan d'actions</h2>
+<p>Une action par cause retenue, avec responsable nommé, échéance, gain attendu et résultat constaté. Le statut se colore automatiquement. La règle : cinq actions ouvertes maximum.</p>
+
+<h2>Onglet 6 — Rapport de quart</h2>
+<p>Un format imprimable qui reprend les chiffres du jour et les trois points de passation. C'est le lien entre le tableau de bord et le terrain : ce que le quart suivant doit savoir en arrivant.</p>
+
+<h2>Les trois pièges à éviter</h2>
+<ol>
+<li><strong>Trop de colonnes.</strong> Chaque colonne inutile est une raison d'abandonner la saisie.</li>
+<li><strong>Des formules non protégées.</strong> Une feuille de calcul sans protection finit écrasée. Verrouillez les colonnes calculées.</li>
+<li><strong>Un fichier qui vit sur un seul ordinateur.</strong> Le tableau doit être accessible au chef d'équipe, pas seulement au bureau du directeur.</li>
+</ol>
+
+<h2>Combien de temps pour le construire ?</h2>
+<p>Environ quatre heures pour la structure, puis dix minutes par jour. Le <a href="produits.html#pilotage">Pack Pilotage Production</a> fournit les six onglets déjà construits, avec les formules, les listes et les graphiques — il ne reste qu'à adapter les paramètres à votre atelier.</p>
+
+      <div class="callout" style="margin-top:36px">
+        <p><strong>À emporter.</strong> Cet article décrit la méthode. Si vous voulez l'outil prêt à l'emploi, le <a href="produits.html#pilotage">Pack Pilotage Production</a> contient la feuille de saisie, le dashboard, les Pareto et le plan d'action — 349 MAD / 39 €, licence commerciale incluse.</p>
+      </div>
+      <p><a href="articles.html">← Tous les articles</a> · <a href="outil-trs.html">Calculateur TRS gratuit</a></p>
+    </article>
+  </div>
+</section>
+<footer class="site">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <div class="brand"><img src="assets/img/logo-mark.svg" alt="" width="30" height="30" style="filter:invert(1)"><span>Prod<b>Pilot</b></span></div>
+        <p style="max-width:280px">Des outils de pilotage simples pour les PME industrielles. Mesurer juste, comprendre vite, agir court.</p>
+        <p class="small">Kénitra, Maroc<br><a href="mailto:eljayayoub5@gmail.com">eljayayoub5@gmail.com</a></p>
+      </div>
+      <div><h4>Produits</h4>
+        <a href="produits.html#pilotage">Pack Pilotage Production</a>
+        <a href="produits.html#5s">Pack 5S &amp; Audit</a>
+        <a href="produits.html#documents">12 documents</a>
+        <a href="produits.html#ebook">Guide PDF</a>
+      </div>
+      <div><h4>Services</h4>
+        <a href="service-production-kpi-dashboard.html">Tableau de bord KPI</a>
+        <a href="service-oee-trs-dashboard.html">OEE / TRS</a>
+        <a href="service-excel-reporting-automation.html">Automatisation Excel</a>
+        <a href="service-downtime-tracking.html">Suivi des arrêts</a>
+        <a href="outil-trs.html">Calculateur TRS</a>
+      </div>
+      <div><h4>Informations</h4>
+        <a href="a-propos.html">À propos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="commander.html">Commander</a>
+        <a href="paiement.html">Paiement</a>
+        <a href="contact.html">Contact</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 ProdPilot. Tous droits réservés.</span>
+      <span>Fait à Kénitra, Maroc. Paiement par virement bancaire.</span>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('details.faq').forEach(function(d){
+  d.addEventListener('toggle', function(){
+    if(d.open){ document.querySelectorAll('details.faq[open]').forEach(function(o){ if(o!==d) o.open=false; }); }
+  });
+});
+</script>
+</body>
+</html>

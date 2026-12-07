@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order — ProdPilot</title>
+<meta name="description" content="Order a ProdPilot dashboard, audit or pack: request form, bank transfer details and delivery steps.">
+<link rel="canonical" href="https://eljayayoub.github.io/prodpilot/en/order.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Order — ProdPilot">
+<meta property="og:description" content="Order a ProdPilot dashboard, audit or pack: request form, bank transfer details and delivery steps.">
+<meta property="og:url" content="https://eljayayoub.github.io/prodpilot/en/order.html">
+<meta property="og:image" content="https://eljayayoub.github.io/prodpilot/assets/img/og.png">
+<meta property="og:site_name" content="ProdPilot">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"ProdPilot",
+"url":"https://eljayayoub.github.io/prodpilot/","logo":"https://eljayayoub.github.io/prodpilot/assets/img/logo-mark.svg",
+"email":"eljayayoub5@gmail.com","description":"Production management tools and services for manufacturing SMEs.",
+"founder":{"@type":"Person","name":"Ayoub Eljay","jobTitle":"Production Supervisor"},
+"areaServed":["MA","FR","BE","CA","TN","SN"],"knowsLanguage":["fr","ar","en"]}
+</script>
+<script src="../assets/js/order.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="ProdPilot">
+      <img src="../assets/img/logo-mark.svg" alt="" width="34" height="34">
+      <span>Prod<b>Pilot</b></span>
+    </a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    <ul id="menu"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li>
+      <li><a href="../index.html">FR</a></li>
+      <li><a class="cta" href="order.html">Get a quote</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="service-hero"><div class="container">
+  <div class="eyebrow">Order</div><h1>Order a service.</h1>
+  <p class="lead" style="max-width:800px">Describe your need. You receive an order number and bank details, then the files or the schedule once the payment is verified.</p>
+</div></section>
+<section class="section"><div class="container grid-2" style="align-items:start">
+  <div class="card"><h3>Your request</h3>
+    <form class="contact order-form" id="order-form">
+      <div class="quote-grid">
+        <div><label>Full name *</label><input name="nom" required></div>
+        <div><label>Company</label><input name="entreprise"></div>
+        <div><label>Email *</label><input type="email" name="email" required></div>
+        <div><label>Phone (optional)</label><input name="telephone"></div>
+        <div class="full"><label>Service or product *</label><select name="prestation" id="prestation" required><option value="Production KPI Dashboard" data-price="190">Production KPI Dashboard — €190</option><option value="OEE / TRS Dashboard" data-price="290">OEE / TRS Dashboard — €290</option><option value="Production Reporting Automation" data-price="140">Production Reporting Automation — €140</option><option value="Downtime Tracking System" data-price="190">Downtime Tracking System — €190</option><option value="FTQ &amp; PPM System" data-price="150">FTQ &amp; PPM System — €150</option><option value="5S Audit Templates" data-price="100">5S Audit Templates — €100</option><option value="Production Planning &amp; Tracking Tools" data-price="150">Production Planning &amp; Tracking Tools — €150</option><option value="Python Production Management Tools" data-price="330">Python Production Management Tools — €330</option><option value="Data diagnosis" data-price="99">Data diagnosis — €99</option><option value="Other" data-price="">Other (quote)</option></select></div>
+        <div><label>Amount (EUR) *</label><input name="montant" id="montant" required inputmode="numeric"></div>
+        <div><label>Working language</label><select name="langue"><option>English</option><option>French</option><option>Arabic</option></select></div>
+        <div class="full"><label>Target deadline</label><input name="delai"></div>
+        <div class="full"><label>Context and need *</label><textarea name="besoin" required></textarea></div>
+      </div>
+      <button class="btn btn-primary" type="submit">Send my request</button>
+      <p class="form-note small muted">This opens your email client with a pre-filled message. No data is sent to a server.</p>
+    </form>
+  </div>
+  <div><div class="card" style="background:var(--sand);border:0"><h3>Payment</h3>
+    <p class="small">Bank transfer only. Full details (IBAN, RIB, SWIFT) are sent by email once your order is created, with the reference to use.</p>
+    <table class="pricing" style="box-shadow:none;font-size:13.5px;margin-top:12px"><tr><td style="white-space:nowrap"><strong>Beneficiary</strong></td><td>MONSIEUR AYOUB ELJAY</td></tr><tr><td style="white-space:nowrap"><strong>Bank</strong></td><td>CIH Bank</td></tr></table>
+    <p class="small muted" style="margin-top:12px">Payment is confirmed only after the credit is verified.</p>
+  </div>
+  <div class="card" style="margin-top:20px"><h3>After sending</h3>
+    <ol class="small"><li>You receive an acknowledgement with a PP-… number.</li><li>You transfer the amount with that reference.</li><li>You email the transfer receipt.</li><li>We verify the credit, then deliver.</li></ol>
+    <p class="small" style="margin-top:12px"><a href="payment.html">Full payment page →</a></p>
+  </div></div>
+</div></section>
+
+<footer class="site">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <div class="brand"><img src="../assets/img/logo-mark.svg" alt="" width="30" height="30" style="filter:invert(1)"><span>Prod<b>Pilot</b></span></div>
+        <p style="max-width:280px">Simple production management tools for manufacturing SMEs. Measure right, understand fast, act short.</p>
+        <p class="small">Kénitra, Maroc<br><a href="mailto:eljayayoub5@gmail.com">eljayayoub5@gmail.com</a></p>
+      </div>
+      <div><h4>Products</h4>
+        <a href="../produits.html#pilotage">Pack Pilotage Production</a>
+        <a href="../produits.html#5s">Pack 5S &amp; Audit</a>
+        <a href="../produits.html#documents">12 documents</a>
+        <a href="../produits.html#ebook">Guide PDF</a>
+      </div>
+      <div><h4>Services</h4>
+        <a href="../service-production-kpi-dashboard.html">Tableau de bord KPI</a>
+        <a href="../service-oee-trs-dashboard.html">OEE / TRS</a>
+        <a href="../service-excel-reporting-automation.html">Automatisation Excel</a>
+        <a href="../service-downtime-tracking.html">Suivi des arrêts</a>
+        <a href="../outil-trs.html">Calculateur TRS</a>
+      </div>
+      <div><h4>Information</h4>
+        <a href="../a-propos.html">À propos</a>
+        <a href="../faq.html">FAQ</a>
+        <a href="../commander.html">Commander</a>
+        <a href="../paiement.html">Paiement</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../mentions-legales.html">Mentions légales</a>
+        <a href="../confidentialite.html">Confidentialité</a>
+        <a href="../cgv.html">CGV</a>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 ProdPilot. All rights reserved.</span>
+      <span>Fait à Kénitra, Maroc. Paiement par virement bancaire.</span>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('details.faq').forEach(function(d){
+  d.addEventListener('toggle', function(){
+    if(d.open){ document.querySelectorAll('details.faq[open]').forEach(function(o){ if(o!==d) o.open=false; }); }
+  });
+});
+</script>
+</body>
+</html>

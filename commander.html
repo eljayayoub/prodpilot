@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commander — ProdPilot</title>
+<meta name="description" content="Commander un tableau de bord, un audit ou un pack ProdPilot : formulaire, coordonnées de virement et étapes de livraison.">
+<link rel="canonical" href="https://eljayayoub.github.io/prodpilot/commander.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Commander — ProdPilot">
+<meta property="og:description" content="Commander un tableau de bord, un audit ou un pack ProdPilot : formulaire, coordonnées de virement et étapes de livraison.">
+<meta property="og:url" content="https://eljayayoub.github.io/prodpilot/commander.html">
+<meta property="og:image" content="https://eljayayoub.github.io/prodpilot/assets/img/og.png">
+<meta property="og:site_name" content="ProdPilot">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"ProdPilot",
+"url":"https://eljayayoub.github.io/prodpilot/","logo":"https://eljayayoub.github.io/prodpilot/assets/img/logo-mark.svg",
+"email":"eljayayoub5@gmail.com","description":"Production management tools and services for manufacturing SMEs.",
+"founder":{"@type":"Person","name":"Ayoub Eljay","jobTitle":"Production Supervisor"},
+"areaServed":["MA","FR","BE","CA","TN","SN"],"knowsLanguage":["fr","ar","en"]}
+</script>
+<script src="assets/js/order.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="ProdPilot">
+      <img src="assets/img/logo-mark.svg" alt="" width="34" height="34">
+      <span>Prod<b>Pilot</b></span>
+    </a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    <ul id="menu"><li><a href="index.html">Accueil</a></li><li><a href="produits.html">Produits</a></li><li><a href="services.html">Services</a></li><li><a href="outil-trs.html">Outil gratuit</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li>
+      <li><a href="en/index.html">EN</a></li>
+      <li><a class="cta" href="commander.html">Commander</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="service-hero">
+  <div class="container">
+    <div class="eyebrow">Commande</div>
+    <h1>Commander une prestation.</h1>
+    <p class="lead" style="max-width:800px">Décrivez votre besoin. Vous recevez un numéro de commande et les coordonnées de virement, puis les fichiers ou le planning après vérification du paiement.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid-2" style="align-items:start">
+    <div class="card">
+      <h3>Votre demande</h3>
+      <form class="contact order-form" id="order-form">
+        <div class="quote-grid">
+          <div><label>Nom et prénom *</label><input name="nom" required></div>
+          <div><label>Entreprise</label><input name="entreprise"></div>
+          <div><label>Email *</label><input type="email" name="email" required></div>
+          <div><label>Téléphone (optionnel)</label><input name="telephone"></div>
+          <div class="full"><label>Prestation ou produit *</label><select name="prestation" id="prestation" required><option value="Tableau de bord KPI de production" data-price="1900">Tableau de bord KPI de production — 1 900 MAD</option><option value="Tableau de bord OEE / TRS" data-price="2500">Tableau de bord OEE / TRS — 2 500 MAD</option><option value="Automatisation des rapports de production" data-price="1200">Automatisation des rapports de production — 1 200 MAD</option><option value="Système de suivi des arrêts" data-price="1900">Système de suivi des arrêts — 1 900 MAD</option><option value="Système FTQ et PPM" data-price="1500">Système FTQ et PPM — 1 500 MAD</option><option value="Modèles d&#x27;audit 5S" data-price="900">Modèles d&#x27;audit 5S — 900 MAD</option><option value="Outils de planification et suivi de production" data-price="1500">Outils de planification et suivi de production — 1 500 MAD</option><option value="Outils de gestion de production en Python" data-price="2900">Outils de gestion de production en Python — 2 900 MAD</option><option value="Pack Pilotage Production" data-price="349">Pack Pilotage Production — 349 MAD</option><option value="Pack 5S &amp; Audit atelier" data-price="199">Pack 5S &amp; Audit atelier — 199 MAD</option><option value="12 documents de production" data-price="249">12 documents de production — 249 MAD</option><option value="Piloter la production d&#x27;une PME" data-price="149">Piloter la production d&#x27;une PME — 149 MAD</option><option value="Diagnostic données" data-price="990">Diagnostic données — 990 MAD</option><option value="Autre besoin" data-price="">Autre besoin (sur devis)</option></select></div>
+          <div><label>Montant (MAD) *</label><input name="montant" id="montant" required inputmode="numeric"></div>
+          <div><label>Langue de travail</label><select name="langue"><option>Français</option><option>Anglais</option><option>Arabe</option></select></div>
+          <div class="full"><label>Délai souhaité</label><input name="delai" placeholder="ex. avant fin janvier"></div>
+          <div class="full"><label>Contexte et besoin *</label><textarea name="besoin" required placeholder="Votre atelier, le problème actuel, ce que vous attendez."></textarea></div>
+        </div>
+        <button class="btn btn-primary" type="submit">Envoyer ma demande</button>
+        <p class="form-note small muted">Le formulaire ouvre votre messagerie avec un email pré-rempli. Aucune donnée n'est envoyée à un serveur. Vous pouvez aussi écrire directement à eljayayoub5@gmail.com.</p>
+      </form>
+    </div>
+    <div>
+      <div class="card" style="background:var(--sand);border:0">
+        <h3>Paiement</h3>
+        <p class="small">Virement bancaire uniquement. Les coordonnées complètes (IBAN, RIB, SWIFT) sont envoyées par email après création de votre commande, avec la référence à indiquer.</p>
+        <table class="pricing" style="box-shadow:none;font-size:13.5px;margin-top:12px">
+          <tr><td style="white-space:nowrap"><strong>Bénéficiaire</strong></td><td>MONSIEUR AYOUB ELJAY</td></tr><tr><td style="white-space:nowrap"><strong>Banque</strong></td><td>CIH Bank</td></tr>
+        </table>
+        <p class="small muted" style="margin-top:12px">Le paiement n'est confirmé qu'après vérification du crédit sur le compte.</p>
+      </div>
+      <div class="card" style="margin-top:20px">
+        <h3>Après l'envoi</h3>
+        <ol class="small" style="margin-top:10px">
+          <li>Vous recevez un accusé de réception avec un numéro PP-…</li>
+          <li>Vous effectuez le virement avec ce numéro en référence.</li>
+          <li>Vous envoyez l'avis de virement à eljayayoub5@gmail.com.</li>
+          <li>Nous vérifions le crédit, puis nous livrons.</li>
+        </ol>
+        <p class="small" style="margin-top:12px"><a href="paiement.html">Voir la page paiement complète →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section sand">
+  <div class="container narrow">
+    <h2>Avant de commander</h2>
+    <details class="faq"><summary>Quel montant dois-je indiquer ?</summary><p>Le prix affiché sur la page de la prestation. Pour un besoin sur mesure, indiquez « sur devis » et décrivez le besoin : nous revenons vers vous avec un prix fixe.</p></details>
+    <details class="faq"><summary>Puis-je commander sans numéro de commande ?</summary><p>Oui. Envoyez votre demande : nous créons le numéro et vous le communiquons. Si vous avez déjà payé, indiquez le nom de votre entreprise en référence et joignez le reçu.</p></details>
+    <details class="faq"><summary>Les fichiers sont-ils envoyés automatiquement ?</summary><p>Non. La livraison est manuelle après vérification du paiement, par email. Aucun lien public ne donne accès aux fichiers payants.</p></details>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <div class="brand"><img src="assets/img/logo-mark.svg" alt="" width="30" height="30" style="filter:invert(1)"><span>Prod<b>Pilot</b></span></div>
+        <p style="max-width:280px">Des outils de pilotage simples pour les PME industrielles. Mesurer juste, comprendre vite, agir court.</p>
+        <p class="small">Kénitra, Maroc<br><a href="mailto:eljayayoub5@gmail.com">eljayayoub5@gmail.com</a></p>
+      </div>
+      <div><h4>Produits</h4>
+        <a href="produits.html#pilotage">Pack Pilotage Production</a>
+        <a href="produits.html#5s">Pack 5S &amp; Audit</a>
+        <a href="produits.html#documents">12 documents</a>
+        <a href="produits.html#ebook">Guide PDF</a>
+      </div>
+      <div><h4>Services</h4>
+        <a href="service-production-kpi-dashboard.html">Tableau de bord KPI</a>
+        <a href="service-oee-trs-dashboard.html">OEE / TRS</a>
+        <a href="service-excel-reporting-automation.html">Automatisation Excel</a>
+        <a href="service-downtime-tracking.html">Suivi des arrêts</a>
+        <a href="outil-trs.html">Calculateur TRS</a>
+      </div>
+      <div><h4>Informations</h4>
+        <a href="a-propos.html">À propos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="commander.html">Commander</a>
+        <a href="paiement.html">Paiement</a>
+        <a href="contact.html">Contact</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 ProdPilot. Tous droits réservés.</span>
+      <span>Fait à Kénitra, Maroc. Paiement par virement bancaire.</span>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('details.faq').forEach(function(d){
+  d.addEventListener('toggle', function(){
+    if(d.open){ document.querySelectorAll('details.faq[open]').forEach(function(o){ if(o!==d) o.open=false; }); }
+  });
+});
+</script>
+</body>
+</html>

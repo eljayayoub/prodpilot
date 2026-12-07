@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculateur TRS / OEE gratuit — calculez votre taux de rendement | ProdPilot</title>
+<meta name="description" content="Calculez votre TRS (OEE) en ligne : disponibilité, performance, qualité, pertes en minutes. Gratuit, sans inscription, aucune donnée envoyée.">
+<link rel="canonical" href="https://eljayayoub.github.io/prodpilot/outil-trs.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculateur TRS / OEE gratuit — calculez votre taux de rendement | ProdPilot">
+<meta property="og:description" content="Calculez votre TRS (OEE) en ligne : disponibilité, performance, qualité, pertes en minutes. Gratuit, sans inscription, aucune donnée envoyée.">
+<meta property="og:url" content="https://eljayayoub.github.io/prodpilot/outil-trs.html">
+<meta property="og:image" content="https://eljayayoub.github.io/prodpilot/assets/img/og.png">
+<meta property="og:site_name" content="ProdPilot">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"ProdPilot",
+"url":"https://eljayayoub.github.io/prodpilot/","logo":"https://eljayayoub.github.io/prodpilot/assets/img/logo-mark.svg",
+"email":"eljayayoub5@gmail.com","description":"Production management tools and services for manufacturing SMEs.",
+"founder":{"@type":"Person","name":"Ayoub Eljay","jobTitle":"Production Supervisor"},
+"areaServed":["MA","FR","BE","CA","TN","SN"],"knowsLanguage":["fr","ar","en"]}
+</script>
+<script src="assets/js/trs.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="ProdPilot">
+      <img src="assets/img/logo-mark.svg" alt="" width="34" height="34">
+      <span>Prod<b>Pilot</b></span>
+    </a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    <ul id="menu"><li><a href="index.html">Accueil</a></li><li><a href="produits.html">Produits</a></li><li><a href="services.html">Services</a></li><li><a href="outil-trs.html">Outil gratuit</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li>
+      <li><a href="en/index.html">EN</a></li>
+      <li><a class="cta" href="commander.html">Commander</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="section" style="padding-bottom:20px">
+  <div class="container">
+    <div class="narrow">
+      <div class="eyebrow">Outil gratuit · aucune inscription</div>
+      <h1 style="font-size:clamp(30px,4vw,46px)">Calculez votre TRS.</h1>
+      <p class="lead">Entrez les chiffres de votre dernier quart. Le calcul se fait dans votre navigateur : aucune donnée n'est envoyée, aucun cookie de mesure n'est posé.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:10px">
+  <div class="container tool">
+    <div>
+      <h2 style="font-size:22px;margin-bottom:18px">Vos données du quart</h2>
+      <div class="fields">
+        <div><label for="open">Temps d'ouverture (min)</label><input id="open" type="number" value="480" min="0" step="1"></div>
+        <div><label for="planned">Arrêts planifiés (min)</label><input id="planned" type="number" value="30" min="0" step="1"></div>
+        <div><label for="unplanned">Arrêts non planifiés (min)</label><input id="unplanned" type="number" value="45" min="0" step="1"></div>
+        <div><label for="cycle">Temps de cycle (min/pièce)</label><input id="cycle" type="number" value="2" min="0" step="0.01"></div>
+        <div><label for="good">Pièces bonnes</label><input id="good" type="number" value="170" min="0" step="1"></div>
+        <div><label for="scrap">Pièces rebutées</label><input id="scrap" type="number" value="10" min="0" step="1"></div>
+      </div>
+      <p class="note" style="margin-top:16px">Même convention que dans les packs ProdPilot : les arrêts planifiés sont ceux décidés à l'avance (maintenance préventive, pauses, réunions). Tout le reste est non planifié.</p>
+    </div>
+    <div class="result">
+      <div class="lbl">TRS / OEE</div>
+      <div class="big" id="oee">75,6 %</div>
+      <div class="bar"><i id="bar" style="width:75.6%"></i></div>
+      <div class="three">
+        <div><b id="d">90,0 %</b><span>Disponibilité</span></div>
+        <div><b id="p">88,9 %</b><span>Performance</span></div>
+        <div><b id="q">94,4 %</b><span>Qualité</span></div>
+      </div>
+      <div class="verdict" id="verdict">TRS de 75,6 % : niveau correct. Le facteur le plus faible est la performance (88,9 %) — c'est là que se trouve le gain le plus rapide.</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px;font-size:12px;color:#9FB2C2">
+        <div>Arrêts<br><b style="color:#fff;font-size:15px" id="loss-stop">45 min</b></div>
+        <div>Perte vitesse<br><b style="color:#fff;font-size:15px" id="loss-perf">45 min</b></div>
+        <div>Perte qualité<br><b style="color:#fff;font-size:15px" id="loss-qual">20 min</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section sand" style="padding:56px 0">
+  <div class="container grid-3">
+    <div><h3 style="font-size:17px">Ce que calcule l'outil</h3><p class="small">Disponibilité = temps de marche ÷ temps requis. Performance = pièces produites ÷ production théorique. Qualité = pièces bonnes ÷ pièces produites. TRS = D × P × Q.</p></div>
+    <div><h3 style="font-size:17px">Comment lire le résultat</h3><p class="small">Au-dessus de 85 % : niveau mature. Entre 70 et 85 % : correct, cherchez le facteur le plus faible. En dessous de 70 % : traitez d'abord la disponibilité, puis la qualité, puis la vitesse.</p></div>
+    <div><h3 style="font-size:17px">Ce que l'outil ne fait pas</h3><p class="small">Il ne remplace pas un suivi quotidien. Un TRS calculé une fois ne dit rien : c'est la tendance sur 10 à 20 jours qui indique où agir. Le pack Pilotage Production le calcule automatiquement.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid-2" style="align-items:center">
+    <div>
+      <div class="eyebrow">Aller plus loin</div>
+      <h2>Du calcul isolé au pilotage quotidien.</h2>
+      <p>Le calculateur vous donne une photo. Le <strong>Pack Pilotage Production</strong> vous donne le film : saisie journalière, dashboard 14 jours, Pareto des arrêts et des défauts, plan d'action et rapport de quart.</p>
+      <ul>
+        <li>8 feuilles Excel, aucune macro</li>
+        <li>Listes déroulantes et calculs automatiques</li>
+        <li>Compatible Excel, LibreOffice, Google Sheets</li>
+        <li>Licence commerciale incluse</li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="produits.html#pilotage">Voir le pack — 349 MAD</a>
+        <a class="btn btn-ghost" href="assets/downloads/ProdPilot_Extrait_gratuit.pdf" download>Télécharger l'extrait du guide</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Exemple de lecture</h3>
+      <p>Avec 480 min d'ouverture, 30 min d'arrêts planifiés et 45 min d'arrêts non planifiés :</p>
+      <table class="pricing" style="font-size:14px">
+        <tr><td>Temps requis</td><td class="num">450 min</td></tr>
+        <tr><td>Temps de marche</td><td class="num">405 min</td></tr>
+        <tr><td>Production théorique</td><td class="num">202,5 pièces</td></tr>
+        <tr><td>TRS</td><td class="num">75,6 %</td></tr>
+      </table>
+      <p class="note">La perte de performance (45 min) correspond à des micro-arrêts ou à une vitesse réelle inférieure au standard. C'est souvent le gisement le plus facile à récupérer.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <div class="brand"><img src="assets/img/logo-mark.svg" alt="" width="30" height="30" style="filter:invert(1)"><span>Prod<b>Pilot</b></span></div>
+        <p style="max-width:280px">Des outils de pilotage simples pour les PME industrielles. Mesurer juste, comprendre vite, agir court.</p>
+        <p class="small">Kénitra, Maroc<br><a href="mailto:eljayayoub5@gmail.com">eljayayoub5@gmail.com</a></p>
+      </div>
+      <div><h4>Produits</h4>
+        <a href="produits.html#pilotage">Pack Pilotage Production</a>
+        <a href="produits.html#5s">Pack 5S &amp; Audit</a>
+        <a href="produits.html#documents">12 documents</a>
+        <a href="produits.html#ebook">Guide PDF</a>
+      </div>
+      <div><h4>Services</h4>
+        <a href="service-production-kpi-dashboard.html">Tableau de bord KPI</a>
+        <a href="service-oee-trs-dashboard.html">OEE / TRS</a>
+        <a href="service-excel-reporting-automation.html">Automatisation Excel</a>
+        <a href="service-downtime-tracking.html">Suivi des arrêts</a>
+        <a href="outil-trs.html">Calculateur TRS</a>
+      </div>
+      <div><h4>Informations</h4>
+        <a href="a-propos.html">À propos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="commander.html">Commander</a>
+        <a href="paiement.html">Paiement</a>
+        <a href="contact.html">Contact</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 ProdPilot. Tous droits réservés.</span>
+      <span>Fait à Kénitra, Maroc. Paiement par virement bancaire.</span>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('details.faq').forEach(function(d){
+  d.addEventListener('toggle', function(){
+    if(d.open){ document.querySelectorAll('details.faq[open]').forEach(function(o){ if(o!==d) o.open=false; }); }
+  });
+});
+</script>
+</body>
+</html>

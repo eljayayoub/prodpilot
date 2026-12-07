@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outils de gestion de production en Python — service ProdPilot</title>
+<meta name="description" content="Consolidation de fichiers, nettoyage de données, génération de rapports : ce qu&#x27;Excel ne fait pas sans erreur.">
+<link rel="canonical" href="https://eljayayoub.github.io/prodpilot/service-python-production-tools.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Outils de gestion de production en Python — service ProdPilot">
+<meta property="og:description" content="Consolidation de fichiers, nettoyage de données, génération de rapports : ce qu&#x27;Excel ne fait pas sans erreur.">
+<meta property="og:url" content="https://eljayayoub.github.io/prodpilot/service-python-production-tools.html">
+<meta property="og:image" content="https://eljayayoub.github.io/prodpilot/assets/img/og.png">
+<meta property="og:site_name" content="ProdPilot">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"ProdPilot",
+"url":"https://eljayayoub.github.io/prodpilot/","logo":"https://eljayayoub.github.io/prodpilot/assets/img/logo-mark.svg",
+"email":"eljayayoub5@gmail.com","description":"Production management tools and services for manufacturing SMEs.",
+"founder":{"@type":"Person","name":"Ayoub Eljay","jobTitle":"Production Supervisor"},
+"areaServed":["MA","FR","BE","CA","TN","SN"],"knowsLanguage":["fr","ar","en"]}
+</script>
+<script src="assets/js/quote.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="ProdPilot">
+      <img src="assets/img/logo-mark.svg" alt="" width="34" height="34">
+      <span>Prod<b>Pilot</b></span>
+    </a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    <ul id="menu"><li><a href="index.html">Accueil</a></li><li><a href="produits.html">Produits</a></li><li><a href="services.html">Services</a></li><li><a href="outil-trs.html">Outil gratuit</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li>
+      <li><a href="en/index.html">EN</a></li>
+      <li><a class="cta" href="commander.html">Commander</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="service-hero">
+  <div class="container">
+    <div class="eyebrow">Service · ProdPilot</div>
+    <h1>Outils de gestion de production en Python</h1>
+    <p class="lead" style="max-width:760px">Consolidation de fichiers, nettoyage de données, génération de rapports : ce qu'Excel ne fait pas sans erreur.</p>
+    <div class="chip-row"><span>à partir de 2 900 MAD / 330 €</span><span>7 à 10 jours ouvrés</span><span>Python 3, pandas, openpyxl, reportlab</span><span>Automatisation sur mesure</span></div>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="commander.html?item=Outils%20de%20gestion%20de%20production%20en%20Python&price=2900">Commander</a>
+      <a class="btn btn-ghost" href="#devis">Demander un devis</a>
+      <a class="btn btn-ghost" href="produits.html#pilotage">Voir un exemple de livrable</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid-2" style="align-items:center">
+    <div>
+      <h2>Le problème</h2>
+      <p>Vous recevez des exports de plusieurs machines ou sites, dans des formats différents. La consolidation prend une journée et ne supporte pas l'erreur.</p><p>Les rapports récurrents sont refaits à la main, alors qu'un script les produirait en dix secondes, de façon identique chaque fois.</p>
+      <div class="callout" style="margin-top:22px"><p><strong>Résultat attendu :</strong> Consolidation de fichiers, nettoyage de données, génération de rapports : ce qu'Excel ne fait pas sans erreur.</p></div>
+    </div>
+    <figure style="margin:0">
+      <img src="assets/img/preview-dashboard.png" alt="Outils de gestion de production en Python — aperçu" style="border:1px solid var(--line);border-radius:14px" loading="lazy" width="1200" height="800">
+      <figcaption class="small muted" style="margin-top:10px">Aperçu du modèle fourni, avec des données d'exemple — pas un résultat client.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section sand">
+  <div class="container">
+    <div class="narrow"><h2>Ce que vous obtenez</h2></div>
+    <div class="grid-2" style="margin-top:28px">
+      <div class="card"><h3 style="font-size:16px">Scripts Python documentés (open source, sans licence payante)</h3></div><div class="card"><h3 style="font-size:16px">Consolidation et nettoyage des exports (CSV, Excel, texte)</h3></div><div class="card"><h3 style="font-size:16px">Génération automatique des rapports Excel ou PDF</h3></div><div class="card"><h3 style="font-size:16px">Planification locale (cron / tâche planifiée)</h3></div><div class="card"><h3 style="font-size:16px">Guide d'installation et de dépannage</h3></div><div class="card"><h3 style="font-size:16px">Formation de 90 minutes + 30 jours de support</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="narrow"><h2>Déroulé</h2></div>
+    <div class="steps" style="margin-top:32px">
+      <div class="step"><h3>1. Spécification</h3><p>Formats d'entrée, règles de calcul, sorties attendues.</p></div><div class="step"><h3>2. Développement</h3><p>Scripts testés sur vos fichiers réels, avec journal d'erreurs.</p></div><div class="step"><h3>3. Recette</h3><p>Comparaison avec vos résultats manuels sur 3 périodes.</p></div><div class="step"><h3>4. Transfert</h3><p>Installation, formation, documentation.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section sand" id="tarif">
+  <div class="container grid-2">
+    <div>
+      <h2>Tarif et conditions</h2>
+      <p style="font-size:34px;font-weight:700;margin:10px 0 4px">2 900 MAD / 330 €</p>
+      <p class="muted">7 à 10 jours ouvrés</p>
+      <ul style="margin-top:18px"><li>Paiement : 50 % à la commande, 50 % à la livraison.</li>
+<li>2 allers-retours de correction inclus ; au-delà, 300 MAD / heure.</li>
+<li>Données traitées de manière confidentielle, accord de confidentialité sur demande.</li>
+<li>Livraison à distance (visioconférence + email), ou sur site au Maroc en option.</li>
+<li>15 jours de corrections après livraison, puis support sur devis.</li></ul>
+    </div>
+    <div class="card">
+      <h3>Ce qui n'est pas inclus</h3>
+      <p class="small">La mise en œuvre des actions correctives, la formation sur site complète, le développement de logiciels sur mesure et l'audit de certification. Ces prestations font l'objet d'un devis séparé.</p>
+      <p class="small" style="margin-top:14px">Déplacement sur site : Kénitra inclus. Casablanca, Rabat, Tanger : transport au coût réel, sans marge.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="devis">
+  <div class="container grid-2" style="align-items:start">
+    <div>
+      <h2>Questions fréquentes</h2>
+      <details class="faq"><summary>Faut-il installer Python sur nos machines ?</summary><p>Oui, Python est gratuit. Je peux fournir un exécutable autonome si l'installation est verrouillée.</p></details><details class="faq"><summary>Le code nous appartient-il ?</summary><p>Oui, le code livré vous appartient, avec la documentation.</p></details><details class="faq"><summary>Et si nos formats changent ?</summary><p>Le script journalise les erreurs et le guide explique comment adapter une colonne. Les évolutions se font sur devis.</p></details>
+      <p class="small muted" style="margin-top:20px"><a href="services.html">← Tous les services</a></p>
+    </div>
+    <div class="card">
+      <h3>Demander un devis</h3>
+      <p class="small muted" style="margin-bottom:16px">Décrivez le problème en trois lignes. Je réponds sous 48 h ouvrées avec une proposition claire : ce qui est inclus, le prix, le délai.</p>
+      <form class="contact quote-form" data-service="Outils de gestion de production en Python">
+  <div class="quote-grid">
+    <div><label>Nom et prénom *</label><input name="nom" required></div>
+    <div><label>Entreprise *</label><input name="entreprise" required></div>
+    <div><label>Fonction</label><input name="fonction"></div>
+    <div><label>Email *</label><input type="email" name="email" required></div>
+    <div><label>Taille de l'atelier</label><input name="taille" placeholder="ex. 45 personnes, 3 lignes"></div>
+    <div><label>Données disponibles</label>
+      <select name="donnees">
+        <option>Oui, 5 à 10 jours de données</option>
+        <option>Oui, mais incomplètes</option>
+        <option>Pas encore de suivi</option>
+      </select></div>
+    <div class="full"><label>Délai souhaité</label><input name="delai" placeholder="ex. avant fin janvier"></div>
+    <div class="full"><label>Contexte et besoin *</label><textarea name="besoin" required placeholder="Décrivez votre atelier, le problème actuel et ce que vous attendez."></textarea></div>
+  </div>
+  <button class="btn btn-primary" type="submit">Envoyer la demande de devis</button>
+  <p class="form-note small muted">Le formulaire ouvre votre logiciel de messagerie avec un email pré-rempli. Aucune donnée n'est envoyée à un serveur.</p>
+</form>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <div class="brand"><img src="assets/img/logo-mark.svg" alt="" width="30" height="30" style="filter:invert(1)"><span>Prod<b>Pilot</b></span></div>
+        <p style="max-width:280px">Des outils de pilotage simples pour les PME industrielles. Mesurer juste, comprendre vite, agir court.</p>
+        <p class="small">Kénitra, Maroc<br><a href="mailto:eljayayoub5@gmail.com">eljayayoub5@gmail.com</a></p>
+      </div>
+      <div><h4>Produits</h4>
+        <a href="produits.html#pilotage">Pack Pilotage Production</a>
+        <a href="produits.html#5s">Pack 5S &amp; Audit</a>
+        <a href="produits.html#documents">12 documents</a>
+        <a href="produits.html#ebook">Guide PDF</a>
+      </div>
+      <div><h4>Services</h4>
+        <a href="service-production-kpi-dashboard.html">Tableau de bord KPI</a>
+        <a href="service-oee-trs-dashboard.html">OEE / TRS</a>
+        <a href="service-excel-reporting-automation.html">Automatisation Excel</a>
+        <a href="service-downtime-tracking.html">Suivi des arrêts</a>
+        <a href="outil-trs.html">Calculateur TRS</a>
+      </div>
+      <div><h4>Informations</h4>
+        <a href="a-propos.html">À propos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="commander.html">Commander</a>
+        <a href="paiement.html">Paiement</a>
+        <a href="contact.html">Contact</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 ProdPilot. Tous droits réservés.</span>
+      <span>Fait à Kénitra, Maroc. Paiement par virement bancaire.</span>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('details.faq').forEach(function(d){
+  d.addEventListener('toggle', function(){
+    if(d.open){ document.querySelectorAll('details.faq[open]').forEach(function(o){ if(o!==d) o.open=false; }); }
+  });
+});
+</script>
+</body>
+</html>

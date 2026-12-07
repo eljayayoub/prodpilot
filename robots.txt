@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eljayayoub.github.io/prodpilot/sitemap.xml

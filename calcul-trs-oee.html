@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculer le TRS (OEE) : formule, exemple chiffré et 5 erreurs | ProdPilot</title>
+<meta name="description" content="Formule complète du TRS (OEE), exemple de calcul pas à pas, différence entre TRS et OEE, et les cinq erreurs qui faussent le résultat.">
+<link rel="canonical" href="https://eljayayoub.github.io/prodpilot/calcul-trs-oee.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculer le TRS (OEE) : formule, exemple chiffré et 5 erreurs | ProdPilot">
+<meta property="og:description" content="Formule complète du TRS (OEE), exemple de calcul pas à pas, différence entre TRS et OEE, et les cinq erreurs qui faussent le résultat.">
+<meta property="og:url" content="https://eljayayoub.github.io/prodpilot/calcul-trs-oee.html">
+<meta property="og:image" content="https://eljayayoub.github.io/prodpilot/assets/img/og.png">
+<meta property="og:site_name" content="ProdPilot">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"ProdPilot",
+"url":"https://eljayayoub.github.io/prodpilot/","logo":"https://eljayayoub.github.io/prodpilot/assets/img/logo-mark.svg",
+"email":"eljayayoub5@gmail.com","description":"Production management tools and services for manufacturing SMEs.",
+"founder":{"@type":"Person","name":"Ayoub Eljay","jobTitle":"Production Supervisor"},
+"areaServed":["MA","FR","BE","CA","TN","SN"],"knowsLanguage":["fr","ar","en"]}
+</script>
+<script type="application/ld+json">{
+"@context":"https://schema.org","@type":"Article",
+"headline":"Comment calculer le TRS (OEE) : formule, exemple et erreurs","description":"Formule complète du TRS (OEE), exemple de calcul pas à pas, différence entre TRS et OEE, et les cinq erreurs qui faussent le résultat.",
+"datePublished":"2026-12-07","dateModified":"2026-12-07",
+"author":{"@type":"Person","name":"Ayoub Eljay"},
+"publisher":{"@type":"Organization","name":"ProdPilot","logo":{"@type":"ImageObject","url":"https://eljayayoub.github.io/prodpilot/assets/img/logo-mark.svg"}},
+"mainEntityOfPage":"https://eljayayoub.github.io/prodpilot/blog/calcul-trs-oee.html"}</script>
+</head>
+<body>
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="ProdPilot">
+      <img src="assets/img/logo-mark.svg" alt="" width="34" height="34">
+      <span>Prod<b>Pilot</b></span>
+    </a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    <ul id="menu"><li><a href="index.html">Accueil</a></li><li><a href="produits.html">Produits</a></li><li><a href="services.html">Services</a></li><li><a href="outil-trs.html">Outil gratuit</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li>
+      <li><a href="en/index.html">EN</a></li>
+      <li><a class="cta" href="commander.html">Commander</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <article class="post">
+      <div class="eyebrow">Article · Pilotage de production</div>
+      <h1>Comment calculer le TRS (OEE) : formule, exemple et erreurs</h1>
+      <div class="meta">Par Ayoub Eljay · 7 décembre 2026 · 6 min de lecture</div>
+      <p class="lead">Le TRS est l'indicateur le plus utilisé en production, et l'un des plus mal calculés. Voici la formule exacte, un exemple complet, et les cinq erreurs qui font croire à un bon chiffre alors que l'atelier perd de l'argent.</p>
+      
+<h2>TRS et OEE : la même chose ?</h2>
+<p>Le TRS (Taux de Rendement Synthétique) est la traduction française de l'OEE (Overall Equipment Effectiveness). Les deux mesurent la même chose : la proportion du temps d'ouverture qui produit des pièces bonnes. Certaines entreprises ajoutent des variantes (TRS brut, TRS net), mais la base reste identique.</p>
+<div class="formula">
+TRS = Disponibilité × Performance × Qualité
+</div>
+
+<h2>Les trois facteurs, définis sans ambiguïté</h2>
+<table>
+  <tr><th>Facteur</th><th>Formule</th><th>Ce qu'il mesure</th></tr>
+  <tr><td>Disponibilité</td><td>Temps de marche ÷ Temps requis</td><td>Les arrêts non planifiés</td></tr>
+  <tr><td>Performance</td><td>Pièces produites ÷ Production théorique</td><td>Les micro-arrêts et les écarts de vitesse</td></tr>
+  <tr><td>Qualité</td><td>Pièces bonnes ÷ Pièces produites</td><td>Le rebut et les retouches</td></tr>
+</table>
+<p>Avec : <strong>Temps requis</strong> = temps d'ouverture − arrêts planifiés, <strong>Temps de marche</strong> = temps requis − arrêts non planifiés, et <strong>Production théorique</strong> = temps de marche ÷ temps de cycle standard.</p>
+
+<h2>Exemple complet</h2>
+<p>Une ligne, un quart de 8 heures, un temps de cycle standard de 2 minutes par pièce.</p>
+<table>
+  <tr><th>Donnée</th><th>Valeur</th></tr>
+  <tr><td>Temps d'ouverture</td><td>480 min</td></tr>
+  <tr><td>Arrêts planifiés</td><td>30 min</td></tr>
+  <tr><td>Arrêts non planifiés</td><td>45 min</td></tr>
+  <tr><td>Pièces bonnes</td><td>170</td></tr>
+  <tr><td>Pièces rebutées</td><td>10</td></tr>
+</table>
+<div class="formula">
+Temps requis = 480 − 30 = 450 min<br>
+Temps de marche = 450 − 45 = 405 min<br>
+Production théorique = 405 ÷ 2 = 202,5 pièces<br><br>
+Disponibilité = 405 ÷ 450 = 90,0 %<br>
+Performance = 180 ÷ 202,5 = 88,9 %<br>
+Qualité = 170 ÷ 180 = 94,4 %<br><br>
+TRS = 0,900 × 0,889 × 0,944 = 75,6 %
+</div>
+<p><strong>Vérification :</strong> (170 pièces × 2 min) ÷ 450 min = 75,6 %. Si les deux méthodes ne donnent pas le même résultat, une définition est fausse.</p>
+
+<h2>Les 5 erreurs qui faussent le TRS</h2>
+<h3>1. Classer les pannes en arrêts planifiés</h3>
+<p>C'est l'erreur la plus fréquente. Un arrêt planifié est décidé à l'avance et inscrit au planning. Une panne ne l'est jamais, même si elle était prévisible.</p>
+<h3>2. Utiliser un temps de cycle théorique</h3>
+<p>Le temps de cycle doit être mesuré sur une production stable, pas repris d'une fiche constructeur. Trop optimiste, il démoralise les équipes ; trop large, il masque les pertes.</p>
+<h3>3. Ignorer les micro-arrêts</h3>
+<p>Vingt arrêts de deux minutes font 40 minutes perdues, presque 10 % d'un quart. Ils sont capturés par la performance, à condition que le temps de marche soit juste.</p>
+<h3>4. Compter les retouches comme des pièces bonnes</h3>
+<p>Une pièce retouchée n'est pas bonne du premier coup. Elle doit compter en rebut pour le calcul de la qualité, sinon le TRS récompense un process qui cache ses défauts.</p>
+<h3>5. Comparer des lignes non comparables</h3>
+<p>Une ligne manuelle mature à 75 % peut être meilleure qu'une machine automatique à 85 % sous-utilisée. Comparez dans le temps et entre lignes similaires.</p>
+
+<h2>Quelle cible ?</h2>
+<p>Il n'existe pas de cible universelle. En production mature, 85 % est un bon repère ; entre 70 et 85 %, le potentiel est réel ; en dessous de 70 %, il faut traiter la disponibilité d'abord. Pour une ligne qui démarre, la cible est la progression, pas le niveau.</p>
+<p>Le TRS ne dit pas <em>pourquoi</em> vous perdez. Pour cela, il faut un Pareto des arrêts et des défauts, mis à jour chaque semaine.</p>
+
+      <div class="callout" style="margin-top:36px">
+        <p><strong>À emporter.</strong> Cet article décrit la méthode. Si vous voulez l'outil prêt à l'emploi, le <a href="produits.html#pilotage">Pack Pilotage Production</a> contient la feuille de saisie, le dashboard, les Pareto et le plan d'action — 349 MAD / 39 €, licence commerciale incluse.</p>
+      </div>
+      <p><a href="articles.html">← Tous les articles</a> · <a href="outil-trs.html">Calculateur TRS gratuit</a></p>
+    </article>
+  </div>
+</section>
+<footer class="site">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <div class="brand"><img src="assets/img/logo-mark.svg" alt="" width="30" height="30" style="filter:invert(1)"><span>Prod<b>Pilot</b></span></div>
+        <p style="max-width:280px">Des outils de pilotage simples pour les PME industrielles. Mesurer juste, comprendre vite, agir court.</p>
+        <p class="small">Kénitra, Maroc<br><a href="mailto:eljayayoub5@gmail.com">eljayayoub5@gmail.com</a></p>
+      </div>
+      <div><h4>Produits</h4>
+        <a href="produits.html#pilotage">Pack Pilotage Production</a>
+        <a href="produits.html#5s">Pack 5S &amp; Audit</a>
+        <a href="produits.html#documents">12 documents</a>
+        <a href="produits.html#ebook">Guide PDF</a>
+      </div>
+      <div><h4>Services</h4>
+        <a href="service-production-kpi-dashboard.html">Tableau de bord KPI</a>
+        <a href="service-oee-trs-dashboard.html">OEE / TRS</a>
+        <a href="service-excel-reporting-automation.html">Automatisation Excel</a>
+        <a href="service-downtime-tracking.html">Suivi des arrêts</a>
+        <a href="outil-trs.html">Calculateur TRS</a>
+      </div>
+      <div><h4>Informations</h4>
+        <a href="a-propos.html">À propos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="commander.html">Commander</a>
+        <a href="paiement.html">Paiement</a>
+        <a href="contact.html">Contact</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 ProdPilot. Tous droits réservés.</span>
+      <span>Fait à Kénitra, Maroc. Paiement par virement bancaire.</span>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('details.faq').forEach(function(d){
+  d.addEventListener('toggle', function(){
+    if(d.open){ document.querySelectorAll('details.faq[open]').forEach(function(o){ if(o!==d) o.open=false; }); }
+  });
+});
+</script>
+</body>
+</html>

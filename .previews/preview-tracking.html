@@ -1,0 +1,36 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1200px;height:800px;font-family:"Helvetica Neue",Arial,sans-serif;background:#F4EFE6;padding:40px;color:#0B1B2B}
+.sheet{background:#fff;border:1px solid #DDE4EA;border-radius:14px;padding:28px;height:100%;position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #0B1B2B;padding-bottom:14px;margin-bottom:20px}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.02em}.brand span{color:#FF7A1A}
+.label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#5A6B7B}
+h1{font-size:26px;margin:6px 0 2px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}
+.kpi{background:#F4EFE6;border:1px solid #E6DCCB;border-radius:10px;padding:14px}
+.kpi b{display:block;font-size:34px;line-height:1.1}
+.kpi span{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#5A6B7B}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+th{background:#1E3A52;color:#fff;text-align:left;padding:8px 10px}
+td{border-bottom:1px solid #DDE4EA;padding:7px 10px}
+.note{position:absolute;bottom:16px;left:28px;right:28px;font-size:10.5px;color:#5A6B7B;border-top:1px solid #DDE4EA;padding-top:8px}
+.chart{display:flex;align-items:flex-end;gap:10px;height:150px;margin-top:12px}
+.chart i{flex:1;background:#2EC4B6;border-radius:4px 4px 0 0}
+.chart i.hot{background:#FF7A1A}
+</style></head><body><div class="sheet">
+<div class="top"><div><div class="label">ProdPilot · aperçu de livrable</div><h1>Suivi des arrêts</h1></div><div class="brand">Prod<span>Pilot</span></div></div>
+
+<div class="kpis">
+  <div class="kpi"><b>45 min</b><span>Arrêts du jour</span></div>
+  <div class="kpi"><b>3</b><span>Arrêts &gt; 10 min</span></div>
+  <div class="kpi"><b>210 min</b><span>Changement de série</span></div>
+  <div class="kpi"><b>72 %</b><span>Couvert par 3 causes</span></div>
+</div>
+<table><tr><th>Heure</th><th>Ligne</th><th>Cause</th><th>Durée</th><th>Action</th></tr>
+<tr><td>06:40</td><td>L1</td><td>Panne convoyeur</td><td>25 min</td><td>Maintenance</td></tr>
+<tr><td>09:15</td><td>L2</td><td>Changement série</td><td>40 min</td><td>SMED</td></tr>
+<tr><td>11:05</td><td>L1</td><td>Manque matière</td><td>18 min</td><td>Logistique</td></tr>
+<tr><td>14:30</td><td>L2</td><td>Réglage outil</td><td>12 min</td><td>Méthodes</td></tr></table>
+
+<div class="note">Aperçu généré à partir du modèle réel fourni. Les valeurs sont des données d'exemple, pas des résultats client.</div>
+</div></body></html>
