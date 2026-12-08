@@ -232,7 +232,7 @@ textarea{min-height:140px;resize:vertical}
 
 /* Mobile : tableaux larges scrollables, pas de débordement horizontal */
 @media(max-width:900px){
-  table.pricing{display:block;width:100%;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+  table.pricing{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
   .service-hero{padding:44px 0 38px}
   .hero{padding:52px 0 56px}
   h1{overflow-wrap:anywhere}
@@ -244,4 +244,6 @@ textarea{min-height:140px;resize:vertical}
 
 /* Mobile: wide data tables scroll inside their card instead of widening the page. */
 .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;min-width:0;max-width:100%}
-@media(max-width:900px){.grid-2>*,.grid-3>*,.grid-4>*{min-width:0}.table-scroll .pricing{min-width:720px}}
+@media(max-width:900px){.grid-2,.grid-3,.grid-4,.hero .grid,.steps,.tool{grid-template-columns:minmax(0,1fr)}
+.grid-2>*,.grid-3>*,.grid-4>*{min-width:0}
+.table-scroll table.pricing{min-width:720px;white-space:nowrap}}
