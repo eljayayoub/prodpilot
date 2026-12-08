@@ -241,3 +241,7 @@ textarea{min-height:140px;resize:vertical}
   .btn-row{flex-direction:column}
   .mock{display:none}
 }
+
+/* Mobile: wide data tables scroll inside their card instead of widening the page. */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:900px){.table-scroll .pricing{min-width:720px}}
