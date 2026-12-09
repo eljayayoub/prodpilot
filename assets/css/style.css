@@ -251,3 +251,17 @@ textarea{min-height:140px;resize:vertical}
 @media(max-width:900px){.grid-2,.grid-3,.grid-4,.hero .grid,.steps,.tool{grid-template-columns:minmax(0,1fr)}
 .grid-2>*,.grid-3>*,.grid-4>*{min-width:0}
 .table-scroll table.pricing{min-width:720px;white-space:nowrap}}
+
+/* Sticky mobile conversion bar */
+.mobile-cta{display:none}
+@media(max-width:900px){
+  body.has-mobile-cta{padding-bottom:92px}
+  .mobile-cta{display:flex;align-items:center;justify-content:space-between;gap:12px;
+    position:fixed;left:12px;right:12px;bottom:12px;z-index:80;
+    background:var(--ink,#0b1b2b);color:#fff;text-decoration:none;
+    border-radius:14px;padding:13px 16px;box-shadow:0 12px 30px rgba(0,0,0,.28);
+    border:1px solid rgba(255,255,255,.14)}
+  .mobile-cta strong{display:block;font-size:15px;line-height:1.2}
+  .mobile-cta small{display:block;font-size:12px;opacity:.78;margin-top:3px}
+  .mobile-cta .cta-arrow{font-size:22px;font-weight:700;color:var(--signal,#f5b33c)}
+}
