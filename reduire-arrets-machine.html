@@ -66,6 +66,7 @@
 
 <h2>Levier 1 — Le journal d'arrêts à 4 colonnes</h2>
 <p>Une feuille par ligne de production et par quart, avec seulement quatre colonnes :</p>
+<div class="table-scroll">
 <table>
   <tr><th>Colonne</th><th>Contenu</th><th>Règle</th></tr>
   <tr><td>Heure</td><td>Début de l'arrêt</td><td>À l'heure réelle, pas arrondie</td></tr>
@@ -73,6 +74,7 @@
   <tr><td>Machine / ligne</td><td>Équipement concerné</td><td>Le nom exact utilisé dans l'atelier</td></tr>
   <tr><td>Cause</td><td>Un code parmi 5 familles</td><td>Voir le levier 2 ; pas de texte libre</td></tr>
 </table>
+</div>
 <p>La contrainte de conception est volontaire : si remplir une ligne prend plus de 30 secondes, la feuille ne sera pas tenue. Pas de commentaire, pas de signature, pas de justification. On mesure d'abord, on analyse ensuite.</p>
 <p><strong>Point de vigilance :</strong> séparez toujours les arrêts <em>planifiés</em> (maintenance prévue, pause, changement de série programmé) des arrêts <em>non planifiés</em>. Les mélanger fausse la disponibilité et démotivera l'équipe.</p>
 
@@ -89,6 +91,7 @@
 
 <h2>Exemple chiffré complet</h2>
 <p>Prenons une ligne de conditionnement sur un poste de 8 heures, avec une cadence nominale de 12 pièces par minute. Voici une journée réelle type :</p>
+<div class="table-scroll">
 <table>
   <tr><th>Donnée</th><th>Valeur</th><th>Calcul</th></tr>
   <tr><td>Temps d'ouverture</td><td>480 min</td><td>8 h × 60</td></tr>
@@ -102,6 +105,7 @@
   <tr><td>Qualité</td><td>98,0 %</td><td>4 116 / 4 200</td></tr>
   <tr><td><strong>TRS</strong></td><td><strong>71,5 %</strong></td><td>0,850 × 0,858 × 0,980</td></tr>
 </table>
+</div>
 <p>Décomposition des 72 minutes : réglages 31 min (43 %), pannes 22 min (31 %), attente matière 12 min (17 %), organisation 7 min (10 %). <strong>Les deux premières causes représentent 74 % du temps perdu.</strong></p>
 <p>Que rapporte une action qui récupère 10 minutes d'arrêt, à cadence nominale ?</p>
 <ul>
@@ -113,6 +117,7 @@
 <p>Deux points de TRS sur une ligne, c'est 120 pièces par poste et par jour. Sur 220 jours ouvrés, cela représente 26 400 pièces — sans investissement, uniquement en récupérant dix minutes correctement ciblées.</p>
 
 <h2>Les 5 leviers, du plus simple au plus structurant</h2>
+<div class="table-scroll">
 <table>
   <tr><th>Levier</th><th>Coût</th><th>Délai</th><th>Gain attendu</th><th>Preuve de réussite</th></tr>
   <tr><td>1. Journal 4 colonnes</td><td>0 MAD</td><td>3 jours</td><td>100 % des pertes visibles</td><td>Feuille remplie chaque quart</td></tr>
@@ -121,6 +126,7 @@
   <tr><td>4. Maintenance de premier niveau</td><td>0 MAD</td><td>2 semaines</td><td>Pannes longues évitées</td><td>Checklist 5 min signée par quart</td></tr>
   <tr><td>5. Rituel de 10 min + standard</td><td>0 MAD</td><td>quotidien</td><td>Empêche la rechute</td><td>Compte-rendu avec responsable et date</td></tr>
 </table>
+</div>
 
 <h3>Levier 3 — Réglages externes</h3>
 <p>La majorité du temps de changement se passe à chercher l'outillage, à préparer la matière et à régler par essais successifs. Trois actions suffisent souvent : préparer tout le kit <em>avant</em> l'arrêt de la machine, standardiser les paramètres par référence sur une fiche, et chronométrer chaque changement pour objectiver. On ne vise pas le SMED complet d'usine : on vise 30 à 50 % de temps en moins sur les changements fréquents.</p>
