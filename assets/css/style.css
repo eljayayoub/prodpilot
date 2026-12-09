@@ -19,6 +19,10 @@ a{color:var(--ink);text-decoration:none}
 img{max-width:100%;display:block}
 ul,ol{margin:0 0 18px;padding-left:22px}
 li{margin-bottom:6px}
+.check-list{list-style:none;padding-left:0;margin:0}
+.check-list li{position:relative;padding-left:26px;margin-bottom:10px}
+.check-list li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:4px;background:rgba(46,196,182,.14);border:1px solid rgba(46,196,182,.55)}
+.check-list li::after{content:"";position:absolute;left:5px;top:9px;width:6px;height:3px;border-left:2px solid var(--mint);border-bottom:2px solid var(--mint);transform:rotate(-45deg)}
 .container{max-width:var(--max);margin:0 auto;padding:0 24px}
 .narrow{max-width:780px;margin:0 auto}
 .section{padding:88px 0}
