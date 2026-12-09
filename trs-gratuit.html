@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcul TRS gratuit sous 48 h — vos chiffres, votre résultat | ProdPilot</title>
+<meta name="description" content="Envoyez trois chiffres sur cinq jours (temps d'ouverture, arrêts non planifiés, pièces bonnes) et recevez votre TRS, vos deux principales pertes et trois actions sous 48 h. Gratuit, sans inscription.">
+<link rel="canonical" href="https://eljayayoub.github.io/prodpilot/trs-gratuit.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calcul TRS gratuit sous 48 h — vos chiffres, votre résultat | ProdPilot">
+<meta property="og:description" content="Trois chiffres sur cinq jours suffisent pour calculer votre TRS et identifier vos deux principales pertes. Gratuit, sans inscription, réponse sous 48 h.">
+<meta property="og:url" content="https://eljayayoub.github.io/prodpilot/trs-gratuit.html">
+<meta property="og:image" content="https://eljayayoub.github.io/prodpilot/assets/img/og.png">
+<meta property="og:site_name" content="ProdPilot">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Le calcul est-il vraiment gratuit ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Le calcul du TRS et l'identification des deux principales pertes sont gratuits et sans engagement. Aucune visite, aucun logiciel à installer."}},
+{"@type":"Question","name":"Quelles données faut-il envoyer ?","acceptedAnswer":{"@type":"Answer","text":"Trois chiffres sur cinq jours consécutifs : le temps d'ouverture en minutes, les arrêts non planifiés en minutes et les pièces bonnes. Le temps de cycle et les pièces rebutées améliorent la précision sans être obligatoires."}},
+{"@type":"Question","name":"Que se passe-t-il ensuite ?","acceptedAnswer":{"@type":"Answer","text":"Vous recevez par email le calcul du TRS, la répartition disponibilité / performance / qualité, les deux plus gros gisements et trois actions classées. Si vous voulez le rapport complet sur cinq jours, le diagnostic à 990 MAD est proposé ; sinon, la conversation s'arrête là."}}
+]}
+</script>
+<style>
+  .calc-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 14px 40px rgba(11,27,43,.08)}
+  .calc-card h2{margin:0 0 6px;font-size:1.25rem}
+  .calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+  .calc-grid .full{grid-column:1/-1}
+  .calc-card label{display:block;font-size:.78rem;font-weight:600;color:var(--ink);margin-bottom:5px}
+  .calc-card input{width:100%;padding:10px 11px;border:1px solid var(--line);border-radius:9px;font:inherit;font-size:.95rem;background:#fff}
+  .calc-card input:focus{outline:2px solid rgba(255,122,26,.35);border-color:var(--orange)}
+  .calc-card .hint{display:block;font-size:.72rem;color:var(--muted);margin-top:4px}
+  .calc-result{margin-top:18px;background:var(--ink);color:#fff;border-radius:12px;padding:16px}
+  .calc-result .big{font-size:2.1rem;font-weight:800;line-height:1;color:var(--orange)}
+  .calc-result .big small{font-size:1rem;color:#fff;font-weight:600}
+  .calc-bars{margin-top:12px;display:grid;gap:7px;font-size:.78rem}
+  .calc-bars .row{display:grid;grid-template-columns:86px 1fr 52px;align-items:center;gap:8px}
+  .calc-bars .track{height:7px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}
+  .calc-bars .fill{height:100%;background:var(--orange);border-radius:99px}
+  .calc-bars .fill.t2{background:#2EC4B6}.calc-bars .fill.t3{background:#9BC53D}
+  .calc-msg{margin-top:10px;font-size:.8rem;color:#D7E0E8;min-height:2.4em}
+  .calc-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .calc-actions .btn{flex:1 1 auto;text-align:center}
+  .calc-note{font-size:.72rem;color:var(--muted);margin-top:10px}
+  .example td.num{font-variant-numeric:tabular-nums}
+  @media(max-width:640px){.calc-grid{grid-template-columns:1fr}.calc-card{padding:18px}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="ProdPilot">
+      <img src="assets/img/logo-mark.svg" alt="" width="34" height="34">
+      <span>Prod<b>Pilot</b></span>
+    </a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    <ul id="menu"><li><a href="index.html">Accueil</a></li><li><a href="produits.html">Produits</a></li><li><a href="services.html">Services</a></li><li><a href="outil-trs.html">Outil gratuit</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li>
+      <li><a href="en/index.html">EN</a></li>
+      <li><a class="cta" href="commander.html">Commander</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="service-hero">
+  <div class="container">
+    <div class="eyebrow">Diagnostic TRS gratuit · sans inscription</div>
+    <h1>Vos chiffres, votre TRS — sous 48 h</h1>
+    <p class="lead" style="max-width:820px">Trois chiffres sur cinq jours suffisent : temps d'ouverture, arrêts non planifiés, pièces bonnes. Vous recevez votre TRS, la répartition des pertes et trois actions concrètes. Gratuit, sans visite et sans engagement.</p>
+    <div class="chip-row"><span>Gratuit</span><span>Sans inscription</span><span>Réponse sous 48 h ouvrées</span><span>Aucune visite</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid-2" style="align-items:start">
+    <div>
+      <h2>Comment ça marche</h2>
+      <ol class="steps" style="margin-top:14px">
+        <li><strong>Rassemblez trois chiffres sur 5 jours.</strong> Une seule ligne ou un seul atelier. Les minutes d'ouverture, les minutes d'arrêt non planifié et les pièces bonnes.</li>
+        <li><strong>Vérifiez le calcul indicatif ci-contre.</strong> Le navigateur calcule le TRS instantanément, sans envoyer vos données.</li>
+        <li><strong>Envoyez le récapitulatif.</strong> Le bouton ouvre un email pré-rempli. Je réponds sous 48 h ouvrées avec le calcul détaillé et les deux plus gros gisements.</li>
+      </ol>
+
+      <h2 style="margin-top:34px">Ce que vous recevez</h2>
+      <ul>
+        <li><strong>Le TRS sur 5 jours</strong>, avec disponibilité, performance et qualité séparées.</li>
+        <li><strong>Les deux principales pertes</strong> : arrêts, vitesse ou rebut, classées en minutes et en points de TRS.</li>
+        <li><strong>Trois actions</strong> classées par impact estimé et effort, réalisables sans investissement lourd.</li>
+        <li><strong>La comparaison à 80 %</strong>, le niveau de référence utilisé dans les packs ProdPilot.</li>
+      </ul>
+
+      <h2 style="margin-top:34px">Un exemple chiffré</h2>
+      <p class="small muted">Données fictives, uniquement pour montrer la méthode.</p>
+      <div class="table-scroll">
+        <table class="pricing example">
+          <tr><th>Donnée (5 jours)</th><th>Valeur</th><th>Calcul</th></tr>
+          <tr><td>Temps d'ouverture</td><td class="num">2 400 min</td><td>5 × 480 min</td></tr>
+          <tr><td>Arrêts non planifiés</td><td class="num">240 min</td><td>48 min/jour</td></tr>
+          <tr><td>Temps de marche</td><td class="num">2 160 min</td><td>2 400 − 240</td></tr>
+          <tr><td>Pièces produites</td><td class="num">8 208</td><td>7 800 bonnes + 408 rebutées</td></tr>
+          <tr><td>Temps de cycle</td><td class="num">0,25 min</td><td>4 pièces/minute</td></tr>
+          <tr><td>Disponibilité</td><td class="num">90,0 %</td><td>2 160 ÷ 2 400</td></tr>
+          <tr><td>Performance</td><td class="num">95,0 %</td><td>8 208 ÷ 8 640 théoriques</td></tr>
+          <tr><td>Qualité</td><td class="num">95,0 %</td><td>7 800 ÷ 8 208</td></tr>
+          <tr><td><strong>TRS</strong></td><td class="num"><strong>81,3 %</strong></td><td>90,0 % × 95,0 % × 95,0 % = 81,25 → 81,3</td></tr>
+        </table>
+      </div>
+      <p class="small" style="margin-top:12px">Lecture : ici, les trois facteurs sont proches. Le gain le plus rapide se trouve généralement dans les arrêts non planifiés, parce qu'ils se traitent par des causes simples (changements de série, manque matière, réglages) avant d'investir.</p>
+
+      <h2 style="margin-top:34px">Ce que ce n'est pas</h2>
+      <ul class="small">
+        <li>Pas un logiciel à installer, pas un abonnement.</li>
+        <li>Pas un audit terrain : le calcul se fait sur les chiffres que vous envoyez.</li>
+        <li>Pas une garantie de gain : le calcul mesure, il ne promet pas.</li>
+        <li>Pas une revente de données : vos chiffres servent uniquement à ce calcul.</li>
+      </ul>
+    </div>
+
+    <div class="calc-card">
+      <h2>Calcul indicatif immédiat</h2>
+      <p class="small muted" style="margin:0">Exemple pré-rempli : remplacez par vos chiffres. Le calcul reste dans votre navigateur.</p>
+      <div class="calc-grid">
+        <div class="full">
+          <label for="company">Entreprise (optionnel)</label>
+          <input id="company" type="text" placeholder="Ex. Plastique Nord" autocomplete="organization">
+        </div>
+        <div class="full">
+          <label for="line">Ligne ou atelier (optionnel)</label>
+          <input id="line" type="text" placeholder="Ex. Ligne 2 — injection">
+        </div>
+        <div>
+          <label for="openMin">Temps d'ouverture sur 5 jours (min) *</label>
+          <input id="openMin" type="number" min="1" step="1" value="2400" inputmode="numeric">
+          <span class="hint">Ex. 5 jours × 480 min = 2 400</span>
+        </div>
+        <div>
+          <label for="stops">Arrêts non planifiés (min) *</label>
+          <input id="stops" type="number" min="0" step="1" value="240" inputmode="numeric">
+          <span class="hint">Pannes, réglages, manque matière</span>
+        </div>
+        <div>
+          <label for="good">Pièces bonnes *</label>
+          <input id="good" type="number" min="0" step="1" value="7800" inputmode="numeric">
+          <span class="hint">Conformes du premier coup</span>
+        </div>
+        <div>
+          <label for="scrap">Pièces rebutées</label>
+          <input id="scrap" type="number" min="0" step="1" value="408" inputmode="numeric">
+          <span class="hint">Jetées ou à retraiter</span>
+        </div>
+        <div class="full">
+          <label for="cycle">Temps de cycle (min/pièce)</label>
+          <input id="cycle" type="number" min="0" step="0.001" value="0.25" inputmode="decimal">
+          <span class="hint">0,25 = 4 pièces/minute. Laissez vide si inconnu : seule la disponibilité sera calculée.</span>
+        </div>
+      </div>
+
+      <div class="calc-result" aria-live="polite">
+        <div class="big"><span id="trs">—</span> <small>TRS</small></div>
+        <div class="calc-bars">
+          <div class="row"><span>Disponibilité</span><span class="track"><span class="fill" id="barA" style="width:0"></span></span><span id="valA">—</span></div>
+          <div class="row"><span>Performance</span><span class="track"><span class="fill t2" id="barP" style="width:0"></span></span><span id="valP">—</span></div>
+          <div class="row"><span>Qualité</span><span class="track"><span class="fill t3" id="barQ" style="width:0"></span></span><span id="valQ">—</span></div>
+        </div>
+        <div class="calc-msg" id="msg"></div>
+      </div>
+
+      <div class="calc-actions">
+        <a class="btn btn-primary" id="sendCalc" href="mailto:eljayayoub5@gmail.com">Recevoir le calcul complet</a>
+        <button class="btn btn-ghost" type="button" id="copyCalc">Copier le récapitulatif</button>
+      </div>
+      <p class="calc-note">Le bouton ouvre votre messagerie avec les chiffres déjà écrits. Aucune donnée n'est envoyée à un serveur par cette page. Réponse sous 48 h ouvrées.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section sand">
+  <div class="container grid-3">
+    <div class="card"><h3>Pour qui ?</h3><p>PME industrielles avec une ligne ou un atelier stable sur 5 jours : plasturgie, agroalimentaire, emballage, métallurgie, automobile.</p></div>
+    <div class="card"><h3>Quel délai ?</h3><p>Réponse sous 48 h ouvrées après réception des trois chiffres. Si les données sont incomplètes, je vous dis exactement quoi compléter.</p></div>
+    <div class="card"><h3>Et ensuite ?</h3><p>Le calcul gratuit suffit pour décider. Si vous voulez le rapport complet sur 5 jours avec le classeur et 30 minutes de restitution, le diagnostic est à 990 MAD.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <h2>Questions fréquentes</h2>
+    <details class="faq"><summary>Le calcul est-il vraiment gratuit ?</summary><p>Oui. Le TRS et les deux principales pertes sont gratuits, sans engagement. Il n'y a ni visite, ni installation, ni obligation d'acheter ensuite.</p></details>
+    <details class="faq"><summary>Puis-je envoyer des chiffres approximatifs ?</summary><p>Oui, à condition de le signaler. Un ordre de grandeur cohérent vaut mieux qu'un chiffre inventé. Je précise dans la réponse ce qui est fiable et ce qui reste à confirmer.</p></details>
+    <details class="faq"><summary>Que faites-vous de mes données ?</summary><p>Elles servent uniquement à calculer votre TRS et à rédiger la réponse. Elles ne sont ni publiées ni revendues. Vous pouvez demander leur suppression après la réponse.</p></details>
+    <details class="faq"><summary>Pourquoi demander 5 jours et pas un seul quart ?</summary><p>Un quart isolé ne dit rien : il peut être bon ou mauvais par hasard. Cinq jours montrent une tendance et évitent de conclure sur une journée atypique.</p></details>
+    <div class="btn-row" style="margin-top:20px">
+      <a class="btn btn-primary" href="diagnostic.html">Voir le diagnostic complet — 990 MAD</a>
+      <a class="btn btn-ghost" href="outil-trs.html">Calculer un quart en détail</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <div class="brand"><img src="assets/img/logo-mark.svg" alt="" width="30" height="30" style="filter:invert(1)"><span>Prod<b>Pilot</b></span></div>
+        <p style="max-width:280px">Des outils de pilotage simples pour les PME industrielles. Mesurer juste, comprendre vite, agir court.</p>
+        <p class="small">Kénitra, Maroc<br><a href="mailto:eljayayoub5@gmail.com">eljayayoub5@gmail.com</a></p>
+      </div>
+      <div><h4>Produits</h4>
+        <a href="produits.html#pilotage">Pack Pilotage Production</a>
+        <a href="produits.html#5s">Pack 5S &amp; Audit</a>
+        <a href="produits.html#documents">12 documents</a>
+        <a href="produits.html#ebook">Guide PDF</a>
+      </div>
+      <div><h4>Services</h4>
+        <a href="service-production-kpi-dashboard.html">Tableau de bord KPI</a>
+        <a href="service-oee-trs-dashboard.html">OEE / TRS</a>
+        <a href="service-excel-reporting-automation.html">Automatisation Excel</a>
+        <a href="service-downtime-tracking.html">Suivi des arrêts</a>
+        <a href="trs-gratuit.html">Calcul TRS gratuit</a>
+      </div>
+      <div><h4>Informations</h4>
+        <a href="a-propos.html">À propos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="commander.html">Commander</a>
+        <a href="paiement.html">Paiement</a>
+        <a href="contact.html">Contact</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 ProdPilot. Tous droits réservés.</span>
+      <span>Fait à Kénitra, Maroc. Paiement par virement bancaire.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var fields = ['company','line','openMin','stops','good','scrap','cycle'];
+  var last = {};
+
+  function num(id){ var v = parseFloat($(id).value); return isFinite(v) && v >= 0 ? v : null; }
+  function pct(x){ return (x*100).toFixed(1) + ' %'; }
+  function clamp(x){ return Math.max(0, Math.min(1, x)); }
+
+  function compute(){
+    var open = num('openMin'), stops = num('stops'), good = num('good'), scrap = num('scrap'), cycle = num('cycle');
+    var msg = '';
+    var A = null, P = null, Q = null, TRS = null;
+    var produced = (good !== null && scrap !== null) ? good + scrap : null;
+
+    if (open && open > 0 && stops !== null) {
+      if (stops > open) { msg = 'Les arrêts dépassent le temps d\u2019ouverture : vérifiez les deux valeurs.'; }
+      else { A = (open - stops) / open; }
+    } else {
+      msg = 'Renseignez le temps d\u2019ouverture et les arrêts non planifiés.';
+    }
+
+    if (A !== null && cycle && cycle > 0 && produced !== null) {
+      var theoretical = (open - stops) / cycle;
+      P = clamp(produced / theoretical);
+      if (produced > 0) Q = clamp(good / produced);
+    }
+
+    if (A !== null && P !== null && Q !== null) TRS = A * P * Q;
+
+    $('valA').textContent = A === null ? '—' : pct(A);
+    $('valP').textContent = P === null ? '—' : pct(P);
+    $('valQ').textContent = Q === null ? '—' : pct(Q);
+    $('barA').style.width = A === null ? '0' : (A*100).toFixed(1) + '%';
+    $('barP').style.width = P === null ? '0' : (P*100).toFixed(1) + '%';
+    $('barQ').style.width = Q === null ? '0' : (Q*100).toFixed(1) + '%';
+    $('trs').textContent = TRS === null ? '—' : (TRS*100).toFixed(1) + ' %';
+
+    if (TRS !== null) {
+      var weakest = 'disponibilité';
+      if (P <= A && P <= Q) weakest = 'performance';
+      if (Q <= A && Q <= P) weakest = 'qualité';
+      msg = 'Facteur le plus faible : ' + weakest + '. Ajoutez le temps de cycle et les pièces rebutées pour un TRS complet.';
+      if (TRS >= 0.85) msg = 'Niveau mature. Le facteur le plus faible reste ' + weakest + ' : c\u2019est là que se trouve le gain le plus rapide.';
+      else if (TRS < 0.70) msg = 'Sous 70 % : traitez d\u2019abord la ' + weakest + ', puis les deux autres facteurs.';
+      else msg = 'Niveau correct. Facteur le plus faible : ' + weakest + ' — c\u2019est le premier gisement à examiner.';
+    } else if (A !== null) {
+      msg = 'Disponibilité calculée. Ajoutez le temps de cycle pour obtenir le TRS complet (performance et qualité).';
+    }
+
+    $('msg').textContent = msg;
+    last = {open:open, stops:stops, good:good, scrap:scrap, cycle:cycle, produced:produced, A:A, P:P, Q:Q, TRS:TRS};
+    updateMailto();
+  }
+
+  function bodyText(){
+    var L = [];
+    L.push('Bonjour,');
+    L.push('');
+    L.push('Je souhaite recevoir le calcul complet de mon TRS (gratuit, sous 48 h ouvrées).');
+    L.push('');
+    if ($('company').value.trim()) L.push('Entreprise : ' + $('company').value.trim());
+    if ($('line').value.trim()) L.push('Ligne / atelier : ' + $('line').value.trim());
+    if (last.open !== null) L.push('Temps d\u2019ouverture sur 5 jours (min) : ' + last.open);
+    if (last.stops !== null) L.push('Arrêts non planifiés (min) : ' + last.stops);
+    if (last.good !== null) L.push('Pièces bonnes : ' + last.good);
+    if (last.scrap !== null) L.push('Pièces rebutées : ' + last.scrap);
+    if (last.cycle !== null) L.push('Temps de cycle (min/pièce) : ' + last.cycle);
+    L.push('');
+    if (last.A !== null) L.push('Calcul indicatif : disponibilité ' + pct(last.A) + (last.P !== null ? ', performance ' + pct(last.P) + ', qualité ' + pct(last.Q) + ', TRS ' + pct(last.TRS) : '') + '.');
+    L.push('');
+    L.push('Merci de me préciser les deux principales pertes et trois actions concrètes.');
+    L.push('');
+    L.push('Cordialement,');
+    return L.join('\n');
+  }
+
+  function updateMailto(){
+    var subject = 'Calcul TRS gratuit' + ($('company').value.trim() ? ' — ' + $('company').value.trim() : '');
+    $('sendCalc').href = 'mailto:eljayayoub5@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyText());
+  }
+
+  fields.forEach(function(id){ $(id).addEventListener('input', compute); });
+
+  $('copyCalc').addEventListener('click', function(){
+    var text = bodyText();
+    var done = function(){ $('copyCalc').textContent = 'Copié ✓'; setTimeout(function(){ $('copyCalc').textContent = 'Copier le récapitulatif'; }, 1800); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function(){});
+    else {
+      var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(e) {}
+      document.body.removeChild(ta);
+    }
+  });
+
+  compute();
+})();
+</script>
+</body>
+</html>
