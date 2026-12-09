@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réduire les arrêts machine : 5 leviers mesurables (exemple chiffré) | ProdPilot</title>
+<meta name="description" content="Méthode pratique pour réduire les arrêts machine : journal à 4 colonnes, Pareto des causes, SMED léger, maintenance de premier niveau. Exemple chiffré complet et calcul du TRS.">
+<link rel="canonical" href="https://eljayayoub.github.io/prodpilot/reduire-arrets-machine.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Réduire les arrêts machine : 5 leviers mesurables (exemple chiffré)">
+<meta property="og:description" content="Journal d'arrêts, Pareto, SMED léger, maintenance de premier niveau : la méthode complète avec un exemple chiffré et le calcul du TRS.">
+<meta property="og:url" content="https://eljayayoub.github.io/prodpilot/reduire-arrets-machine.html">
+<meta property="og:image" content="https://eljayayoub.github.io/prodpilot/assets/img/og.png">
+<meta property="og:site_name" content="ProdPilot">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"ProdPilot",
+"url":"https://eljayayoub.github.io/prodpilot/","logo":"https://eljayayoub.github.io/prodpilot/assets/img/logo-mark.svg",
+"email":"eljayayoub5@gmail.com","description":"Production management tools and services for manufacturing SMEs.",
+"founder":{"@type":"Person","name":"Ayoub Eljay","jobTitle":"Consultant indépendant — Performance industrielle"},
+"areaServed":["MA","FR","BE","CA","TN","SN"],"knowsLanguage":["fr","ar","en"]}
+</script>
+<script type="application/ld+json">{
+"@context":"https://schema.org","@type":"Article",
+"headline":"Réduire les arrêts machine : 5 leviers mesurables (exemple chiffré)",
+"description":"Journal d'arrêts à 4 colonnes, Pareto des causes, SMED léger et maintenance de premier niveau : méthode complète avec exemple chiffré et calcul du TRS.",
+"datePublished":"2026-12-09","dateModified":"2026-12-09",
+"author":{"@type":"Person","name":"Ayoub Eljay"},
+"publisher":{"@type":"Organization","name":"ProdPilot","logo":{"@type":"ImageObject","url":"https://eljayayoub.github.io/prodpilot/assets/img/logo-mark.svg"}},
+"mainEntityOfPage":"https://eljayayoub.github.io/prodpilot/reduire-arrets-machine.html"}</script>
+</head>
+<body>
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="ProdPilot">
+      <img src="assets/img/logo-mark.svg" alt="" width="34" height="34">
+      <span>Prod<b>Pilot</b></span>
+    </a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    <ul id="menu"><li><a href="index.html">Accueil</a></li><li><a href="produits.html">Produits</a></li><li><a href="services.html">Services</a></li><li><a href="outil-trs.html">Outil gratuit</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li>
+      <li><a href="en/index.html">EN</a></li>
+      <li><a class="cta" href="commander.html">Commander</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <article class="post">
+      <div class="eyebrow">Article · Arrêts machine</div>
+      <h1>Réduire les arrêts machine : 5 leviers mesurables</h1>
+      <div class="meta">Par Ayoub Eljay · 9 décembre 2026 · 8 min de lecture</div>
+      <p class="lead">Dans la plupart des ateliers, les arrêts ne sont pas un mystère technique : ils sont un problème de mesure. Personne ne sait exactement où partent les minutes, donc les actions partent dans toutes les directions. Voici une méthode en 5 leviers, avec un exemple chiffré complet.</p>
+
+<h2>Pourquoi les arrêts résistent</h2>
+<p>Trois causes expliquent presque tous les échecs :</p>
+<ul>
+<li><strong>On mesure de mémoire.</strong> Le chef de ligne reconstitue la journée le soir, ou jamais. Les arrêts courts (2 à 5 minutes) disparaissent — et ce sont souvent les plus nombreux.</li>
+<li><strong>On mélange les causes.</strong> « Panne » devient une catégorie fourre-tout qui absorbe les attentes matière, les réglages et les erreurs de planning. Le Pareto ne veut plus rien dire.</li>
+<li><strong>On agit sur l'intuition.</strong> On achète une pièce de rechange, on ajoute un opérateur, on refait une formation — sans savoir si la cause visée représente 5 % ou 40 % du temps perdu.</li>
+</ul>
+<p>La bonne nouvelle : les trois se corrigent avec un papier, un crayon et cinq minutes par quart. Aucun logiciel n'est nécessaire pour commencer.</p>
+
+<h2>Levier 1 — Le journal d'arrêts à 4 colonnes</h2>
+<p>Une feuille par ligne de production et par quart, avec seulement quatre colonnes :</p>
+<table>
+  <tr><th>Colonne</th><th>Contenu</th><th>Règle</th></tr>
+  <tr><td>Heure</td><td>Début de l'arrêt</td><td>À l'heure réelle, pas arrondie</td></tr>
+  <tr><td>Durée</td><td>Minutes perdues</td><td>Arrondi à la minute ; un arrêt &lt; 1 min n'est noté que s'il se répète</td></tr>
+  <tr><td>Machine / ligne</td><td>Équipement concerné</td><td>Le nom exact utilisé dans l'atelier</td></tr>
+  <tr><td>Cause</td><td>Un code parmi 5 familles</td><td>Voir le levier 2 ; pas de texte libre</td></tr>
+</table>
+<p>La contrainte de conception est volontaire : si remplir une ligne prend plus de 30 secondes, la feuille ne sera pas tenue. Pas de commentaire, pas de signature, pas de justification. On mesure d'abord, on analyse ensuite.</p>
+<p><strong>Point de vigilance :</strong> séparez toujours les arrêts <em>planifiés</em> (maintenance prévue, pause, changement de série programmé) des arrêts <em>non planifiés</em>. Les mélanger fausse la disponibilité et démotivera l'équipe.</p>
+
+<h2>Levier 2 — Coder les causes en 5 familles</h2>
+<p>Cinq familles suffisent pour démarrer. Elles doivent être définies une fois, affichées, et utilisées sans exception :</p>
+<ol>
+<li><strong>Panne</strong> — défaillance mécanique, électrique, pneumatique, informatique.</li>
+<li><strong>Réglage / changement</strong> — changement de format, de référence, de série, réglages après démarrage.</li>
+<li><strong>Matière</strong> — rupture, attente de composants, non-conformité fournisseur, attente de contrôle qualité.</li>
+<li><strong>Organisation</strong> — attente d'instruction, réunion, absence, changement d'équipe mal recouvré.</li>
+<li><strong>Qualité / retouches</strong> — arrêt pour corriger un défaut, tri, reprise.</li>
+</ol>
+<p>Chaque vendredi, comptez les minutes par famille et classez-les. Le Pareto obtenu tient sur une demi-page. La règle d'action est simple : <strong>les deux premières familles doivent représenter l'essentiel des efforts du mois</strong>. Si ce n'est pas le cas, c'est que le codage est instable.</p>
+
+<h2>Exemple chiffré complet</h2>
+<p>Prenons une ligne de conditionnement sur un poste de 8 heures, avec une cadence nominale de 12 pièces par minute. Voici une journée réelle type :</p>
+<table>
+  <tr><th>Donnée</th><th>Valeur</th><th>Calcul</th></tr>
+  <tr><td>Temps d'ouverture</td><td>480 min</td><td>8 h × 60</td></tr>
+  <tr><td>Arrêts non planifiés</td><td>72 min</td><td>Relevé du journal</td></tr>
+  <tr><td>Temps de marche</td><td>408 min</td><td>480 − 72</td></tr>
+  <tr><td>Cadence nominale</td><td>12 pièces/min</td><td>Fiche machine</td></tr>
+  <tr><td>Production réalisée</td><td>4 200 pièces</td><td>Compteur</td></tr>
+  <tr><td>Pièces bonnes</td><td>4 116 pièces</td><td>Compteur − rebuts</td></tr>
+  <tr><td>Disponibilité</td><td>85,0 %</td><td>408 / 480</td></tr>
+  <tr><td>Performance</td><td>85,8 %</td><td>4 200 / (408 × 12)</td></tr>
+  <tr><td>Qualité</td><td>98,0 %</td><td>4 116 / 4 200</td></tr>
+  <tr><td><strong>TRS</strong></td><td><strong>71,5 %</strong></td><td>0,850 × 0,858 × 0,980</td></tr>
+</table>
+<p>Décomposition des 72 minutes : réglages 31 min (43 %), pannes 22 min (31 %), attente matière 12 min (17 %), organisation 7 min (10 %). <strong>Les deux premières causes représentent 74 % du temps perdu.</strong></p>
+<p>Que rapporte une action qui récupère 10 minutes d'arrêt, à cadence nominale ?</p>
+<ul>
+<li>10 min × 12 pièces/min = <strong>120 pièces supplémentaires</strong>.</li>
+<li>Disponibilité : 418 / 480 = 87,1 %.</li>
+<li>Performance : 4 320 / (418 × 12) = 86,1 %.</li>
+<li>TRS : 0,871 × 0,861 × 0,980 = <strong>73,5 %</strong>, soit <strong>+2 points</strong>.</li>
+</ul>
+<p>Deux points de TRS sur une ligne, c'est 120 pièces par poste et par jour. Sur 220 jours ouvrés, cela représente 26 400 pièces — sans investissement, uniquement en récupérant dix minutes correctement ciblées.</p>
+
+<h2>Les 5 leviers, du plus simple au plus structurant</h2>
+<table>
+  <tr><th>Levier</th><th>Coût</th><th>Délai</th><th>Gain attendu</th><th>Preuve de réussite</th></tr>
+  <tr><td>1. Journal 4 colonnes</td><td>0 MAD</td><td>3 jours</td><td>100 % des pertes visibles</td><td>Feuille remplie chaque quart</td></tr>
+  <tr><td>2. Codage + Pareto</td><td>0 MAD</td><td>1 semaine</td><td>2 causes = ~70 % du temps</td><td>Pareto hebdomadaire daté</td></tr>
+  <tr><td>3. Réglages externes (SMED léger)</td><td>0–2 000 MAD</td><td>2–4 semaines</td><td>−30 à −50 % du temps de changement</td><td>Chrono avant / après</td></tr>
+  <tr><td>4. Maintenance de premier niveau</td><td>0 MAD</td><td>2 semaines</td><td>Pannes longues évitées</td><td>Checklist 5 min signée par quart</td></tr>
+  <tr><td>5. Rituel de 10 min + standard</td><td>0 MAD</td><td>quotidien</td><td>Empêche la rechute</td><td>Compte-rendu avec responsable et date</td></tr>
+</table>
+
+<h3>Levier 3 — Réglages externes</h3>
+<p>La majorité du temps de changement se passe à chercher l'outillage, à préparer la matière et à régler par essais successifs. Trois actions suffisent souvent : préparer tout le kit <em>avant</em> l'arrêt de la machine, standardiser les paramètres par référence sur une fiche, et chronométrer chaque changement pour objectiver. On ne vise pas le SMED complet d'usine : on vise 30 à 50 % de temps en moins sur les changements fréquents.</p>
+
+<h3>Levier 4 — Maintenance de premier niveau</h3>
+<p>Une checklist de cinq minutes en début de quart (niveaux, bruits anormaux, fuites, capteurs, propreté critique) détecte les signaux faibles avant la panne. Ce n'est pas de la maintenance technique : c'est de la surveillance. La condition de réussite est qu'elle soit <strong>signée</strong> et que toute anomalie déclenche une intervention planifiée, pas un « on verra ».</p>
+
+<h3>Levier 5 — Le rituel de 10 minutes</h3>
+<p>Chaque matin, dix minutes debout devant le tableau : la cause n° 1 de la veille, une action, un responsable, une date. Le lendemain, on vérifie. Ce rituel vaut plus que n'importe quel logiciel, parce qu'il rend la mesure utile et visible.</p>
+
+<h2>Les erreurs qui annulent tout</h2>
+<ul>
+<li><strong>Mesurer tout, tout de suite.</strong> Une ligne, un mois, une feuille. On étend ensuite.</li>
+<li><strong>Chercher la cause parfaite.</strong> Le journal donne une cause probable en une semaine ; l'analyse fine vient après.</li>
+<li><strong>Confondre arrêt planifié et non planifié.</strong> La disponibilité doit refléter les pertes réelles, pas le planning.</li>
+<li><strong>Lancer dix actions.</strong> Deux causes, deux actions, un responsable et une date. Le reste attend.</li>
+<li><strong>Utiliser le TRS comme sanction.</strong> Un indicateur punitif produit des chiffres faux, pas des améliorations.</li>
+</ul>
+
+<h2>Démarrer lundi : trois étapes</h2>
+<ol>
+<li><strong>Choisir une seule ligne</strong> et imprimer 15 feuilles (5 jours × 3 quarts).</li>
+<li><strong>Former le chef de ligne en 10 minutes</strong> : quatre colonnes, cinq codes, pas de commentaire.</li>
+<li><strong>Vendredi : Pareto.</strong> Choisir la première cause, écrire une action avec un nom et une date, puis remesurer deux semaines plus tard.</li>
+</ol>
+<p>Si vous voulez la version calculée pour votre atelier, la page <a href="trs-gratuit.html">calcul TRS gratuit sous 48 h</a> explique les trois chiffres à envoyer. Le <a href="outil-trs.html">calculateur</a> donne une première estimation immédiate, et le <a href="diagnostic.html">diagnostic 990 MAD</a> fournit le Pareto complet et trois actions priorisées sur cinq jours de vos données.</p>
+
+      <div class="callout" style="margin-top:36px">
+        <p><strong>À emporter.</strong> Le <a href="produits.html#pilotage">Pack Pilotage Production</a> contient la feuille de saisie, le dashboard, le Pareto et le plan d'action prêts à l'emploi — 349 MAD / 39 €, licence commerciale incluse.</p>
+      </div>
+      <p><a href="articles.html">← Tous les articles</a> · <a href="calcul-trs-oee.html">Calculer le TRS</a> · <a href="trs-gratuit.html">Calcul TRS gratuit</a></p>
+    </article>
+  </div>
+</section>
+<footer class="site">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <div class="brand"><img src="assets/img/logo-mark.svg" alt="" width="30" height="30" style="filter:invert(1)"><span>Prod<b>Pilot</b></span></div>
+        <p style="max-width:280px">Des outils de pilotage simples pour les PME industrielles. Mesurer juste, comprendre vite, agir court.</p>
+        <p class="small">Kénitra, Maroc<br><a href="mailto:eljayayoub5@gmail.com">eljayayoub5@gmail.com</a></p>
+      </div>
+      <div><h4>Produits</h4>
+        <a href="produits.html#pilotage">Pack Pilotage Production</a>
+        <a href="produits.html#5s">Pack 5S &amp; Audit</a>
+        <a href="produits.html#documents">12 documents</a>
+        <a href="produits.html#ebook">Guide PDF</a>
+      </div>
+      <div><h4>Services</h4>
+        <a href="service-production-kpi-dashboard.html">Tableau de bord KPI</a>
+        <a href="service-oee-trs-dashboard.html">OEE / TRS</a>
+        <a href="service-excel-reporting-automation.html">Automatisation Excel</a>
+        <a href="service-downtime-tracking.html">Suivi des arrêts</a>
+        <a href="outil-trs.html">Calculateur TRS</a>
+      </div>
+      <div><h4>Informations</h4>
+        <a href="a-propos.html">À propos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="commander.html">Commander</a>
+        <a href="paiement.html">Paiement</a>
+        <a href="contact.html">Contact</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgv.html">CGV</a>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 ProdPilot. Tous droits réservés.</span>
+      <span>Fait à Kénitra, Maroc. Paiement par virement bancaire.</span>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('details.faq').forEach(function(d){
+  d.addEventListener('toggle', function(){
+    if(d.open){ document.querySelectorAll('details.faq[open]').forEach(function(o){ if(o!==d) o.open=false; }); }
+  });
+});
+</script>
+</body>
+</html>
