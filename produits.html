@@ -24,19 +24,48 @@
 "areaServed":["MA","FR","BE","CA","TN","SN"],"knowsLanguage":["fr","ar","en"]}
 </script>
 
+<meta name="theme-color" content="#D71920">
 </head>
 <body>
-<header class="site">
-  <div class="container nav">
+<header class="site-header" data-header>
+  <div class="container header-inner">
     <a class="brand" href="index.html" aria-label="ProdPilot">
-      <img src="assets/img/logo-mark.svg" alt="" width="34" height="34">
-      <span>Prod<b>Pilot</b></span>
+      <img src="assets/img/logo-mark.svg" alt="" width="38" height="38">
+      <span class="brand-word">Prod<span>Pilot</span></span>
     </a>
-    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
-    <ul id="menu"><li><a href="index.html">Accueil</a></li><li><a href="produits.html">Produits</a></li><li><a href="services.html">Services</a></li><li><a href="plateforme.html">Plateforme</a></li><li><a href="outil-trs.html">Outil gratuit</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li>
-      <li><a href="en/index.html">EN</a></li>
-      <li><a class="cta" href="commander.html">Commander</a></li>
-    </ul>
+    <nav class="main-nav" aria-label="Navigation">
+      <a href="index.html#plateforme">Plateforme</a>
+      <a href="index.html#modules">Modules</a>
+      <a href="outil-trs.html">Calculateurs</a>
+      <a href="dashboard.html">Démo</a>
+      <a href="index.html#tarifs">Tarifs</a>
+      <a href="articles.html">Ressources</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button class="lang-button" type="button" data-lang-toggle aria-expanded="false" aria-label="Français">FR <span aria-hidden="true">▾</span></button>
+        <div class="lang-menu" data-lang-menu>
+          <a class="is-active" href="index.html" lang="fr">Français</a>
+          <a href="en/index.html" lang="en">English</a>
+          <a href="ar/index.html" lang="ar">العربية</a>
+        </div>
+      </div>
+      <a class="btn btn-ghost btn-sm hide-sm" href="dashboard.html">Se connecter</a>
+      <a class="btn btn-primary btn-sm" href="dashboard.html?trial=1">Essai gratuit</a>
+      <button class="nav-toggle" type="button" data-menu-toggle aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav" data-mobile-nav>
+    <a href="index.html#plateforme">Plateforme</a>
+    <a href="index.html#modules">Modules</a>
+    <a href="outil-trs.html">Calculateurs</a>
+    <a href="dashboard.html">Démo</a>
+    <a href="index.html#tarifs">Tarifs</a>
+    <a href="articles.html">Ressources</a>
+    <div class="mobile-actions">
+      <a class="btn btn-outline btn-sm" href="dashboard.html">Se connecter</a>
+      <a class="btn btn-primary btn-sm" href="dashboard.html?trial=1">Essai gratuit</a>
+    </div>
   </div>
 </header>
 
@@ -178,41 +207,22 @@
   </div>
 </section>
 
-<footer class="site">
+<footer class="site-footer">
   <div class="container">
-    <div class="cols">
-      <div>
-        <div class="brand"><img src="assets/img/logo-mark.svg" alt="" width="30" height="30" style="filter:invert(1)"><span>Prod<b>Pilot</b></span></div>
-        <p style="max-width:280px">Des outils de pilotage simples pour les PME industrielles. Mesurer juste, comprendre vite, agir court.</p>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img src="assets/img/logo-mark.svg" alt="" width="34" height="34"><span class="brand-word">Prod<span>Pilot</span></span></a>
+        <p>La plateforme de performance industrielle pour les PME. Mesurer juste, comprendre vite, agir court.</p>
         <p class="small">Kénitra, Maroc<br><a href="mailto:eljayayoub5@gmail.com">eljayayoub5@gmail.com</a></p>
       </div>
-      <div><h4>Produits</h4>
-        <a href="produits.html#pilotage">Pack Pilotage Production</a>
-        <a href="produits.html#5s">Pack 5S &amp; Audit</a>
-        <a href="produits.html#documents">12 documents</a>
-        <a href="produits.html#ebook">Guide PDF</a>
-      </div>
-      <div><h4>Services</h4>
-        <a href="service-production-kpi-dashboard.html">Tableau de bord KPI</a>
-        <a href="service-oee-trs-dashboard.html">OEE / TRS</a>
-        <a href="service-excel-reporting-automation.html">Automatisation Excel</a>
-        <a href="service-downtime-tracking.html">Suivi des arrêts</a>
-        <a href="outil-trs.html">Calculateur TRS</a>
-      </div>
-      <div><h4>Informations</h4>
-        <a href="a-propos.html">À propos</a>
-        <a href="faq.html">FAQ</a>
-        <a href="commander.html">Commander</a>
-        <a href="paiement.html">Paiement</a>
-        <a href="contact.html">Contact</a>
-        <a href="mentions-legales.html">Mentions légales</a>
-        <a href="confidentialite.html">Confidentialité</a>
-        <a href="cgv.html">CGV</a>
-      </div>
+      <div><h4>Plateforme</h4><a href="dashboard.html">Tableaux de bord</a><a href="outil-trs.html">Calculatrices</a><a href="dashboard.html#bi">Business Intelligence</a><a href="index.html#rapports">Rapports</a></div>
+      <div><h4>Solutions</h4><a href="diagnostic.html">Diagnostic OEE/TRS</a><a href="produits.html">Produits & fichiers</a><a href="services.html">Services</a><a href="index.html#tarifs">Tarifs</a></div>
+      <div><h4>Entreprise</h4><a href="a-propos.html">À propos</a><a href="articles.html">Ressources</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a></div>
     </div>
-    <div class="bottom">
-      <span>© 2026 ProdPilot. Tous droits réservés.</span>
-      <span>Fait à Kénitra, Maroc. Paiement par virement bancaire.</span>
+    <div class="footer-bottom">
+      <span>© 2026 ProdPilot. Tous droits réservés. · Fait à Kénitra, Maroc.</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="cgv.html">CGV</a> · <a href="paiement.html">Paiement</a> · <a href="design-system.html">Design system</a></span>
+      <span class="footer-lang"><a href="index.html" class="is-active">FR</a><a href="en/index.html">EN</a><a href="ar/index.html">AR</a></span>
     </div>
   </div>
 </footer>
@@ -223,5 +233,6 @@ document.querySelectorAll('details.faq').forEach(function(d){
   });
 });
 </script>
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>

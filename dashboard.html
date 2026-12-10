@@ -19,16 +19,16 @@
       <span><span class="brand-word">Prod<span>Pilot</span></span><small>Industrial performance</small></span>
     </a>
     <nav class="app-nav" aria-label="Navigation de l'application">
-      <div class="nav-label">Pilotage</div>
+      <div class="nav-label" data-i18n="side.pilotage">Pilotage</div>
       <a href="#overview" data-tab-link="overview" class="is-active"><span class="ni"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v4h-7zM14 10h7v11h-7zM3 13h7v8H3z"/></svg></span><span data-i18n="nav.overview">Vue d'ensemble</span></a>
       <a href="#oee" data-tab-link="oee"><span class="ni"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><span data-i18n="nav.oee">OEE / TRS</span></a>
       <a href="#quality" data-tab-link="quality"><span class="ni"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span data-i18n="nav.quality">Qualité</span></a>
       <a href="#downtime" data-tab-link="downtime"><span class="ni"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span data-i18n="nav.downtime">Arrêts</span></a>
-      <div class="nav-label">Analyse</div>
+      <div class="nav-label" data-i18n="side.analyse">Analyse</div>
       <a href="#bi" data-tab-link="bi"><span class="ni"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M19 8h-4V4"/></svg></span><span data-i18n="nav.bi">Business Intelligence</span></a>
       <a href="#reports" data-tab-link="reports"><span class="ni"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5"/><path d="M9 13h6M9 17h6M9 9h2"/></svg></span><span data-i18n="nav.reports">Rapports</span></a>
       <a href="outil-trs.html"><span class="ni"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M12 10h2M16 10h.01M8 14h2M12 14h2M16 14h.01M8 18h2M12 18h2"/></svg></span><span data-i18n="nav.calculators">Calculateurs</span></a>
-      <div class="nav-label">Compte</div>
+      <div class="nav-label" data-i18n="side.compte">Compte</div>
       <a href="#settings" data-tab-link="settings"><span class="ni"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.2a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.2a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.2a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.2a1.7 1.7 0 0 0-1.5 1z"/></svg></span><span data-i18n="nav.settings">Paramètres</span></a>
     </nav>
     <div class="app-sidebar-foot">
@@ -59,9 +59,9 @@
         </select>
         <select class="app-select" aria-label="Ligne">
           <option data-i18n="line.all">Toutes les lignes</option>
-          <option>Ligne 1</option>
-          <option selected>Ligne 2</option>
-          <option>Ligne 3</option>
+          <option data-i18n="line.1">Ligne 1</option>
+          <option selected data-i18n="line.2">Ligne 2</option>
+          <option data-i18n="line.3">Ligne 3</option>
         </select>
         <button class="lang-button" type="button" data-lang-toggle aria-expanded="false" aria-label="Langue"><span data-lang-label>FR</span> <span aria-hidden="true">▾</span></button>
         <div class="lang-menu" data-lang-menu style="position:absolute;top:52px;inset-inline-end:16px">
@@ -165,11 +165,11 @@
             <table class="data-table">
               <thead><tr><th data-i18n="th.line">Ligne</th><th data-i18n="th.shift">Équipe</th><th class="num">TRS</th><th class="num" data-i18n="th.avail">Dispo.</th><th class="num" data-i18n="th.perf">Perf.</th><th class="num" data-i18n="th.quality">Qualité</th><th data-i18n="th.status">Statut</th></tr></thead>
               <tbody>
-                <tr><td class="strong">Ligne 1</td><td data-i18n="shift.morning">Matin</td><td class="num">82,1 %</td><td class="num">93,0 %</td><td class="num">90,2 %</td><td class="num">97,9 %</td><td><span class="status ok" data-i18n="status.ok">Conforme</span></td></tr>
-                <tr><td class="strong">Ligne 2</td><td data-i18n="shift.morning">Matin</td><td class="num">79,2 %</td><td class="num">91,8 %</td><td class="num">88,6 %</td><td class="num">97,4 %</td><td><span class="status warn" data-i18n="status.watch">À surveiller</span></td></tr>
-                <tr><td class="strong">Ligne 2</td><td data-i18n="shift.afternoon">Après-midi</td><td class="num">76,8 %</td><td class="num">90,1 %</td><td class="num">87,9 %</td><td class="num">96,9 %</td><td><span class="status warn" data-i18n="status.watch">À surveiller</span></td></tr>
-                <tr><td class="strong">Ligne 3</td><td data-i18n="shift.morning">Matin</td><td class="num">84,6 %</td><td class="num">94,2 %</td><td class="num">91,1 %</td><td class="num">98,4 %</td><td><span class="status ok" data-i18n="status.ok">Conforme</span></td></tr>
-                <tr><td class="strong">Ligne 3</td><td data-i18n="shift.night">Nuit</td><td class="num">71,3 %</td><td class="num">88,4 %</td><td class="num">84,2 %</td><td class="num">95,8 %</td><td><span class="status bad" data-i18n="status.low">Sous objectif</span></td></tr>
+                <tr><td class="strong"><span data-i18n="line.1">Ligne 1</span></td><td data-i18n="shift.morning">Matin</td><td class="num">82,1 %</td><td class="num">93,0 %</td><td class="num">90,2 %</td><td class="num">97,9 %</td><td><span class="status ok" data-i18n="status.ok">Conforme</span></td></tr>
+                <tr><td class="strong"><span data-i18n="line.2">Ligne 2</span></td><td data-i18n="shift.morning">Matin</td><td class="num">79,2 %</td><td class="num">91,8 %</td><td class="num">88,6 %</td><td class="num">97,4 %</td><td><span class="status warn" data-i18n="status.watch">À surveiller</span></td></tr>
+                <tr><td class="strong"><span data-i18n="line.2">Ligne 2</span></td><td data-i18n="shift.afternoon">Après-midi</td><td class="num">76,8 %</td><td class="num">90,1 %</td><td class="num">87,9 %</td><td class="num">96,9 %</td><td><span class="status warn" data-i18n="status.watch">À surveiller</span></td></tr>
+                <tr><td class="strong"><span data-i18n="line.3">Ligne 3</span></td><td data-i18n="shift.morning">Matin</td><td class="num">84,6 %</td><td class="num">94,2 %</td><td class="num">91,1 %</td><td class="num">98,4 %</td><td><span class="status ok" data-i18n="status.ok">Conforme</span></td></tr>
+                <tr><td class="strong"><span data-i18n="line.3">Ligne 3</span></td><td data-i18n="shift.night">Nuit</td><td class="num">71,3 %</td><td class="num">88,4 %</td><td class="num">84,2 %</td><td class="num">95,8 %</td><td><span class="status bad" data-i18n="status.low">Sous objectif</span></td></tr>
               </tbody>
             </table>
           </div>

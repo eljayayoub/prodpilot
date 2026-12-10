@@ -24,19 +24,48 @@
 "areaServed":["MA","FR","BE","CA","TN","SN"],"knowsLanguage":["fr","ar","en"]}
 </script>
 
+<meta name="theme-color" content="#D71920">
 </head>
 <body>
-<header class="site">
-  <div class="container nav">
+<header class="site-header" data-header>
+  <div class="container header-inner">
     <a class="brand" href="index.html" aria-label="ProdPilot">
-      <img src="../assets/img/logo-mark.svg" alt="" width="34" height="34">
-      <span>Prod<b>Pilot</b></span>
+      <img src="../assets/img/logo-mark.svg" alt="" width="38" height="38">
+      <span class="brand-word">Prod<span>Pilot</span></span>
     </a>
-    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
-    <ul id="menu"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li>
-      <li><a href="../index.html">FR</a></li>
-      <li><a class="cta" href="order.html">Get a quote</a></li>
-    </ul>
+    <nav class="main-nav" aria-label="Navigation">
+      <a href="../index.html#plateforme">Platform</a>
+      <a href="../index.html#modules">Modules</a>
+      <a href="../outil-trs.html">Calculators</a>
+      <a href="../dashboard.html">Demo</a>
+      <a href="../index.html#tarifs">Pricing</a>
+      <a href="../articles.html">Resources</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button class="lang-button" type="button" data-lang-toggle aria-expanded="false" aria-label="English">EN <span aria-hidden="true">▾</span></button>
+        <div class="lang-menu" data-lang-menu>
+          <a href="../index.html" lang="fr">Français</a>
+          <a class="is-active" href="index.html" lang="en">English</a>
+          <a href="../ar/index.html" lang="ar">العربية</a>
+        </div>
+      </div>
+      <a class="btn btn-ghost btn-sm hide-sm" href="../dashboard.html">Sign in</a>
+      <a class="btn btn-primary btn-sm" href="../dashboard.html?trial=1">Free trial</a>
+      <button class="nav-toggle" type="button" data-menu-toggle aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav" data-mobile-nav>
+    <a href="../index.html#plateforme">Platform</a>
+    <a href="../index.html#modules">Modules</a>
+    <a href="../outil-trs.html">Calculators</a>
+    <a href="../dashboard.html">Demo</a>
+    <a href="../index.html#tarifs">Pricing</a>
+    <a href="../articles.html">Resources</a>
+    <div class="mobile-actions">
+      <a class="btn btn-outline btn-sm" href="../dashboard.html">Sign in</a>
+      <a class="btn btn-primary btn-sm" href="../dashboard.html?trial=1">Free trial</a>
+    </div>
   </div>
 </header>
 
@@ -48,35 +77,35 @@
   </div>
 </section>
 <section class="section" style="padding-top:10px"><div class="container"><div class="service-list"><a class="svc" href="service-production-kpi-dashboard.html">
-  <div class="ico">📊</div>
+  <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
   <div><h3>Production KPI Dashboard</h3><p>One screen to see where your plant stands: output, quality, delivery, downtime. No ERP, no subscription.</p>
   <div class="meta">€190 · 5 business days</div></div>
 </a><a class="svc" href="service-oee-trs-dashboard.html">
-  <div class="ico">📈</div>
+  <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
   <div><h3>OEE / TRS Dashboard</h3><p>OEE calculated correctly, broken down into three factors, with the loss Pareto that tells you where to act.</p>
   <div class="meta">€290 · 7 business days</div></div>
 </a><a class="svc" href="service-excel-reporting-automation.html">
-  <div class="ico">⚙️</div>
+  <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.2a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.2a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.2a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.2a1.7 1.7 0 0 0-1.5 1z"/></svg></div>
   <div><h3>Production Reporting Automation</h3><p>Your reports fill themselves from the data you enter, with no manual copy-paste and no formula errors.</p>
   <div class="meta">€140 · 3–5 business days</div></div>
 </a><a class="svc" href="service-downtime-tracking.html">
-  <div class="ico">⏱</div>
+  <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
   <div><h3>Downtime Tracking System</h3><p>A downtime log that is quick to fill, an automatic Pareto and a shift handover report.</p>
   <div class="meta">€190 · 5 business days</div></div>
 </a><a class="svc" href="service-ftq-ppm-system.html">
-  <div class="ico">🎯</div>
+  <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
   <div><h3>FTQ & PPM System</h3><p>Measure first-time quality and customer-visible defects, with a cost-based Pareto.</p>
   <div class="meta">€150 · 4–5 business days</div></div>
 </a><a class="svc" href="service-5s-audit-templates.html">
-  <div class="ico">🧹</div>
+  <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v4h-7zM14 10h7v11h-7zM3 13h7v8H3z"/></svg></div>
   <div><h3>5S Audit Templates</h3><p>An audit grid that measures facts, a radar by area and a tracked action plan.</p>
   <div class="meta">€100 · 2–3 business days</div></div>
 </a><a class="svc" href="service-production-planning-tools.html">
-  <div class="ico">🗓</div>
+  <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
   <div><h3>Production Planning & Tracking Tools</h3><p>A simple plan that shows real load, delays and what can actually ship this week.</p>
   <div class="meta">€150 · 5 business days</div></div>
 </a><a class="svc" href="service-python-production-tools.html">
-  <div class="ico">🐍</div>
+  <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.2a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.2a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.2a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.2a1.7 1.7 0 0 0-1.5 1z"/></svg></div>
   <div><h3>Python Production Management Tools</h3><p>File consolidation, data cleaning, report generation: what Excel cannot do reliably.</p>
   <div class="meta">€330 · 7–10 business days</div></div>
 </a></div></div></section>
@@ -92,41 +121,22 @@
 <div class="step"><h3>Build &amp; handover</h3><p>Tested on your data, training included, 15 days of fixes.</p></div>
 </div></div></section>
 
-<footer class="site">
+<footer class="site-footer">
   <div class="container">
-    <div class="cols">
-      <div>
-        <div class="brand"><img src="../assets/img/logo-mark.svg" alt="" width="30" height="30" style="filter:invert(1)"><span>Prod<b>Pilot</b></span></div>
-        <p style="max-width:280px">Simple production management tools for manufacturing SMEs. Measure right, understand fast, act short.</p>
-        <p class="small">Kénitra, Maroc<br><a href="mailto:eljayayoub5@gmail.com">eljayayoub5@gmail.com</a></p>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img src="../assets/img/logo-mark.svg" alt="" width="34" height="34"><span class="brand-word">Prod<span>Pilot</span></span></a>
+        <p>The industrial performance platform for SMEs. Measure right, understand fast, act short.</p>
+        <p class="small">Kénitra, Morocco<br><a href="mailto:eljayayoub5@gmail.com">eljayayoub5@gmail.com</a></p>
       </div>
-      <div><h4>Products</h4>
-        <a href="../produits.html#pilotage">Pack Pilotage Production</a>
-        <a href="../produits.html#5s">Pack 5S &amp; Audit</a>
-        <a href="../produits.html#documents">12 documents</a>
-        <a href="../produits.html#ebook">Guide PDF</a>
-      </div>
-      <div><h4>Services</h4>
-        <a href="../service-production-kpi-dashboard.html">Tableau de bord KPI</a>
-        <a href="../service-oee-trs-dashboard.html">OEE / TRS</a>
-        <a href="../service-excel-reporting-automation.html">Automatisation Excel</a>
-        <a href="../service-downtime-tracking.html">Suivi des arrêts</a>
-        <a href="../outil-trs.html">Calculateur TRS</a>
-      </div>
-      <div><h4>Information</h4>
-        <a href="../a-propos.html">À propos</a>
-        <a href="../faq.html">FAQ</a>
-        <a href="../commander.html">Commander</a>
-        <a href="../paiement.html">Paiement</a>
-        <a href="../contact.html">Contact</a>
-        <a href="../mentions-legales.html">Mentions légales</a>
-        <a href="../confidentialite.html">Confidentialité</a>
-        <a href="../cgv.html">CGV</a>
-      </div>
+      <div><h4>Platform</h4><a href="../dashboard.html">Dashboards</a><a href="../outil-trs.html">Calculators</a><a href="../dashboard.html#bi">Business Intelligence</a><a href="../index.html#rapports">Reports</a></div>
+      <div><h4>Solutions</h4><a href="../diagnostic.html">OEE/TRS diagnostic</a><a href="../produits.html">Products & files</a><a href="../services.html">Services</a><a href="../index.html#tarifs">Pricing</a></div>
+      <div><h4>Company</h4><a href="../a-propos.html">About</a><a href="../articles.html">Resources</a><a href="../contact.html">Contact</a><a href="../faq.html">FAQ</a></div>
     </div>
-    <div class="bottom">
-      <span>© 2026 ProdPilot. All rights reserved.</span>
-      <span>Fait à Kénitra, Maroc. Paiement par virement bancaire.</span>
+    <div class="footer-bottom">
+      <span>© 2026 ProdPilot. All rights reserved. · Made in Kénitra, Morocco.</span>
+      <span><a href="../mentions-legales.html">Legal</a> · <a href="../confidentialite.html">Privacy</a> · <a href="../cgv.html">Terms</a> · <a href="../paiement.html">Payment</a> · <a href="../design-system.html">Design system</a></span>
+      <span class="footer-lang"><a href="../index.html">FR</a><a href="index.html" class="is-active">EN</a><a href="../ar/index.html">AR</a></span>
     </div>
   </div>
 </footer>
@@ -137,5 +147,6 @@ document.querySelectorAll('details.faq').forEach(function(d){
   });
 });
 </script>
+<script src="../assets/js/site.js" defer></script>
 </body>
 </html>

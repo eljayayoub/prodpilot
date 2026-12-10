@@ -9,10 +9,10 @@
 <link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/style.css">
 <style>
-  .pp-hero{background:linear-gradient(135deg,#0f172a,#1e3a8a);color:#fff;border-radius:18px;padding:36px 28px;margin:24px 0}
+  .pp-hero{background:linear-gradient(135deg,#8F1015,#D71920);color:#fff;border-radius:18px;padding:36px 28px;margin:24px 0}
   .pp-hero h1{color:#fff;margin:6px 0 10px;font-size:clamp(24px,4vw,38px)}
-  .pp-hero p{color:#dbeafe;max-width:760px}
-  .pp-badge{display:inline-block;background:#1d4ed8;color:#fff;border-radius:999px;padding:4px 12px;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+  .pp-hero p{color:rgba(255,255,255,.84);max-width:760px}
+  .pp-badge{display:inline-block;background:rgba(255,255,255,.16);color:#fff;border-radius:999px;padding:4px 12px;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
   .pp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:18px 0}
   .pp-card{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:18px}
   .pp-card h3{margin:0 0 6px;font-size:16px}
@@ -23,28 +23,57 @@
   .pp-calc input{width:100%;padding:9px;border:1px solid #d1d5db;border-radius:8px;font:inherit}
   .pp-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:14px}
   .pp-kpi{background:#f8fafc;border:1px solid #e5e7eb;border-radius:10px;padding:10px}
-  .pp-kpi b{display:block;font-size:22px;color:#1d4ed8}
+  .pp-kpi b{display:block;font-size:22px;color:var(--red-600)}
   .pp-warn{background:#fffbeb;border:1px solid #fde68a;color:#92400e;border-radius:10px;padding:10px;margin-top:10px;font-size:13px}
   .pp-plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0}
   .pp-plan{border:1px solid #e5e7eb;border-radius:14px;padding:18px;background:#fff}
-  .pp-plan .price{font-size:26px;font-weight:800;color:#0f172a}
+  .pp-plan .price{font-size:26px;font-weight:800;color:var(--ink)}
   .pp-plan ul{padding-left:18px;color:#374151;font-size:14px}
-  .pp-note{background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a;border-radius:12px;padding:14px;margin:18px 0;font-size:14px}
+  .pp-note{background:var(--red-50);border:1px solid var(--red-100);color:var(--red-800);border-radius:12px;padding:14px;margin:18px 0;font-size:14px}
   @media(max-width:640px){.pp-hero{padding:24px 16px}}
 </style>
+<meta name="theme-color" content="#D71920">
 </head>
 <body>
-<header class="site">
-  <div class="container nav">
+<header class="site-header" data-header>
+  <div class="container header-inner">
     <a class="brand" href="index.html" aria-label="ProdPilot">
-      <img src="assets/img/logo-mark.svg" alt="" width="34" height="34">
-      <span>Prod<b>Pilot</b></span>
+      <img src="assets/img/logo-mark.svg" alt="" width="38" height="38">
+      <span class="brand-word">Prod<span>Pilot</span></span>
     </a>
-    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
-    <ul id="menu"><li><a href="index.html">Accueil</a></li><li><a href="produits.html">Produits</a></li><li><a href="services.html">Services</a></li><li><a href="plateforme.html">Plateforme</a></li><li><a href="outil-trs.html">Outil gratuit</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li>
-      <li><a href="en/index.html">EN</a></li>
-      <li><a class="cta" href="commander.html">Commander</a></li>
-    </ul>
+    <nav class="main-nav" aria-label="Navigation">
+      <a href="plateforme.html" class="is-active">Plateforme</a>
+      <a href="index.html#modules">Modules</a>
+      <a href="outil-trs.html">Calculateurs</a>
+      <a href="dashboard.html">Démo</a>
+      <a href="index.html#tarifs">Tarifs</a>
+      <a href="articles.html">Ressources</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button class="lang-button" type="button" data-lang-toggle aria-expanded="false" aria-label="Français">FR <span aria-hidden="true">▾</span></button>
+        <div class="lang-menu" data-lang-menu>
+          <a class="is-active" href="index.html" lang="fr">Français</a>
+          <a href="en/index.html" lang="en">English</a>
+          <a href="ar/index.html" lang="ar">العربية</a>
+        </div>
+      </div>
+      <a class="btn btn-ghost btn-sm hide-sm" href="dashboard.html">Se connecter</a>
+      <a class="btn btn-primary btn-sm" href="#acces">Essai gratuit</a>
+      <button class="nav-toggle" type="button" data-menu-toggle aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav" data-mobile-nav>
+    <a href="plateforme.html" class="is-active">Plateforme</a>
+    <a href="index.html#modules">Modules</a>
+    <a href="outil-trs.html">Calculateurs</a>
+    <a href="dashboard.html">Démo</a>
+    <a href="index.html#tarifs">Tarifs</a>
+    <a href="articles.html">Ressources</a>
+    <div class="mobile-actions">
+      <a class="btn btn-outline btn-sm" href="dashboard.html">Se connecter</a>
+      <a class="btn btn-primary btn-sm" href="#acces">Essai gratuit</a>
+    </div>
   </div>
 </header>
 
@@ -55,7 +84,7 @@
     <p>OEE/TRS, 40+ calculatrices industrielles, indicateurs personnalisés, tableaux de bord BI,
       rapports PDF et Excel à votre nom et à celui de votre projet. Essai gratuit, données isolées
       par usine, interface française, arabe (RTL) et anglaise.</p>
-    <p><a class="btn" href="mailto:eljayayoub5@gmail.com?subject=Acc%C3%A8s%20plateforme%20ProdPilot">Demander un accès</a>
+    <p><a class="btn btn-light" href="#acces">Demander un accès</a>
 <a class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.55)" href="dashboard.html">Voir la démo (données fictives)</a></p>
   </section>
 
@@ -98,26 +127,44 @@
     L'accès se fait sur demande. L'essai gratuit (14 jours par défaut, modifiable par l'administrateur)
     conserve vos données à l'expiration et permet leur export.
   </div>
+
+  <section id="acces" style="max-width:720px;margin:26px auto 10px">
+    <div class="panel" style="padding:26px">
+      <div class="eyebrow">Essai gratuit · 14 jours</div>
+      <h2 style="font-size:26px;margin-bottom:6px">Demander un accès</h2>
+      <p class="muted" style="font-size:14px">Nous créons votre espace, importons votre première ligne et vous accompagnons pour la première saisie. Réponse sous 24 h ouvrées.</p>
+      <form class="form" id="access-form">
+        <div class="form-grid">
+          <div class="field"><label for="ac-name">Nom et prénom *</label><input id="ac-name" required autocomplete="name"></div>
+          <div class="field"><label for="ac-company">Entreprise / usine *</label><input id="ac-company" required autocomplete="organization"></div>
+          <div class="field"><label for="ac-email">E-mail professionnel *</label><input id="ac-email" type="email" required autocomplete="email"></div>
+          <div class="field"><label for="ac-lines">Nombre de lignes / ateliers</label><input id="ac-lines" type="number" min="1" placeholder="Ex. 2"></div>
+          <div class="field full"><label for="ac-need">Contexte (optionnel)</label><textarea id="ac-need" placeholder="Produits, équipes, indicateurs suivis aujourd'hui…"></textarea></div>
+        </div>
+        <div class="btn-row" style="margin-top:4px"><button class="btn btn-primary" type="submit">Envoyer la demande</button><a class="btn btn-outline" href="dashboard.html">Voir la démo d'abord</a></div>
+        <p class="small muted" style="margin:12px 0 0">Le bouton ouvre votre messagerie avec la demande pré-remplie. Aucune donnée n'est stockée sur ce site.</p>
+      </form>
+    </div>
+  </section>
 </main>
 
-<footer class="site">
+<footer class="site-footer">
   <div class="container">
-    <div class="cols">
-      <div><h4>ProdPilot</h4><p>Pilotage de production pour PME industrielles.</p></div>
-      <div><h4>Produits</h4>
-        <a href="produits.html">Packs et outils</a>
-        <a href="plateforme.html">Plateforme</a>
-        <a href="diagnostic.html">Diagnostic 990 MAD</a>
-        <a href="trs-gratuit.html">TRS gratuit</a>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img src="assets/img/logo-mark.svg" alt="" width="34" height="34"><span class="brand-word">Prod<span>Pilot</span></span></a>
+        <p>La plateforme de performance industrielle pour les PME. Mesurer juste, comprendre vite, agir court.</p>
+        <p class="small">Kénitra, Maroc<br><a href="mailto:eljayayoub5@gmail.com">eljayayoub5@gmail.com</a></p>
       </div>
-      <div><h4>Informations</h4>
-        <a href="a-propos.html">À propos</a>
-        <a href="contact.html">Contact</a>
-        <a href="mentions-legales.html">Mentions légales</a>
-        <a href="confidentialite.html">Confidentialité</a>
-      </div>
+      <div><h4>Plateforme</h4><a href="dashboard.html">Tableaux de bord</a><a href="outil-trs.html">Calculatrices</a><a href="dashboard.html#bi">Business Intelligence</a><a href="index.html#rapports">Rapports</a></div>
+      <div><h4>Solutions</h4><a href="diagnostic.html">Diagnostic OEE/TRS</a><a href="produits.html">Produits & fichiers</a><a href="services.html">Services</a><a href="index.html#tarifs">Tarifs</a></div>
+      <div><h4>Entreprise</h4><a href="a-propos.html">À propos</a><a href="articles.html">Ressources</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a></div>
     </div>
-    <div class="bottom"><span>© 2026 ProdPilot. Tous droits réservés.</span><span>Fait à Kénitra, Maroc.</span></div>
+    <div class="footer-bottom">
+      <span>© 2026 ProdPilot. Tous droits réservés. · Fait à Kénitra, Maroc.</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="cgv.html">CGV</a> · <a href="paiement.html">Paiement</a> · <a href="design-system.html">Design system</a></span>
+      <span class="footer-lang"><a href="index.html" class="is-active">FR</a><a href="en/index.html">EN</a><a href="ar/index.html">AR</a></span>
+    </div>
   </div>
 </footer>
 
@@ -148,6 +195,25 @@
   }
   ids.forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
   calc();
+})();
+</script>
+<script src="assets/js/site.js" defer></script>
+
+<script>
+(function(){
+  var f=document.getElementById('access-form');
+  if(!f) return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('ac-name').value.trim();
+    var company=document.getElementById('ac-company').value.trim();
+    var email=document.getElementById('ac-email').value.trim();
+    var lines=document.getElementById('ac-lines').value.trim();
+    var need=document.getElementById('ac-need').value.trim();
+    var subject='Demande d\'accès plateforme ProdPilot — '+company;
+    var body='Bonjour,\n\nJe souhaite un accès à la plateforme ProdPilot.\n\nNom : '+name+'\nEntreprise : '+company+'\nE-mail : '+email+'\nLignes / ateliers : '+(lines||'à préciser')+'\nContexte : '+(need||'à préciser')+'\n\nMerci.';
+    location.href='mailto:eljayayoub5@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  });
 })();
 </script>
 </body>
