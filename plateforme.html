@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plateforme — pilotage industriel, BI et rapports | ProdPilot</title>
+<meta name="description" content="ProdPilot Platform : OEE/TRS, 40+ calculatrices industrielles, KPI Builder, tableaux de bord BI, rapports PDF/Excel, essai gratuit. FR / AR / EN.">
+<link rel="canonical" href="https://eljayayoub.github.io/prodpilot/plateforme.html">
+<link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .pp-hero{background:linear-gradient(135deg,#0f172a,#1e3a8a);color:#fff;border-radius:18px;padding:36px 28px;margin:24px 0}
+  .pp-hero h1{color:#fff;margin:6px 0 10px;font-size:clamp(24px,4vw,38px)}
+  .pp-hero p{color:#dbeafe;max-width:760px}
+  .pp-badge{display:inline-block;background:#1d4ed8;color:#fff;border-radius:999px;padding:4px 12px;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+  .pp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:18px 0}
+  .pp-card{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:18px}
+  .pp-card h3{margin:0 0 6px;font-size:16px}
+  .pp-card p{margin:0;color:#4b5563;font-size:14px}
+  .pp-calc{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:20px;margin:22px 0}
+  .pp-calc .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+  .pp-calc label{display:block;font-size:12px;color:#374151;margin-bottom:4px}
+  .pp-calc input{width:100%;padding:9px;border:1px solid #d1d5db;border-radius:8px;font:inherit}
+  .pp-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:14px}
+  .pp-kpi{background:#f8fafc;border:1px solid #e5e7eb;border-radius:10px;padding:10px}
+  .pp-kpi b{display:block;font-size:22px;color:#1d4ed8}
+  .pp-warn{background:#fffbeb;border:1px solid #fde68a;color:#92400e;border-radius:10px;padding:10px;margin-top:10px;font-size:13px}
+  .pp-plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0}
+  .pp-plan{border:1px solid #e5e7eb;border-radius:14px;padding:18px;background:#fff}
+  .pp-plan .price{font-size:26px;font-weight:800;color:#0f172a}
+  .pp-plan ul{padding-left:18px;color:#374151;font-size:14px}
+  .pp-note{background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a;border-radius:12px;padding:14px;margin:18px 0;font-size:14px}
+  @media(max-width:640px){.pp-hero{padding:24px 16px}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="ProdPilot">
+      <img src="assets/img/logo-mark.svg" alt="" width="34" height="34">
+      <span>Prod<b>Pilot</b></span>
+    </a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    <ul id="menu"><li><a href="index.html">Accueil</a></li><li><a href="produits.html">Produits</a></li><li><a href="services.html">Services</a></li><li><a href="plateforme.html">Plateforme</a></li><li><a href="outil-trs.html">Outil gratuit</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li>
+      <li><a href="en/index.html">EN</a></li>
+      <li><a class="cta" href="commander.html">Commander</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="container">
+  <section class="pp-hero">
+    <span class="pp-badge">Plateforme — démonstration locale</span>
+    <h1>Pilotez votre production, pas seulement vos chiffres</h1>
+    <p>OEE/TRS, 40+ calculatrices industrielles, indicateurs personnalisés, tableaux de bord BI,
+      rapports PDF et Excel à votre nom et à celui de votre projet. Essai gratuit, données isolées
+      par usine, interface française, arabe (RTL) et anglaise.</p>
+    <p><a class="btn" href="mailto:eljayayoub5@gmail.com?subject=Acc%C3%A8s%20plateforme%20ProdPilot">Demander un accès</a></p>
+  </section>
+
+  <section class="pp-calc">
+    <h2>Calcul OEE immédiat (dans votre navigateur)</h2>
+    <p style="color:#6b7280;font-size:14px;margin-top:0">Mêmes formules que la plateforme. Aucune donnée n'est envoyée.</p>
+    <div class="row">
+      <div><label>Temps planifié (min)</label><input id="pl" type="number" value="480" min="0"></div>
+      <div><label>Arrêts (min)</label><input id="dt" type="number" value="45" min="0"></div>
+      <div><label>Cycle idéal (s)</label><input id="cy" type="number" value="30" min="0" step="0.1"></div>
+      <div><label>Production totale</label><input id="tt" type="number" value="800" min="0"></div>
+      <div><label>Pièces bonnes</label><input id="gd" type="number" value="720" min="0"></div>
+    </div>
+    <div class="pp-out" id="out"></div>
+    <div id="warn"></div>
+  </section>
+
+  <section class="pp-grid">
+    <div class="pp-card"><h3>40+ calculatrices</h3><p>OEE, TRS, disponibilité, performance, qualité, FTQ, FPY, PPM, MTBF, MTTR, OTIF, rotation des stocks… formule, exemple et interprétation.</p></div>
+    <div class="pp-card"><h3>KPI Builder</h3><p>Créez vos propres indicateurs avec une formule sûre, une cible et des seuils d'alerte — sans modifier le code.</p></div>
+    <div class="pp-card"><h3>Business Intelligence</h3><p>Lignes, barres, Pareto, camembert, heatmap, jauges. Filtres par ligne, poste et période, comparaisons et drill-down.</p></div>
+    <div class="pp-card"><h3>Rapports</h3><p>PDF et Excel avec nom de l'utilisateur, usine, projet, période, source et notes. Sections au choix.</p></div>
+    <div class="pp-card"><h3>Isolation par usine</h3><p>Chaque espace est cloisonné : un utilisateur ne voit jamais les données d'un autre client.</p></div>
+    <div class="pp-card"><h3>FR / AR / EN</h3><p>Français par défaut, arabe avec affichage RTL, anglais — interface et rapports inclus.</p></div>
+  </section>
+
+  <h2>Plans</h2>
+  <div class="pp-plans">
+    <div class="pp-plan"><h3>Starter</h3><div class="price">290 <small>MAD / mois</small></div>
+      <ul><li>1 usine</li><li>3 projets</li><li>Calculatrices</li><li>OEE / TRS</li><li>Rapports PDF</li></ul></div>
+    <div class="pp-plan"><h3>Pro</h3><div class="price">690 <small>MAD / mois</small></div>
+      <ul><li>3 usines</li><li>Projets illimités</li><li>KPI Builder</li><li>BI et alertes</li><li>Rapports PDF + Excel</li></ul></div>
+    <div class="pp-plan"><h3>Factory</h3><div class="price">1 490 <small>MAD / mois</small></div>
+      <ul><li>Usines illimitées</li><li>Utilisateurs illimités</li><li>BI avancé</li><li>API (à venir)</li><li>Support prioritaire</li></ul></div>
+  </div>
+
+  <div class="pp-note">
+    <strong>Transparence :</strong> cette page décrit la plateforme et son offre. L'application fonctionne
+    aujourd'hui en local ; aucun paiement en ligne n'est activé et aucun abonnement n'est débité.
+    L'accès se fait sur demande. L'essai gratuit (14 jours par défaut, modifiable par l'administrateur)
+    conserve vos données à l'expiration et permet leur export.
+  </div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="cols">
+      <div><h4>ProdPilot</h4><p>Pilotage de production pour PME industrielles.</p></div>
+      <div><h4>Produits</h4>
+        <a href="produits.html">Packs et outils</a>
+        <a href="plateforme.html">Plateforme</a>
+        <a href="diagnostic.html">Diagnostic 990 MAD</a>
+        <a href="trs-gratuit.html">TRS gratuit</a>
+      </div>
+      <div><h4>Informations</h4>
+        <a href="a-propos.html">À propos</a>
+        <a href="contact.html">Contact</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+      </div>
+    </div>
+    <div class="bottom"><span>© 2026 ProdPilot. Tous droits réservés.</span><span>Fait à Kénitra, Maroc.</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var ids=['pl','dt','cy','tt','gd'];
+  function num(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)?v:0;}
+  function fmt(v){return (Math.round(v*10)/10).toLocaleString('fr-FR');}
+  function calc(){
+    var pl=num('pl'),dt=num('dt'),cy=num('cy'),tt=num('tt'),gd=num('gd');
+    var out=document.getElementById('out'), warn=document.getElementById('warn');
+    var msgs=[];
+    if(pl<=0){out.innerHTML='';warn.innerHTML='<div class="pp-warn">Temps planifié nul : OEE impossible à calculer.</div>';return;}
+    var op=pl-dt;
+    if(op<=0){out.innerHTML='';warn.innerHTML='<div class="pp-warn">Arrêts ≥ temps planifié : plus de temps de fonctionnement.</div>';return;}
+    if(tt<=0){out.innerHTML='';warn.innerHTML='<div class="pp-warn">Production totale nulle : performance et qualité indéfinies.</div>';return;}
+    var a=op/pl, p=(cy*tt)/(op*60), q=gd/tt;
+    if(cy<=0){p=0;msgs.push('Cycle idéal nul : performance non calculable.');}
+    if(p>1.0001){msgs.push('Performance > 100 % : vérifiez le cycle idéal ou les quantités.');}
+    if(gd>tt){msgs.push('Pièces bonnes > production totale : données incohérentes.');}
+    if(q>1){q=1;}
+    var oee=a*p*q*100;
+    out.innerHTML='<div class="pp-kpi">Disponibilité<b>'+fmt(a*100)+' %</b></div>'
+      +'<div class="pp-kpi">Performance<b>'+fmt(p*100)+' %</b></div>'
+      +'<div class="pp-kpi">Qualité<b>'+fmt(q*100)+' %</b></div>'
+      +'<div class="pp-kpi">OEE / TRS<b>'+fmt(oee)+' %</b></div>';
+    warn.innerHTML=msgs.length?'<div class="pp-warn">'+msgs.join(' ')+'</div>':'';
+  }
+  ids.forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+  calc();
+})();
+</script>
+</body>
+</html>

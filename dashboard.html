@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard — ProdPilot</title>
+<meta name="description" content="Démo interactive du dashboard ProdPilot : OEE/TRS, qualité, arrêts, Business Intelligence et rapports.">
+<meta name="theme-color" content="#D71920">
+<link rel="canonical" href="https://eljayayoub.github.io/prodpilot/plateforme.html">
+<meta name="robots" content="noindex,follow">
+<link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="app-body">
+<div class="app-shell">
+  <aside class="app-sidebar" id="app-sidebar">
+    <a class="app-brand" href="index.html" aria-label="ProdPilot">
+      <img src="assets/img/logo-mark.svg" alt="" width="34" height="34">
+      <span><span class="brand-word">Prod<span>Pilot</span></span><small>Industrial performance</small></span>
+    </a>
+    <nav class="app-nav" aria-label="Navigation de l'application">
+      <div class="nav-label">Pilotage</div>
+      <a href="#overview" data-tab-link="overview" class="is-active"><span class="ni"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v4h-7zM14 10h7v11h-7zM3 13h7v8H3z"/></svg></span><span data-i18n="nav.overview">Vue d'ensemble</span></a>
+      <a href="#oee" data-tab-link="oee"><span class="ni"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><span data-i18n="nav.oee">OEE / TRS</span></a>
+      <a href="#quality" data-tab-link="quality"><span class="ni"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span data-i18n="nav.quality">Qualité</span></a>
+      <a href="#downtime" data-tab-link="downtime"><span class="ni"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span data-i18n="nav.downtime">Arrêts</span></a>
+      <div class="nav-label">Analyse</div>
+      <a href="#bi" data-tab-link="bi"><span class="ni"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M19 8h-4V4"/></svg></span><span data-i18n="nav.bi">Business Intelligence</span></a>
+      <a href="#reports" data-tab-link="reports"><span class="ni"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5"/><path d="M9 13h6M9 17h6M9 9h2"/></svg></span><span data-i18n="nav.reports">Rapports</span></a>
+      <a href="outil-trs.html"><span class="ni"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M12 10h2M16 10h.01M8 14h2M12 14h2M16 14h.01M8 18h2M12 18h2"/></svg></span><span data-i18n="nav.calculators">Calculateurs</span></a>
+      <div class="nav-label">Compte</div>
+      <a href="#settings" data-tab-link="settings"><span class="ni"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.2a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.2a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.2a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.2a1.7 1.7 0 0 0-1.5 1z"/></svg></span><span data-i18n="nav.settings">Paramètres</span></a>
+    </nav>
+    <div class="app-sidebar-foot">
+      <b data-i18n="side.trial">Essai gratuit · 14 jours</b>
+      <span data-i18n="side.trialSub">Démo interactive, données fictives.</span>
+      <a class="btn btn-primary btn-sm btn-block" style="margin-top:8px" href="index.html#tarifs" data-i18n="side.upgrade">Voir les plans</a>
+    </div>
+  </aside>
+  <div class="app-mobile-overlay" data-overlay></div>
+
+  <main class="app-main">
+    <header class="app-topbar">
+      <div class="app-topbar-left">
+        <button class="app-menu-toggle" type="button" data-app-menu aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div>
+          <div class="crumb"><span data-i18n="top.plant">Usine de Kénitra</span> · <span data-i18n="top.line">Ligne 2</span></div>
+          <h1 data-i18n="top.title">Vue d'ensemble</h1>
+        </div>
+      </div>
+      <div class="app-topbar-right">
+        <span class="demo-badge"><i></i><span data-i18n="top.demo">Démo</span></span>
+        <select class="app-select" aria-label="Période" data-period>
+          <option value="7" data-i18n="period.7">7 jours</option>
+          <option value="14" selected data-i18n="period.14">14 jours</option>
+          <option value="30" data-i18n="period.30">30 jours</option>
+        </select>
+        <select class="app-select" aria-label="Ligne">
+          <option data-i18n="line.all">Toutes les lignes</option>
+          <option>Ligne 1</option>
+          <option selected>Ligne 2</option>
+          <option>Ligne 3</option>
+        </select>
+        <button class="lang-button" type="button" data-lang-toggle aria-expanded="false" aria-label="Langue"><span data-lang-label>FR</span> <span aria-hidden="true">▾</span></button>
+        <div class="lang-menu" data-lang-menu style="position:absolute;top:52px;inset-inline-end:16px">
+          <a href="#" data-set-lang="fr">Français</a>
+          <a href="#" data-set-lang="en">English</a>
+          <a href="#" data-set-lang="ar">العربية</a>
+        </div>
+        <span class="avatar" title="Ayoub Eljay">AE</span>
+      </div>
+    </header>
+
+    <div class="app-content">
+      <div class="app-page-head">
+        <div>
+          <h2 data-i18n="page.title">Vue d'ensemble</h2>
+          <p><span data-i18n="page.sub">Semaine 49 · 5 jours de production · données de démonstration</span></p>
+        </div>
+        <div class="app-page-actions">
+          <a class="btn btn-outline btn-sm" href="index.html#rapports" data-i18n="page.reports">Rapports</a>
+          <a class="btn btn-primary btn-sm" href="outil-trs.html" data-i18n="page.entry">Nouvelle saisie</a>
+        </div>
+      </div>
+
+      <section class="kpi-grid" aria-label="Indicateurs clés">
+        <article class="kpi-card">
+          <div class="kpi-top"><span class="kpi-label" data-i18n="kpi.oee">TRS</span><span class="kpi-target" data-i18n="kpi.target">Cible 85 %</span></div>
+          <div class="kpi-value">78,4<small>%</small></div>
+          <div class="kpi-meta"><span class="kpi-delta up">↑ 6,2 pts</span><span data-i18n="kpi.vs">vs semaine dernière</span></div>
+          <div class="kpi-spark" data-spark="oee"></div>
+          <button class="kpi-link" type="button" data-tab-target="oee" aria-label="Voir le détail OEE"></button>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-top"><span class="kpi-label" data-i18n="kpi.avail">Disponibilité</span><span class="kpi-target" data-i18n="kpi.targetAvail">Cible 92 %</span></div>
+          <div class="kpi-value">91,2<small>%</small></div>
+          <div class="kpi-meta"><span class="kpi-delta up">↑ 2,1 pts</span><span data-i18n="kpi.vs">vs semaine dernière</span></div>
+          <div class="kpi-spark" data-spark="avail"></div>
+          <button class="kpi-link" type="button" data-tab-target="downtime" aria-label="Voir les arrêts"></button>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-top"><span class="kpi-label" data-i18n="kpi.perf">Performance</span><span class="kpi-target" data-i18n="kpi.targetPerf">Cible 90 %</span></div>
+          <div class="kpi-value">88,1<small>%</small></div>
+          <div class="kpi-meta"><span class="kpi-delta down">↓ 1,2 pts</span><span data-i18n="kpi.vs">vs semaine dernière</span></div>
+          <div class="kpi-spark" data-spark="perf"></div>
+          <button class="kpi-link" type="button" data-tab-target="oee" aria-label="Voir le détail performance"></button>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-top"><span class="kpi-label" data-i18n="kpi.quality">Qualité</span><span class="kpi-target" data-i18n="kpi.targetQuality">Cible 97 %</span></div>
+          <div class="kpi-value">96,8<small>%</small></div>
+          <div class="kpi-meta"><span class="kpi-delta up">↑ 0,4 pts</span><span data-i18n="kpi.vs">vs semaine dernière</span></div>
+          <div class="kpi-spark" data-spark="quality"></div>
+          <button class="kpi-link" type="button" data-tab-target="quality" aria-label="Voir la qualité"></button>
+        </article>
+      </section>
+
+      <nav class="tabs" role="tablist" aria-label="Sections du dashboard">
+        <button class="tab is-active" type="button" role="tab" data-tab="overview" data-i18n="tab.overview">Vue d'ensemble</button>
+        <button class="tab" type="button" role="tab" data-tab="oee" data-i18n="tab.oee">OEE / TRS</button>
+        <button class="tab" type="button" role="tab" data-tab="quality" data-i18n="tab.quality">Qualité</button>
+        <button class="tab" type="button" role="tab" data-tab="downtime" data-i18n="tab.downtime">Arrêts</button>
+        <button class="tab" type="button" role="tab" data-tab="bi" data-i18n="tab.bi">Business Intelligence</button>
+        <button class="tab" type="button" role="tab" data-tab="reports" data-i18n="tab.reports">Rapports</button>
+        <button class="tab" type="button" role="tab" data-tab="settings" data-i18n="tab.settings">Paramètres</button>
+      </nav>
+
+      <div class="tab-panel is-active" data-panel="overview">
+        <div class="dash-grid">
+          <section class="panel">
+            <div class="panel-head">
+              <div><h3 data-i18n="chart.title">TRS — 14 derniers jours</h3><div class="small" data-i18n="chart.sub">Ligne 2 · toutes équipes</div></div>
+              <div class="tabs" style="border:0;margin:0;gap:2px">
+                <button class="tab" type="button" data-period-btn="7">7 j</button>
+                <button class="tab is-active" type="button" data-period-btn="14">14 j</button>
+                <button class="tab" type="button" data-period-btn="30">30 j</button>
+              </div>
+            </div>
+            <div class="chart-legend" style="margin-bottom:6px"><span><i style="background:var(--red-600)"></i><span data-i18n="chart.legendOee">TRS réel</span></span><span><i style="background:var(--ink-2);opacity:.4"></i><span data-i18n="chart.legendTarget">Objectif 85 %</span></span></div>
+            <div class="chart-wrap" id="trs-chart"></div>
+          </section>
+          <aside style="display:grid;gap:14px;align-content:start">
+            <section class="panel">
+              <div class="panel-head"><h3 data-i18n="alerts.title">Alertes</h3><span class="badge">3</span></div>
+              <div class="insight-list">
+                <div class="insight-item"><span class="ii">!</span><div><b data-i18n="alerts.1t">Performance ligne 2</b><span data-i18n="alerts.1s">−1,2 pt vs semaine dernière. Vérifier le réglage outil.</span></div></div>
+                <div class="insight-item"><span class="ii">↑</span><div><b data-i18n="alerts.2t">TRS en hausse</b><span data-i18n="alerts.2s">+6,2 pts en 14 jours. Stabiliser le changement de série.</span></div></div>
+                <div class="insight-item"><span class="ii">•</span><div><b data-i18n="alerts.3t">Saisie manquante</b><span data-i18n="alerts.3s">Équipe de nuit du 09/12 à compléter.</span></div></div>
+              </div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h3 data-i18n="losses.title">Top pertes</h3><span class="small">5 j</span></div>
+              <div class="bar-list">
+                <div class="bar-row"><span data-i18n="loss.1">Changement de série</span><span class="bar-track"><span class="bar-fill" style="width:88%"></span></span><span class="bar-value">210 min</span></div>
+                <div class="bar-row"><span data-i18n="loss.2">Panne machine</span><span class="bar-track"><span class="bar-fill" style="width:63%"></span></span><span class="bar-value">150 min</span></div>
+                <div class="bar-row"><span data-i18n="loss.3">Manque matière</span><span class="bar-track"><span class="bar-fill" style="width:30%;background:var(--ink-2);opacity:.45"></span></span><span class="bar-value">72 min</span></div>
+              </div>
+            </section>
+          </aside>
+        </div>
+        <section class="panel">
+          <div class="panel-head"><h3 data-i18n="table.title">Lignes & équipes</h3><a class="small" href="#oee" data-tab-target="oee" data-i18n="table.all">Voir tout</a></div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th data-i18n="th.line">Ligne</th><th data-i18n="th.shift">Équipe</th><th class="num">TRS</th><th class="num" data-i18n="th.avail">Dispo.</th><th class="num" data-i18n="th.perf">Perf.</th><th class="num" data-i18n="th.quality">Qualité</th><th data-i18n="th.status">Statut</th></tr></thead>
+              <tbody>
+                <tr><td class="strong">Ligne 1</td><td data-i18n="shift.morning">Matin</td><td class="num">82,1 %</td><td class="num">93,0 %</td><td class="num">90,2 %</td><td class="num">97,9 %</td><td><span class="status ok" data-i18n="status.ok">Conforme</span></td></tr>
+                <tr><td class="strong">Ligne 2</td><td data-i18n="shift.morning">Matin</td><td class="num">79,2 %</td><td class="num">91,8 %</td><td class="num">88,6 %</td><td class="num">97,4 %</td><td><span class="status warn" data-i18n="status.watch">À surveiller</span></td></tr>
+                <tr><td class="strong">Ligne 2</td><td data-i18n="shift.afternoon">Après-midi</td><td class="num">76,8 %</td><td class="num">90,1 %</td><td class="num">87,9 %</td><td class="num">96,9 %</td><td><span class="status warn" data-i18n="status.watch">À surveiller</span></td></tr>
+                <tr><td class="strong">Ligne 3</td><td data-i18n="shift.morning">Matin</td><td class="num">84,6 %</td><td class="num">94,2 %</td><td class="num">91,1 %</td><td class="num">98,4 %</td><td><span class="status ok" data-i18n="status.ok">Conforme</span></td></tr>
+                <tr><td class="strong">Ligne 3</td><td data-i18n="shift.night">Nuit</td><td class="num">71,3 %</td><td class="num">88,4 %</td><td class="num">84,2 %</td><td class="num">95,8 %</td><td><span class="status bad" data-i18n="status.low">Sous objectif</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <div class="tab-panel" data-panel="oee">
+        <div class="dash-grid">
+          <section class="panel">
+            <div class="panel-head"><h3 data-i18n="oee.title">Décomposition du TRS</h3><span class="small">14 j</span></div>
+            <div class="chart-wrap" id="oee-bars"></div>
+            <div class="table-wrap" style="margin-top:14px">
+              <table class="data-table">
+                <thead><tr><th data-i18n="th.shift">Équipe</th><th class="num">TRS</th><th class="num" data-i18n="th.avail">Dispo.</th><th class="num" data-i18n="th.perf">Perf.</th><th class="num" data-i18n="th.quality">Qualité</th><th data-i18n="th.cause">Cause principale</th></tr></thead>
+                <tbody>
+                  <tr><td data-i18n="shift.morning">Matin</td><td class="num">79,2 %</td><td class="num">91,8 %</td><td class="num">88,6 %</td><td class="num">97,4 %</td><td data-i18n="cause.1">Changement de série</td></tr>
+                  <tr><td data-i18n="shift.afternoon">Après-midi</td><td class="num">76,8 %</td><td class="num">90,1 %</td><td class="num">87,9 %</td><td class="num">96,9 %</td><td data-i18n="cause.2">Panne machine</td></tr>
+                  <tr><td data-i18n="shift.night">Nuit</td><td class="num">71,3 %</td><td class="num">88,4 %</td><td class="num">84,2 %</td><td class="num">95,8 %</td><td data-i18n="cause.3">Manque matière</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          <aside style="display:grid;gap:14px;align-content:start">
+            <section class="panel"><div class="panel-head"><h3 data-i18n="oee.target">Objectif & écart</h3></div><div class="kpi-value" style="font-size:34px">−6,6<small> pts</small></div><div class="kpi-meta"><span data-i18n="oee.targetSub">TRS 78,4 % vs cible 85 %</span></div><div class="progress" style="margin-top:12px"><i style="width:78.4%"></i></div></section>
+            <section class="panel"><div class="panel-head"><h3 data-i18n="oee.actions">Actions prioritaires</h3></div><div class="status-list"><div class="status-row"><span>SMED ligne 2</span><b class="status warn" data-i18n="status.progress">En cours</b></div><div class="status-row"><span data-i18n="oee.a2">Stock mini REF-200</span><b class="status ok" data-i18n="status.done">Fait</b></div><div class="status-row"><span data-i18n="oee.a3">Réglage outil</span><b class="status neutral" data-i18n="status.todo">À faire</b></div></div></section>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-panel="quality">
+        <div class="dash-grid-3">
+          <section class="panel"><div class="kpi-label" data-i18n="q.ftq">FTQ</div><div class="kpi-value">96,8<small>%</small></div><div class="kpi-meta"><span class="kpi-delta up">↑ 0,4 pt</span></div></section>
+          <section class="panel"><div class="kpi-label" data-i18n="q.ppm">PPM</div><div class="kpi-value">32 000</div><div class="kpi-meta"><span class="kpi-delta up">↓ 1 800</span></div></section>
+          <section class="panel"><div class="kpi-label" data-i18n="q.scrap">Rebut</div><div class="kpi-value">3,2<small>%</small></div><div class="kpi-meta"><span class="kpi-delta down">↑ 0,2 pt</span></div></section>
+        </div>
+        <div class="dash-grid">
+          <section class="panel"><div class="panel-head"><h3 data-i18n="q.pareto">Pareto des défauts</h3><span class="small">5 j</span></div>
+            <div class="bar-list">
+              <div class="bar-row"><span data-i18n="q.d1">Aspect</span><span class="bar-track"><span class="bar-fill" style="width:82%"></span></span><span class="bar-value">41 %</span></div>
+              <div class="bar-row"><span data-i18n="q.d2">Dimension</span><span class="bar-track"><span class="bar-fill" style="width:56%"></span></span><span class="bar-value">28 %</span></div>
+              <div class="bar-row"><span data-i18n="q.d3">Assemblage</span><span class="bar-track"><span class="bar-fill" style="width:36%"></span></span><span class="bar-value">18 %</span></div>
+              <div class="bar-row"><span data-i18n="q.d4">Matière</span><span class="bar-track"><span class="bar-fill" style="width:22%;background:var(--ink-2);opacity:.45"></span></span><span class="bar-value">11 %</span></div>
+              <div class="bar-row"><span data-i18n="q.d5">Autre</span><span class="bar-track"><span class="bar-fill" style="width:8%;background:var(--ink-2);opacity:.3"></span></span><span class="bar-value">2 %</span></div>
+            </div>
+          </section>
+          <aside class="panel"><div class="panel-head"><h3 data-i18n="q.insights">Lecture qualité</h3></div><div class="insight-list"><div class="insight-item"><span class="ii">!</span><div><b data-i18n="q.i1t">Aspect = 41 % des défauts</b><span data-i18n="q.i1s">Vérifier la propreté des moules et l'éclairage du poste de contrôle.</span></div></div><div class="insight-item"><span class="ii">↑</span><div><b data-i18n="q.i2t">FTQ en amélioration</b><span data-i18n="q.i2s">+0,4 pt sur 14 jours. Stabiliser le réglage de la ligne 3.</span></div></div></div></aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-panel="downtime">
+        <div class="dash-grid">
+          <section class="panel"><div class="panel-head"><h3 data-i18n="dt.title">Pareto des arrêts</h3><span class="small">5 j · 495 min</span></div>
+            <div class="bar-list">
+              <div class="bar-row"><span data-i18n="dt.c1">Panne machine</span><span class="bar-track"><span class="bar-fill" style="width:88%"></span></span><span class="bar-value">195 min</span></div>
+              <div class="bar-row"><span data-i18n="dt.c2">Manque matière</span><span class="bar-track"><span class="bar-fill" style="width:52%"></span></span><span class="bar-value">100 min</span></div>
+              <div class="bar-row"><span data-i18n="dt.c3">Changement série</span><span class="bar-track"><span class="bar-fill" style="width:52%"></span></span><span class="bar-value">100 min</span></div>
+              <div class="bar-row"><span data-i18n="dt.c4">Réglage outillage</span><span class="bar-track"><span class="bar-fill" style="width:28%;background:var(--ink-2);opacity:.45"></span></span><span class="bar-value">50 min</span></div>
+              <div class="bar-row"><span data-i18n="dt.c5">Attente contrôle</span><span class="bar-track"><span class="bar-fill" style="width:28%;background:var(--ink-2);opacity:.3"></span></span><span class="bar-value">50 min</span></div>
+            </div>
+          </section>
+          <aside style="display:grid;gap:14px;align-content:start">
+            <section class="panel"><div class="panel-head"><h3 data-i18n="dt.cost">Coût estimé</h3></div><div class="kpi-value">9 900<small> MAD</small></div><div class="kpi-meta"><span data-i18n="dt.costSub">5 jours · 20 MAD/min</span></div></section>
+            <section class="panel"><div class="panel-head"><h3 data-i18n="dt.actions">Actions</h3></div><div class="insight-list"><div class="insight-item"><span class="ii">1</span><div><b data-i18n="dt.a1">SMED ligne 2</b><span data-i18n="dt.a1s">Réduire le changement de série de 30 %.</span></div></div><div class="insight-item"><span class="ii">2</span><div><b data-i18n="dt.a2">Stock mini REF-200</b><span data-i18n="dt.a2s">Éviter les arrêts matière de 100 min.</span></div></div></div></section>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-panel="bi">
+        <div class="dash-grid">
+          <section class="panel"><div class="panel-head"><h3 data-i18n="bi.title">Cette semaine vs semaine dernière</h3><span class="small">TRS</span></div><div class="chart-wrap" id="bi-chart"></div></section>
+          <aside class="panel"><div class="panel-head"><h3 data-i18n="bi.insights">Insights</h3></div><div class="insight-list"><div class="insight-item"><span class="ii">1</span><div><b data-i18n="bi.i1t">3 causes = 79,8 % des pertes</b><span data-i18n="bi.i1s">Panne, réglage et matière : concentrez les actions ici.</span></div></div><div class="insight-item"><span class="ii">2</span><div><b data-i18n="bi.i2t">Ligne 3 meilleure que ligne 2</b><span data-i18n="bi.i2s">+5,4 pts de TRS. Analyser l'organisation des réglages.</span></div></div><div class="insight-item"><span class="ii">3</span><div><b data-i18n="bi.i3t">Nuit = 71,3 %</b><span data-i18n="bi.i3s">Écart de 8 pts avec le matin. Priorité formation/réglage.</span></div></div></div></aside>
+        </div>
+        <div class="panel" style="margin-top:14px"><div class="panel-head"><h3 data-i18n="bi.table">Comparaison par équipe</h3></div><div class="table-wrap"><table class="data-table"><thead><tr><th data-i18n="th.shift">Équipe</th><th class="num">TRS S48</th><th class="num">TRS S49</th><th class="num" data-i18n="th.gap">Écart</th><th data-i18n="th.reading">Lecture</th></tr></thead><tbody><tr><td data-i18n="shift.morning">Matin</td><td class="num">74,8 %</td><td class="num">79,2 %</td><td class="num" style="color:var(--success)">+4,4 pts</td><td data-i18n="bi.r1">Progrès régulier</td></tr><tr><td data-i18n="shift.afternoon">Après-midi</td><td class="num">75,1 %</td><td class="num">76,8 %</td><td class="num" style="color:var(--success)">+1,7 pt</td><td data-i18n="bi.r2">Stable</td></tr><tr><td data-i18n="shift.night">Nuit</td><td class="num">72,0 %</td><td class="num">71,3 %</td><td class="num" style="color:var(--danger)">−0,7 pt</td><td data-i18n="bi.r3">À investiguer</td></tr></tbody></table></div></div>
+      </div>
+
+      <div class="tab-panel" data-panel="reports">
+        <div class="report-grid">
+          <article class="report-card"><div class="report-preview"><div class="rp-line red"></div><div class="rp-line"></div><div class="rp-line short"></div><div class="rp-bar"><i style="height:38%"></i><i style="height:62%"></i><i style="height:48%"></i><i style="height:78%"></i><i style="height:55%"></i><i style="height:84%"></i></div></div><h3>Rapport OEE / TRS</h3><p data-i18n="rep.oee">TRS, disponibilité, performance, qualité, Pareto et plan d'action.</p><div class="report-meta"><span class="tag">PDF</span><span class="tag">Excel</span></div><div class="btn-row" style="margin-top:14px"><a class="btn btn-outline btn-sm" href="assets/downloads/ProdPilot_Demo_OEE_TRS_Rapport.pdf" target="_blank" rel="noopener" data-i18n="rep.open">Ouvrir l'exemple</a></div></article>
+          <article class="report-card"><div class="report-preview"><div class="rp-line red"></div><div class="rp-line"></div><div class="rp-line short"></div><div class="rp-bar"><i style="height:70%"></i><i style="height:44%"></i><i style="height:62%"></i><i style="height:36%"></i><i style="height:52%"></i><i style="height:28%"></i></div></div><h3 data-i18n="rep.q">Rapport Qualité — FTQ / PPM</h3><p data-i18n="rep.qSub">Bon du premier coup, rebuts, retouches et tendance par produit.</p><div class="report-meta"><span class="tag">PDF</span><span class="tag">Excel</span></div><div class="btn-row" style="margin-top:14px"><a class="btn btn-outline btn-sm" href="assets/downloads/ProdPilot_Modele_Collecte_Donnees.xlsx" data-i18n="rep.model">Télécharger le modèle</a></div></article>
+          <article class="report-card"><div class="report-preview"><div class="rp-line red"></div><div class="rp-line"></div><div class="rp-line short"></div><div class="rp-bar"><i style="height:55%"></i><i style="height:80%"></i><i style="height:40%"></i><i style="height:66%"></i><i style="height:30%"></i><i style="height:74%"></i></div></div><h3 data-i18n="rep.dt">Rapport Arrêts & maintenance</h3><p data-i18n="rep.dtSub">Durées, causes, équipes et coût estimé des arrêts.</p><div class="report-meta"><span class="tag">PDF</span><span class="tag" data-i18n="rep.print">Impression</span></div><div class="btn-row" style="margin-top:14px"><button class="btn btn-outline btn-sm" type="button" onclick="window.print()" data-i18n="rep.printBtn">Imprimer</button></div></article>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-panel="settings">
+        <div class="panel" style="max-width:640px">
+          <div class="panel-head"><h3 data-i18n="set.title">Paramètres de la démo</h3><span class="demo-badge"><i></i><span data-i18n="top.demo">Démo</span></span></div>
+          <form class="form" onsubmit="event.preventDefault();this.querySelector('[data-saved]').hidden=false;">
+            <div class="form-grid">
+              <div class="field"><label data-i18n="set.lang">Langue</label><select data-set-lang-select><option value="fr">Français</option><option value="en">English</option><option value="ar">العربية</option></select></div>
+              <div class="field"><label data-i18n="set.currency">Devise</label><select><option>MAD</option><option>EUR</option><option>USD</option></select></div>
+              <div class="field"><label data-i18n="set.plant">Usine</label><input value="Usine de Kénitra"></div>
+              <div class="field"><label data-i18n="set.target">Objectif TRS (%)</label><input type="number" value="85" min="0" max="100"></div>
+            </div>
+            <div class="alert success" data-saved hidden data-i18n="set.saved">Paramètres enregistrés (démo).</div>
+            <div class="btn-row" style="margin-top:4px"><button class="btn btn-primary" type="submit" data-i18n="set.save">Enregistrer</button><a class="btn btn-ghost" href="index.html" data-i18n="set.back">Retour au site</a></div>
+          </form>
+        </div>
+      </div>
+
+      <div class="alert info" style="margin-top:18px"><span class="ai">i</span><span data-i18n="demo.note">Démonstration visuelle avec des données fictives. Aucun compte réel n'est créé et aucune donnée n'est envoyée.</span></div>
+    </div>
+  </main>
+</div>
+<script src="assets/js/dashboard.js" defer></script>
+</body>
+</html>

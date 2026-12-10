@@ -1,14 +1,18 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ProdPilot — Pilotage de production pour PME industrielles</title>
-<meta name="description" content="Outils Excel et méthodes pour mesurer votre TRS, comprendre vos pertes et agir en 15 minutes par jour. Pack Pilotage Production, 5S, documents et guide PDF. Sans abonnement.">
+<title>ProdPilot — La plateforme de performance industrielle pour les PME</title>
+<meta name="description" content="Pilotez votre production avec des tableaux de bord OEE/TRS, des calculatrices industrielles, du Business Intelligence et des rapports prêts à imprimer. Essai gratuit 14 jours.">
+<meta name="theme-color" content="#D71920">
 <link rel="canonical" href="https://eljayayoub.github.io/prodpilot/">
+<link rel="alternate" hreflang="fr" href="https://eljayayoub.github.io/prodpilot/">
+<link rel="alternate" hreflang="en" href="https://eljayayoub.github.io/prodpilot/en/">
+<link rel="alternate" hreflang="ar" href="https://eljayayoub.github.io/prodpilot/ar/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ProdPilot — Pilotage de production pour PME industrielles">
-<meta property="og:description" content="Outils Excel et méthodes pour mesurer votre TRS, comprendre vos pertes et agir en 15 minutes par jour. Pack Pilotage Production, 5S, documents et guide PDF. Sans abonnement.">
+<meta property="og:title" content="ProdPilot — La plateforme de performance industrielle pour les PME">
+<meta property="og:description" content="Pilotez votre production avec des tableaux de bord OEE/TRS, des calculatrices industrielles, du Business Intelligence et des rapports prêts à imprimer. Essai gratuit 14 jours.">
 <meta property="og:url" content="https://eljayayoub.github.io/prodpilot/">
 <meta property="og:image" content="https://eljayayoub.github.io/prodpilot/assets/img/og.png">
 <meta property="og:site_name" content="ProdPilot">
@@ -16,307 +20,523 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/style.css">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"ProdPilot",
-"url":"https://eljayayoub.github.io/prodpilot/","logo":"https://eljayayoub.github.io/prodpilot/assets/img/logo-mark.svg",
-"email":"eljayayoub5@gmail.com","description":"Production management tools and services for manufacturing SMEs.",
-"founder":{"@type":"Person","name":"Ayoub Eljay","jobTitle":"Consultant indépendant — Performance industrielle"},
-"areaServed":["MA","FR","BE","CA","TN","SN"],"knowsLanguage":["fr","ar","en"]}
-</script>
-
 </head>
 <body class="has-mobile-cta">
-<header class="site">
-  <div class="container nav">
+<header class="site-header" data-header>
+  <div class="container header-inner">
     <a class="brand" href="index.html" aria-label="ProdPilot">
-      <img src="assets/img/logo-mark.svg" alt="" width="34" height="34">
-      <span>Prod<b>Pilot</b></span>
+      <img src="assets/img/logo-mark.svg" alt="" width="38" height="38">
+      <span class="brand-word">Prod<span>Pilot</span></span>
     </a>
-    <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
-    <ul id="menu"><li><a href="index.html">Accueil</a></li><li><a href="produits.html">Produits</a></li><li><a href="services.html">Services</a></li><li><a href="outil-trs.html">Outil gratuit</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li>
-      <li><a href="en/index.html">EN</a></li>
-      <li><a class="cta" href="commander.html">Commander</a></li>
-    </ul>
+    <nav class="main-nav" aria-label="Navigation">
+      <a href="#plateforme">Plateforme</a>
+        <a href="#modules">Modules</a>
+        <a href="outil-trs.html">Calculateurs</a>
+        <a href="plateforme.html">Démo</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="articles.html">Ressources</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button class="lang-button" type="button" data-lang-toggle aria-expanded="false" aria-label="Français">
+          FR <span aria-hidden="true">▾</span>
+        </button>
+        <div class="lang-menu" data-lang-menu>
+          <a class="is-active" href="index.html" lang="fr" hreflang="fr">Français</a>
+          <a class="" href="en/index.html" lang="en" hreflang="en">English</a>
+          <a class="" href="ar/index.html" lang="ar" hreflang="ar">العربية</a>
+        </div>
+      </div>
+      <a class="btn btn-ghost btn-sm hide-sm" href="plateforme.html">Se connecter</a>
+      <a class="btn btn-primary btn-sm" href="plateforme.html">Essai gratuit</a>
+      <button class="nav-toggle" type="button" data-menu-toggle aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" data-mobile-nav>
+    <a href="#plateforme">Plateforme</a>
+        <a href="#modules">Modules</a>
+        <a href="outil-trs.html">Calculateurs</a>
+        <a href="plateforme.html">Démo</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="articles.html">Ressources</a>
+    <div class="mobile-actions">
+      <a class="btn btn-outline btn-sm" href="plateforme.html">Se connecter</a>
+      <a class="btn btn-primary btn-sm" href="plateforme.html">Essai gratuit</a>
+    </div>
   </div>
 </header>
 
-<section class="hero">
-  <div class="container grid">
-    <div>
-      <div class="eyebrow">ProdPilot · Outils de production</div>
-      <h1>Le pilotage de production, <em>sans usine à gaz.</em></h1>
-      <p>Des fichiers Excel et des méthodes éprouvées pour mesurer votre TRS, comprendre où partent vos heures et agir en 15 minutes par jour. Pas d'abonnement, pas d'installation, pas de projet de six mois.</p>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="produits.html">Voir les outils →</a>
-        <a class="btn btn-light" href="outil-trs.html">Calculer mon TRS gratuitement</a>
+<section class="hero-v2">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="hero-badge"><i></i>Plateforme de performance industrielle</span>
+      <h1 class="hero-title">Pilotez votre production. <em>Décidez avec des chiffres.</em></h1>
+      <p class="hero-sub">OEE, TRS, qualité, arrêts, coûts : ProdPilot réunit vos données de production dans une plateforme claire, pour les PME qui veulent agir vite — sans projet ERP de six mois.</p>
+      <div class="btn-row hero-cta">
+        <a class="btn btn-primary btn-lg" href="plateforme.html">Commencer l'essai gratuit <span class="arrow">→</span></a>
+        <a class="btn btn-outline btn-lg" href="plateforme.html">Découvrir la plateforme</a>
       </div>
-      <div class="badges">
-        <span><i class="dot"></i> Fichiers livrés sous 24 h</span>
-        <span><i class="dot"></i> Aucune installation</span>
-        <span><i class="dot"></i> Licence commerciale incluse</span>
+      <div class="hero-trust">
+        <span><i></i>Sans installation</span><span><i></i>Français · العربية · English</span><span><i></i>Export PDF & Excel</span>
       </div>
     </div>
-    <div class="mock" aria-hidden="true">
-  <div class="bar"><span>Tableau de bord · Ligne 2</span><span>Semaine 49</span></div>
-  <div class="kpis">
-    <div class="kpi"><b>72,4 %</b><span>TRS</span></div>
-    <div class="kpi"><b>90,0 %</b><span>Dispo.</span></div>
-    <div class="kpi"><b>94,4 %</b><span>Qualité</span></div>
+    <div class="hero-visual">
+      <div class="dash-window">
+  <div class="window-bar">
+    <span class="window-dots"><i></i><i></i><i></i></span>
+    <span class="window-title">ProdPilot · Tableau de bord</span>
+    <span class="window-period">S49 · Ligne 2</span>
   </div>
-  <svg viewBox="0 0 400 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Courbe TRS">
-<defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#FF7A1A" stop-opacity=".28"/><stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/></linearGradient></defs>
-<g stroke="#E8EDF2" stroke-width="1"><line x1="0" y1="30" x2="400" y2="30"/><line x1="0" y1="70" x2="400" y2="70"/><line x1="0" y1="110" x2="400" y2="110"/></g>
-<path d="M0 108 L40 96 L80 104 L120 78 L160 84 L200 62 L240 70 L280 48 L320 56 L360 38 L400 44 L400 150 L0 150 Z" fill="url(#g1)"/>
-<path d="M0 108 L40 96 L80 104 L120 78 L160 84 L200 62 L240 70 L280 48 L320 56 L360 38 L400 44" fill="none" stroke="#FF7A1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<g fill="#fff" stroke="#FF7A1A" stroke-width="2"><circle cx="360" cy="38" r="4"/></g>
+  <div class="window-body">
+    <aside class="mini-sidebar">
+      <div class="mini-brand"><i></i> ProdPilot</div>
+      <div class="mini-nav">
+        <span class="is-active">Vue d'ensemble</span>
+        <span>Production</span>
+        <span>OEE / TRS</span>
+        <span>Qualité</span>
+        <span>Arrêts</span>
+        <span>Rapports</span>
+      </div>
+    </aside>
+    <div class="mini-main">
+      <div class="mini-kpis"><div class="mini-kpi"><span>TRS</span><b>78,4 %</b><small>+6,2 pts</small></div><div class="mini-kpi"><span>Disponibilité</span><b>91,2 %</b><small>+2,1 pts</small></div><div class="mini-kpi"><span>Qualité</span><b>96,8 %</b><small>+0,4 pts</small></div></div>
+      <div class="mini-chart">
+        <div class="mini-chart-head"><b>TRS — 14 derniers jours</b><span>Objectif 85 %</span></div>
+        <svg viewBox="0 0 420 160" role="img" aria-label="TRS trend">
+  <defs>
+    <linearGradient id="heroArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D71920" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#D71920" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#EEF0F3" stroke-width="1">
+    <line x1="0" y1="30" x2="420" y2="30"/><line x1="0" y1="68" x2="420" y2="68"/>
+    <line x1="0" y1="106" x2="420" y2="106"/><line x1="0" y1="144" x2="420" y2="144"/>
+  </g>
+  <line x1="0" y1="48" x2="420" y2="48" stroke="#9CA3AF" stroke-dasharray="4 4" stroke-width="1.2"/>
+  <path d="M0 116 L38 108 L76 112 L114 92 L152 98 L190 78 L228 84 L266 66 L304 72 L342 54 L380 60 L420 46 L420 160 L0 160 Z" fill="url(#heroArea)"/>
+  <path d="M0 116 L38 108 L76 112 L114 92 L152 98 L190 78 L228 84 L266 66 L304 72 L342 54 L380 60 L420 46" fill="none" stroke="#D71920" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="420" cy="46" r="4.5" fill="#fff" stroke="#D71920" stroke-width="2.5"/>
 </svg>
-  <div class="legend"><span><i style="background:#FF7A1A"></i>TRS 14 jours</span><span><i style="background:#2EC4B6"></i>Objectif 80 %</span></div>
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px">
-    <div style="background:#F8FAFB;border:1px solid #E8EDF2;border-radius:8px;padding:9px;font-size:10px;color:#5A6B7B">
-      <b style="display:block;color:#0B1B2B;font-size:11px;margin-bottom:5px">Top pertes</b>
-      Changement de série · 210 min<br>Panne machine · 150 min<br>Manque matière · 72 min</div>
-    <div style="background:#F8FAFB;border:1px solid #E8EDF2;border-radius:8px;padding:9px;font-size:10px;color:#5A6B7B">
-      <b style="display:block;color:#0B1B2B;font-size:11px;margin-bottom:5px">Actions</b>
-      SMED ligne 2 · en cours<br>Stock mini REF-200 · fait<br>Réglage outil · à faire</div>
+      </div>
+      <div class="mini-lower">
+        <div class="mini-box"><b>Top pertes</b>Changement de série · 210 min<br>Panne machine · 150 min<br>Manque matière · 72 min</div>
+        <div class="mini-box"><b>Actions</b>SMED ligne 2 · en cours<br>Stock mini REF-200 · fait<br>Réglage outil · à faire</div>
+      </div>
+    </div>
   </div>
 </div>
-  </div>
-</section>
-
-<section class="section" style="padding:44px 0;border-bottom:1px solid var(--line)">
-  <div class="container grid-4">
-    <div><div style="font-size:34px;font-weight:700;color:var(--signal)">12 ans</div><div class="small muted">de supervision sur lignes d'assemblage</div></div>
-    <div><div style="font-size:34px;font-weight:700;color:var(--signal)">4</div><div class="small muted">outils prêts à l'emploi, testés</div></div>
-    <div><div style="font-size:34px;font-weight:700;color:var(--signal)">50</div><div class="small muted">critères 5S observables sur le terrain</div></div>
-    <div><div style="font-size:34px;font-weight:700;color:var(--signal)">30 j</div><div class="small muted">d'aide à la prise en main par email</div></div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <div class="narrow"><div class="eyebrow">Le problème</div><h2>Vos chiffres arrivent toujours trop tard.</h2><p class="lead">Quand le rapport du mois arrive le 15 du mois suivant, il ne sert plus à décider. Il sert à constater. Et pendant ce temps, les mêmes pertes se répètent.</p></div>
-    <div class="grid-3" style="margin-top:44px">
-      <div class="card"><div class="ico">⏱</div><h3>La donnée arrive en retard</h3><p>Reconstituée en fin de semaine, de mémoire, sans les micro-arrêts. Le chiffre est plausible, donc personne ne le conteste — et personne ne peut agir dessus.</p></div>
-      <div class="card"><div class="ico">📐</div><h3>Chacun compte à sa façon</h3><p>Le temps d'ouverture, les arrêts planifiés, la pièce « bonne » : trois définitions par service, trois chiffres différents, zéro décision commune.</p></div>
-      <div class="card"><div class="ico">🔁</div><h3>Les actions ne se terminent pas</h3><p>Un plan d'action de dix lignes sans responsable nommé ni échéance. Au bout de trois semaines, plus personne ne l'ouvre.</p></div>
+<div class="float-card float-card--a"><span class="fc-icon">↑</span><span><span class="fc-value">TRS +6,2 pts</span><span class="fc-label">vs semaine dernière</span></span></div>
+<div class="float-card float-card--b"><span class="fc-icon">↓</span><span><span class="fc-value">Arrêts −18 %</span><span class="fc-label">ce mois-ci</span></span></div>
     </div>
   </div>
 </section>
 
-<section class="section sand">
+<section class="section-xs" style="border-bottom:1px solid var(--line)">
   <div class="container">
-    <div class="narrow"><div class="eyebrow">La méthode</div><h2>Mesurer. Comprendre. Agir.</h2><p class="lead">Trois couches, dans cet ordre. Le logiciel vient après le process — jamais l'inverse.</p></div>
-    <div class="steps" style="margin-top:44px">
-      <div class="step"><h3>Mesurer juste</h3><p>Une feuille de saisie de deux minutes par quart, avec des listes fermées. Le TRS, la disponibilité, la performance et la qualité se calculent seuls.</p></div>
-      <div class="step"><h3>Comprendre vite</h3><p>Un dashboard d'une page et deux Pareto : les arrêts et les défauts. On voit en dix secondes les trois causes qui coûtent 80 % des pertes.</p></div>
-      <div class="step"><h3>Agir court</h3><p>Un rituel de 15 minutes debout, trois actions maximum, un responsable par action. Le taux de soldage devient le premier indicateur de management.</p></div>
+    <div class="stats-strip">
+      <div class="stat"><b>12 ans</b><span>d'expérience terrain en production</span></div><div class="stat"><b>4</b><span>modules intégrés, un seul produit</span></div><div class="stat"><b>14 j</b><span>d'essai gratuit, sans engagement</span></div><div class="stat"><b>3</b><span>langues : FR, AR, EN</span></div>
     </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="plateforme">
   <div class="container">
-    <div class="narrow"><div class="eyebrow">Les outils</div><h2>Quatre fichiers. Zéro abonnement.</h2><p class="lead">Tout est livré en fichier, utilisable immédiatement. Pas de compte à créer, pas de serveur, pas de dépendance à un éditeur.</p></div>
-    <div class="grid-2" style="margin-top:44px">
-      <article class="product">
-  <div class="cover"><img src="assets/img/pack-pilotage.png" alt="Pack Pilotage Production" loading="lazy" width="1200" height="1200"></div>
-  <div class="body">
-    <span class="tag">Le plus vendu</span>
-    <h3 style="margin-top:12px">Pack Pilotage Production</h3>
-    <p class="desc">Le tableau de bord TRS complet, prêt à remplir.</p>
-    <div class="meta"><div class="amt">349 MAD <small>/ 39 €</small></div>
-      <a class="btn btn-ghost" style="padding:10px 16px;font-size:14px" href="produits.html#pilotage">Détails</a></div>
+    <div class="section-head">
+      <div class="eyebrow">Le problème</div>
+      <h2>Vos chiffres arrivent toujours trop tard.</h2>
+      <p class="lead">Quand le rapport du mois arrive le 15 du mois suivant, il ne sert plus à décider. Il sert à constater. Pendant ce temps, les mêmes pertes se répètent.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card"><div class="ico"><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>La donnée arrive en retard</h3><p>Reconstituée en fin de semaine, de mémoire, sans les micro-arrêts. Le chiffre est plausible, donc personne ne le conteste — et personne ne peut agir dessus.</p></div><div class="card"><div class="ico"><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Chacun compte à sa façon</h3><p>Trois définitions du temps d'ouverture, des arrêts ou de la pièce « bonne » : trois chiffres différents, zéro décision commune.</p></div><div class="card"><div class="ico"><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 17H3z"/><path d="M12 9v5M12 17h.01"/></svg></div><h3>Les actions ne se terminent pas</h3><p>Un plan d'action de dix lignes sans responsable ni échéance. Au bout de trois semaines, plus personne ne l'ouvre.</p></div>
+    </div>
   </div>
+</section>
+
+<section class="section section--soft" id="modules">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">La plateforme</div>
+      <h2>Un seul endroit pour mesurer, comprendre et agir.</h2>
+      <p class="lead">Quatre modules qui se parlent : vos données entrent une fois, ressortent en indicateurs, en analyses et en rapports.</p>
+    </div>
+    <div class="module-grid">
+      <article class="module-card">
+  <div class="module-icon"><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v4h-7zM14 10h7v11h-7zM3 13h7v8H3z"/></svg></div>
+  <h3>Tableaux de bord OEE / TRS</h3>
+  <p>Vos indicateurs en temps réel, par usine, ligne, équipe et produit.</p>
+  <ul><li>TRS, disponibilité, performance, qualité</li><li>Objectifs et écarts</li><li>Vue mobile et multi-sites</li></ul>
+  <a class="module-link" href="plateforme.html">Découvrir la plateforme <span class="arrow">→</span></a>
 </article>
-      <article class="product">
-  <div class="cover"><img src="assets/img/pack-5s.png" alt="Pack 5S &amp; Audit atelier" loading="lazy" width="1200" height="1200"></div>
-  <div class="body">
-    <span class="tag">Terrain</span>
-    <h3 style="margin-top:12px">Pack 5S & Audit atelier</h3>
-    <p class="desc">50 critères observables, radar par zone, suivi 12 mois.</p>
-    <div class="meta"><div class="amt">199 MAD <small>/ 25 €</small></div>
-      <a class="btn btn-ghost" style="padding:10px 16px;font-size:14px" href="produits.html#5s">Détails</a></div>
-  </div>
+<article class="module-card">
+  <div class="module-icon"><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M12 10h2M16 10h.01M8 14h2M12 14h2M16 14h.01M8 18h2M12 18h2M16 18h.01"/></svg></div>
+  <h3>Calculatrices industrielles</h3>
+  <p>TRS, coût d'un arrêt, capacité, PPM/FTQ : les calculs du terrain, sans Excel cassé.</p>
+  <ul><li>Formules vérifiées</li><li>Résultats expliqués</li><li>Export dans vos rapports</li></ul>
+  <a class="module-link" href="outil-trs.html">Calculer maintenant <span class="arrow">→</span></a>
 </article>
-      <article class="product">
-  <div class="cover"><img src="assets/img/pack-documents.png" alt="12 documents de production" loading="lazy" width="1200" height="1200"></div>
-  <div class="body">
-    <span class="tag">Gain de temps</span>
-    <h3 style="margin-top:12px">12 documents de production</h3>
-    <p class="desc">Les modèles Word que tout atelier devrait avoir.</p>
-    <div class="meta"><div class="amt">249 MAD <small>/ 29 €</small></div>
-      <a class="btn btn-ghost" style="padding:10px 16px;font-size:14px" href="produits.html#documents">Détails</a></div>
-  </div>
+<article class="module-card">
+  <div class="module-icon"><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M19 8h-4V4"/></svg></div>
+  <h3>Business Intelligence</h3>
+  <p>Pareto, tendances, corrélations : comprenez où part réellement le temps perdu.</p>
+  <ul><li>Pareto des arrêts et défauts</li><li>Comparaison de périodes</li><li>Détection des dérives</li></ul>
+  <a class="module-link" href="plateforme.html">Voir l'analyse <span class="arrow">→</span></a>
 </article>
-      <article class="product">
-  <div class="cover"><img src="assets/img/ebook.png" alt="Piloter la production d&#x27;une PME" loading="lazy" width="1200" height="1200"></div>
-  <div class="body">
-    <span class="tag">Guide PDF</span>
-    <h3 style="margin-top:12px">Piloter la production d'une PME</h3>
-    <p class="desc">Le guide de méthode : 12 indicateurs, 1 tableau de bord.</p>
-    <div class="meta"><div class="amt">149 MAD <small>/ 19 €</small></div>
-      <a class="btn btn-ghost" style="padding:10px 16px;font-size:14px" href="produits.html#ebook">Détails</a></div>
-  </div>
+<article class="module-card">
+  <div class="module-icon"><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5"/><path d="M9 13h6M9 17h6M9 9h2"/></svg></div>
+  <h3>Rapports & exports</h3>
+  <p>Des rapports PDF et Excel propres, prêts pour la réunion de production.</p>
+  <ul><li>Modèles OEE/TRS, FTQ/PPM, arrêts</li><li>Mise en page imprimable</li><li>Export Excel réutilisable</li></ul>
+  <a class="module-link" href="#rapports">Voir les rapports <span class="arrow">→</span></a>
 </article>
     </div>
-    <div class="callout" style="margin-top:40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap">
+  </div>
+</section>
+
+<section class="section" id="produit">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Aperçu produit</div>
+      <h2>Le dashboard que votre équipe ouvre vraiment.</h2>
+      <p class="lead">Une page, les bons chiffres, les bonnes alertes. De l'indicateur global à la ligne et à l'équipe en deux clics.</p>
+    </div>
+    <div class="showcase">
+      <div class="showcase-head">
+        <h3>ProdPilot · Vue d'ensemble</h3>
+        <span class="demo-badge"><i></i>Démo</span>
+        <a class="btn btn-outline btn-sm" href="plateforme.html">Découvrir la plateforme <span class="arrow">→</span></a>
+      </div>
+      <div class="dash-window">
+  <div class="window-bar">
+    <span class="window-dots"><i></i><i></i><i></i></span>
+    <span class="window-title">ProdPilot · Tableau de bord</span>
+    <span class="window-period">S49 · Ligne 2</span>
+  </div>
+  <div class="window-body">
+    <aside class="mini-sidebar">
+      <div class="mini-brand"><i></i> ProdPilot</div>
+      <div class="mini-nav">
+        <span class="is-active">Vue d'ensemble</span>
+        <span>Production</span>
+        <span>OEE / TRS</span>
+        <span>Qualité</span>
+        <span>Arrêts</span>
+        <span>Rapports</span>
+      </div>
+    </aside>
+    <div class="mini-main">
+      <div class="mini-kpis"><div class="mini-kpi"><span>TRS</span><b>78,4 %</b><small>+6,2 pts</small></div><div class="mini-kpi"><span>Disponibilité</span><b>91,2 %</b><small>+2,1 pts</small></div><div class="mini-kpi"><span>Qualité</span><b>96,8 %</b><small>+0,4 pts</small></div></div>
+      <div class="mini-chart">
+        <div class="mini-chart-head"><b>TRS — 14 derniers jours</b><span>Objectif 85 %</span></div>
+        <svg viewBox="0 0 420 160" role="img" aria-label="TRS trend">
+  <defs>
+    <linearGradient id="heroArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D71920" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#D71920" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#EEF0F3" stroke-width="1">
+    <line x1="0" y1="30" x2="420" y2="30"/><line x1="0" y1="68" x2="420" y2="68"/>
+    <line x1="0" y1="106" x2="420" y2="106"/><line x1="0" y1="144" x2="420" y2="144"/>
+  </g>
+  <line x1="0" y1="48" x2="420" y2="48" stroke="#9CA3AF" stroke-dasharray="4 4" stroke-width="1.2"/>
+  <path d="M0 116 L38 108 L76 112 L114 92 L152 98 L190 78 L228 84 L266 66 L304 72 L342 54 L380 60 L420 46 L420 160 L0 160 Z" fill="url(#heroArea)"/>
+  <path d="M0 116 L38 108 L76 112 L114 92 L152 98 L190 78 L228 84 L266 66 L304 72 L342 54 L380 60 L420 46" fill="none" stroke="#D71920" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="420" cy="46" r="4.5" fill="#fff" stroke="#D71920" stroke-width="2.5"/>
+</svg>
+      </div>
+      <div class="mini-lower">
+        <div class="mini-box"><b>Top pertes</b>Changement de série · 210 min<br>Panne machine · 150 min<br>Manque matière · 72 min</div>
+        <div class="mini-box"><b>Actions</b>SMED ligne 2 · en cours<br>Stock mini REF-200 · fait<br>Réglage outil · à faire</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="float-card float-card--a"><span class="fc-icon">↑</span><span><span class="fc-value">TRS +6,2 pts</span><span class="fc-label">vs semaine dernière</span></span></div>
+<div class="float-card float-card--b"><span class="fc-icon">↓</span><span><span class="fc-value">Arrêts −18 %</span><span class="fc-label">ce mois-ci</span></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft" id="calculateurs">
+  <div class="container">
+    <div class="split">
       <div>
-        <strong style="font-size:19px">Le pack complet : 699 MAD <span class="muted" style="font-weight:400">au lieu de 946 MAD</span></strong>
-        <p class="small" style="margin:6px 0 0">Les quatre outils + le guide + 30 jours d'accompagnement par email.</p>
+        <div class="eyebrow">Calculateurs</div>
+        <h2>Testez votre TRS en 30 secondes.</h2>
+        <p class="lead">Entrez vos chiffres du jour. Le calcul reste dans votre navigateur, aucune donnée n'est envoyée.</p>
+        <div class="calc-card" style="margin-top:24px;padding:20px;border:1px solid var(--line);border-radius:16px;background:#fff">
+          <div data-trs-calc>
+            <div class="form-grid" style="grid-template-columns:1fr 1fr;gap:10px">
+              <div class="field"><label for="calc-planned">Temps d'ouverture (min)</label><input id="calc-planned" data-calc="planned" type="number" inputmode="decimal" value="2400" min="1"></div>
+              <div class="field"><label for="calc-downtime">Arrêts non planifiés (min)</label><input id="calc-downtime" data-calc="downtime" type="number" inputmode="decimal" value="240" min="0"></div>
+              <div class="field"><label for="calc-total">Pièces produites</label><input id="calc-total" data-calc="total" type="number" inputmode="decimal" value="8208" min="0"></div>
+              <div class="field"><label for="calc-good">Pièces bonnes</label><input id="calc-good" data-calc="good" type="number" inputmode="decimal" value="7800" min="0"></div>
+              <div class="field"><label for="calc-cycle">Temps de cycle (s)</label><input id="calc-cycle" data-calc="cycle" type="number" inputmode="decimal" value="15" min="0" step="0.1"></div>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:14px;margin-top:14px;flex-wrap:wrap">
+              <div><span class="small muted">TRS estimé</span><div style="font-size:34px;font-weight:800;color:var(--red-600);line-height:1"><span data-calc-out="oee">—</span></div></div>
+              <div class="chart-legend" style="font-size:11px">
+                <span><i style="background:var(--red-600)"></i>Disponibilité <b data-calc-out="availability">—</b></span>
+                <span><i style="background:var(--ink-2)"></i>Performance <b data-calc-out="performance">—</b></span>
+                <span><i style="background:var(--chart-3)"></i>Qualité <b data-calc-out="quality">—</b></span>
+              </div>
+            </div>
+            <p class="small muted" data-calc-out="note" style="margin:8px 0 0">Renseignez les 5 valeurs pour calculer le TRS complet.</p>
+          </div>
+        </div>
+        <div class="btn-row"><a class="btn btn-outline" href="outil-trs.html">Ouvrir le calculateur complet <span class="arrow">→</span></a></div>
       </div>
-      <a class="btn btn-primary" href="mailto:eljayayoub5@gmail.com?subject=Commande%20%E2%80%94%20Pack%20complet%20ProdPilot&body=Bonjour%2C%20je%20souhaite%20commander%20le%20pack%20complet%20ProdPilot%20%28699%20MAD%20/%2079%20EUR%29.%20Merci%20de%20m%27envoyer%20la%20facture%20et%20les%20modalit%C3%A9s%20de%20virement.">Commander le pack complet</a>
+      <div class="grid-2" style="gap:12px">
+        <a class="card" href="outil-trs.html" style="text-decoration:none"><div class="ico"><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M12 10h2M16 10h.01M8 14h2M12 14h2M16 14h.01M8 18h2M12 18h2M16 18h.01"/></svg></div><h3>TRS / OEE</h3><p>Disponibilité, performance, qualité et pertes.</p></a><a class="card" href="calcul-trs-oee.html" style="text-decoration:none"><div class="ico"><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M12 10h2M16 10h.01M8 14h2M12 14h2M16 14h.01M8 18h2M12 18h2M16 18h.01"/></svg></div><h3>Coût d'arrêt</h3><p>Combien coûte une heure d'arrêt sur votre ligne ?</p></a><a class="card" href="service-production-planning-tools.html" style="text-decoration:none"><div class="ico"><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M12 10h2M16 10h.01M8 14h2M12 14h2M16 14h.01M8 18h2M12 18h2M16 18h.01"/></svg></div><h3>Capacité</h3><p>Charge, capacité disponible et goulot.</p></a><a class="card" href="service-ftq-ppm-system.html" style="text-decoration:none"><div class="ico"><svg class="" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M12 10h2M16 10h.01M8 14h2M12 14h2M16 14h.01M8 18h2M12 18h2M16 18h.01"/></svg></div><h3>PPM / FTQ</h3><p>Taux de bon du premier coup et ppm.</p></a>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="section dark">
-  <div class="container grid-2" style="align-items:center">
+<section class="section" id="bi">
+  <div class="container bi-grid">
     <div>
-      <div class="eyebrow">Outil gratuit</div>
-      <h2>Calculez votre TRS en 30 secondes.</h2>
-      <p class="lead">Entrez vos chiffres du jour. Le calculateur affiche le TRS, la décomposition disponibilité / performance / qualité, et vous dit où agir en priorité. Aucune inscription, aucune donnée envoyée.</p>
-      <div class="btn-row"><a class="btn btn-primary" href="outil-trs.html">Ouvrir le calculateur</a></div>
-    </div>
-    <div style="background:#132A3D;border-radius:16px;padding:30px;text-align:center">
-      <div style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#9FB2C2">TRS de l'exemple</div>
-      <div style="font-size:74px;font-weight:700;color:var(--signal);line-height:1.1">75,6 %</div>
-      <div style="display:flex;justify-content:center;gap:26px;color:#C9D6E0;font-size:14px;margin-top:10px">
-        <span>D 90,0 %</span><span>P 88,9 %</span><span>Q 94,4 %</span>
+      <div class="eyebrow">Business Intelligence</div>
+      <h2>Vos pertes ont un classement. Pas une opinion.</h2>
+      <p class="lead">ProdPilot classe les arrêts, les rebuts et les écarts par impact. Vous voyez les trois causes qui expliquent 80 % du problème — et les actions qui valent vraiment le détour.</p>
+      <div class="bi-insights">
+        <div class="insight"><span class="ii">1</span><div><b>Pareto automatique</b><span>Les causes classées par minutes perdues et par points de TRS.</span></div></div><div class="insight"><span class="ii">2</span><div><b>Comparaison de périodes</b><span>Cette semaine vs la semaine dernière, équipe par équipe.</span></div></div><div class="insight"><span class="ii">3</span><div><b>Alertes de dérive</b><span>Une ligne qui décroche depuis 3 jours ne passe plus inaperçue.</span></div></div>
       </div>
-      <div style="margin-top:18px;font-size:13px;color:#8FA3B5">Disponibilité correcte, qualité à traiter en priorité.</div>
+      <div class="btn-row"><a class="btn btn-primary" href="plateforme.html">Voir une analyse <span class="arrow">→</span></a></div>
+    </div>
+    <div class="bi-panel">
+      <div class="bi-panel-head"><h3>Pareto des arrêts — 5 jours</h3><span class="tag hot">Démo</span></div>
+      <svg viewBox="0 0 520 280" role="img" aria-label="Pareto des arrêts">
+        <g stroke="#EEF0F3"><line x1="0" y1="40" x2="520" y2="40"/><line x1="0" y1="90" x2="520" y2="90"/><line x1="0" y1="140" x2="520" y2="140"/><line x1="0" y1="190" x2="520" y2="190"/><line x1="0" y1="240" x2="520" y2="240"/></g>
+        <g fill="#D71920">
+          <rect x="24" y="70" width="64" height="170" rx="4"/>
+          <rect x="108" y="108" width="64" height="132" rx="4" opacity=".85"/>
+          <rect x="192" y="140" width="64" height="100" rx="4" opacity=".7"/>
+          <rect x="276" y="172" width="64" height="68" rx="4" opacity=".55"/>
+          <rect x="360" y="196" width="64" height="44" rx="4" opacity=".4"/>
+          <rect x="444" y="214" width="52" height="26" rx="4" opacity=".28"/>
+        </g>
+        <path d="M56 70 L140 108 L224 140 L308 172 L392 196 L470 214" fill="none" stroke="#1F2937" stroke-width="2" stroke-dasharray="5 4"/>
+        <g fill="#fff" font-size="10" font-weight="700" text-anchor="middle"><text x="56" y="86">39%</text><text x="140" y="124">30%</text><text x="224" y="156">23%</text></g>
+        <g fill="#5B6573" font-size="10" text-anchor="middle"><text x="56" y="260">Panne</text><text x="140" y="260">Réglage</text><text x="224" y="260">Matière</text><text x="308" y="260">Contrôle</text><text x="392" y="260">Outil</text><text x="470" y="260">Autre</text></g>
+        <g stroke="#D1D5DB" stroke-width="1"><line x1="0" y1="240" x2="520" y2="240"/><line x1="0" y1="0" x2="0" y2="240"/></g>
+      </svg>
+      <div class="bi-insights" style="margin-top:12px">
+        <div class="insight"><span class="ii">!</span><div><b>3 causes = 79,8 % des pertes</b><span>Panne, réglage et manque matière concentrent l'essentiel des minutes perdues.</span></div></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="section sand">
-  <div class="container grid-2" style="align-items:center;gap:44px">
-    <div>
-      <div class="eyebrow">Offre d'entrée · à distance</div>
-      <h2>Vos cinq derniers jours de production, décortiqués.</h2>
-      <p class="lead">Vous envoyez vos relevés de production sur 5 jours — ouverture, arrêts, quantités bonnes et rebutées, temps de cycle. Vous recevez le TRS recalculé, le Pareto des arrêts et trois actions classées par impact.</p>
-      <p>Prix fixe de 990 MAD (99 €). Livraison sous 3 jours ouvrés après réception des données complètes. Si les données ne permettent pas un calcul exploitable, vous êtes remboursé.</p>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="diagnostic.html">Voir le diagnostic — 990 MAD</a>
-        <a class="btn btn-ghost" href="commander.html?item=Diagnostic%20donn%C3%A9es&amp;price=990">Commander</a>
-      </div>
-      <p class="small muted" style="margin-top:14px">Pas encore décidé ? <a href="trs-gratuit.html"><strong>Recevez un calcul TRS gratuit sous 48 h</strong></a> avec trois chiffres, sans inscription.</p>
+<section class="section section--soft" id="rapports">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Rapports</div>
+      <h2>Des rapports propres, prêts pour la réunion.</h2>
+      <p class="lead">Les mêmes chiffres, la même mise en page, la même identité. PDF pour la direction, Excel pour l'équipe.</p>
     </div>
-    <div class="card" style="background:#fff">
-      <h3>Ce que vous recevez</h3>
-      <ul class="check-list">
-        <li>Le TRS calculé sur vos 5 jours, avec disponibilité, performance et qualité séparées.</li>
-        <li>Le Pareto des arrêts : où part réellement le temps perdu.</li>
-        <li>Trois actions priorisées, applicables sans investissement.</li>
-        <li>Un rapport PDF de 4 à 6 pages, plus le fichier Excel de calcul réutilisable.</li>
-        <li>Une restitution de 30 minutes pour expliquer les résultats et répondre aux questions.</li>
-      </ul>
-      <p class="small muted" style="margin-top:14px">Aucune visite d'usine. Aucun engagement au-delà du diagnostic. <a href="diagnostic.html">Méthode et données nécessaires →</a></p>
+    <div class="report-grid"><article class="report-card">
+  <div class="report-preview">
+    <div class="rp-line red"></div><div class="rp-line"></div><div class="rp-line short"></div>
+    <div class="rp-bar"><i style="height:38%"></i><i style="height:62%"></i><i style="height:48%"></i><i style="height:78%"></i><i style="height:55%"></i><i style="height:84%"></i><i style="height:68%"></i></div>
+  </div>
+  <h3>OEE / TRS</h3>
+  <p>TRS, disponibilité, performance, qualité, Pareto et plan d'action.</p>
+  <div class="report-meta"><span class="tag">PDF</span><span class="tag">Excel</span></div>
+</article>
+<article class="report-card">
+  <div class="report-preview">
+    <div class="rp-line red"></div><div class="rp-line"></div><div class="rp-line short"></div>
+    <div class="rp-bar"><i style="height:38%"></i><i style="height:62%"></i><i style="height:48%"></i><i style="height:78%"></i><i style="height:55%"></i><i style="height:84%"></i><i style="height:68%"></i></div>
+  </div>
+  <h3>Qualité — FTQ / PPM</h3>
+  <p>Bon du premier coup, rebuts, retouches et tendance par produit.</p>
+  <div class="report-meta"><span class="tag">PDF</span><span class="tag">Excel</span></div>
+</article>
+<article class="report-card">
+  <div class="report-preview">
+    <div class="rp-line red"></div><div class="rp-line"></div><div class="rp-line short"></div>
+    <div class="rp-bar"><i style="height:38%"></i><i style="height:62%"></i><i style="height:48%"></i><i style="height:78%"></i><i style="height:55%"></i><i style="height:84%"></i><i style="height:68%"></i></div>
+  </div>
+  <h3>Arrêts & maintenance</h3>
+  <p>Durées, causes, équipes et coût estimé des arrêts.</p>
+  <div class="report-meta"><span class="tag">PDF</span><span class="tag">Impression</span></div>
+</article></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Mieux travailler</div>
+      <h2>Les détails qui font gagner du temps.</h2>
+    </div>
+    <div class="feature-grid"><div class="feature">
+  <span class="fi"><svg class="fi-svg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+  <div><h4>Objectifs par ligne</h4><p>Fixez un TRS cible et voyez l'écart, pas seulement le chiffre.</p></div>
+</div>
+<div class="feature">
+  <span class="fi"><svg class="fi-svg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+  <div><h4>Rôles & équipes</h4><p>Chaque responsable voit son périmètre, sans noyer l'équipe.</p></div>
+</div>
+<div class="feature">
+  <span class="fi"><svg class="fi-svg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+  <div><h4>Saisie rapide</h4><p>Une feuille simple par poste, import Excel possible.</p></div>
+</div>
+<div class="feature">
+  <span class="fi"><svg class="fi-svg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 5-9 5-9-5 9-5z"/><path d="M3 12l9 5 9-5M3 17l9 5 9-5"/></svg></span>
+  <div><h4>Multi-usines</h4><p>Comparez vos sites sans additionner des données incomparables.</p></div>
+</div>
+<div class="feature">
+  <span class="fi"><svg class="fi-svg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 17H3z"/><path d="M12 9v5M12 17h.01"/></svg></span>
+  <div><h4>Alertes utiles</h4><p>Une dérive signalée, pas 40 notifications par jour.</p></div>
+</div>
+<div class="feature">
+  <span class="fi"><svg class="fi-svg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span>
+  <div><h4>FR · AR · EN</h4><p>Interface complète en français, arabe (RTL) et anglais.</p></div>
+</div>
+<div class="feature">
+  <span class="fi"><svg class="fi-svg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+  <div><h4>Mobile</h4><p>Le dashboard tient dans la poche du chef d'équipe.</p></div>
+</div>
+<div class="feature">
+  <span class="fi"><svg class="fi-svg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 21h14a2 2 0 0 0 2-2v-4M3 15v4a2 2 0 0 0 2 2"/></svg></span>
+  <div><h4>Export</h4><p>PDF et Excel avec la même mise en page et la même identité.</p></div>
+</div></div>
+  </div>
+</section>
+
+<section class="section section--soft" id="tarifs">
+  <div class="container">
+    <div class="section-head center">
+      <div class="eyebrow">Tarifs</div>
+      <h2>Commencez petit. Grandissez sans changer d'outil.</h2>
+      <p class="lead">14 jours d'essai gratuit. Sans engagement. Les prix sont en MAD, par mois.</p>
+    </div>
+    <div class="pricing-grid"><article class="price-card">
+  
+  <div class="plan-name">Starter</div>
+  <p class="plan-desc">Pour une première ligne ou un premier atelier.</p>
+  <div class="plan-price"><b>290</b><span>MAD</span><small>/ mois</small></div>
+  <div class="plan-year">ou 2 900 MAD / an · 2 mois offerts</div>
+  <ul class="plan-features"><li>1 usine</li><li>3 projets</li><li>Calculatrices</li><li>OEE / TRS</li><li>Rapports PDF</li></ul>
+  <a class="btn btn-outline" href="plateforme.html">Commencer</a>
+</article>
+<article class="price-card featured">
+  <span class="plan-badge">Le plus choisi</span>
+  <div class="plan-name">Pro</div>
+  <p class="plan-desc">Pour une PME qui pilote plusieurs lignes.</p>
+  <div class="plan-price"><b>690</b><span>MAD</span><small>/ mois</small></div>
+  <div class="plan-year">ou 6 900 MAD / an · 2 mois offerts</div>
+  <ul class="plan-features"><li>3 usines</li><li>Projets illimités</li><li>KPI Builder</li><li>Business Intelligence</li><li>Rapports PDF / Excel</li><li>Alertes</li></ul>
+  <a class="btn btn-primary" href="plateforme.html">Choisir Pro</a>
+</article>
+<article class="price-card">
+  
+  <div class="plan-name">Factory</div>
+  <p class="plan-desc">Pour un groupe industriel multi-sites.</p>
+  <div class="plan-price"><b>1 490</b><span>MAD</span><small>/ mois</small></div>
+  <div class="plan-year">ou 14 900 MAD / an · 2 mois offerts</div>
+  <ul class="plan-features"><li>Usines illimitées</li><li>Utilisateurs illimités</li><li>BI avancé</li><li>API</li><li>Support prioritaire</li></ul>
+  <a class="btn btn-outline" href="plateforme.html">Parler à un expert</a>
+</article></div>
+    <div class="pricing-note">
+      <span><i></i>14 jours gratuits</span><span><i></i>Sans engagement</span><span><i></i>Paiement par virement</span><span><i></i>Données exportables</span>
     </div>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <div class="narrow"><div class="eyebrow">Services</div><h2>Quand le fichier ne suffit pas.</h2><p class="lead">Pour les ateliers qui ont besoin d'un coup de main : audit, automatisation, rédaction des procédures.</p></div>
-    <div class="grid-3" style="margin-top:44px">
-      <div class="card"><span class="tag">2 jours</span><h3 style="margin-top:14px">Audit express production</h3><p>Observation terrain, calcul du TRS réel, Pareto des pertes et plan d'action priorisé. Livré avec un dashboard configuré pour votre atelier.</p><div class="price">dès 2 500 MAD <small>/ 290 €</small></div></div>
-      <div class="card"><span class="tag">À distance</span><h3 style="margin-top:14px">Automatisation Excel</h3><p>Vos tableaux existants transformés en outil fiable : formules, listes, contrôles, dashboard. Formation de 45 minutes incluse.</p><div class="price">dès 900 MAD <small>/ 100 €</small></div></div>
-      <div class="card"><span class="tag">Qualité</span><h3 style="margin-top:14px">Procédures &amp; documents</h3><p>Rédaction ou mise à jour de vos procédures, instructions de travail, fiches de poste et analyses 8D, adaptées à votre process.</p><div class="price">dès 1 200 MAD <small>/ 140 €</small></div></div>
+    <div class="section-head">
+      <div class="eyebrow">Services terrain</div>
+      <h2>Quand le logiciel ne suffit pas.</h2>
+      <p class="lead">Un diagnostic court, un fichier prêt à l'emploi ou un coup de main sur votre ligne : les services ProdPilot restent disponibles.</p>
     </div>
-    <div class="center" style="margin-top:34px"><a class="btn btn-ghost" href="services.html">Voir le détail des services</a></div>
+    <div class="grid-3"><article class="card">
+  <span class="tag hot">ProdPilot</span>
+  <h3 style="margin-top:12px">Diagnostic OEE/TRS</h3>
+  <p>5 jours de vos données, un rapport et trois actions. 990 MAD, livré en 3 jours ouvrés.</p>
+  <a class="module-link" href="diagnostic.html" style="margin-top:16px">Voir le diagnostic <span class="arrow">→</span></a>
+</article>
+<article class="card">
+  <span class="tag hot">ProdPilot</span>
+  <h3 style="margin-top:12px">Fichiers & packs</h3>
+  <p>Tableaux de bord Excel, 5S, documents de production et guide PDF.</p>
+  <a class="module-link" href="produits.html" style="margin-top:16px">Voir les produits <span class="arrow">→</span></a>
+</article>
+<article class="card">
+  <span class="tag hot">ProdPilot</span>
+  <h3 style="margin-top:12px">Accompagnement</h3>
+  <p>Audit express, automatisation Excel, procédures et formation.</p>
+  <a class="module-link" href="services.html" style="margin-top:16px">Voir les services <span class="arrow">→</span></a>
+</article></div>
   </div>
 </section>
 
-<section class="section sand">
-  <div class="container grid-2" style="align-items:center">
+<section class="section section--soft">
+  <div class="container split">
     <div>
       <div class="eyebrow">Qui est derrière</div>
       <h2>Fait par un superviseur, pas par un éditeur de logiciel.</h2>
       <p>Douze ans en supervision de production dans le câblage automobile, sur des lignes dédiées à l'automobile. Des équipes de 40 à 120 personnes, des objectifs de TRS, de qualité et de délai, et des nuits à chercher pourquoi la ligne ne démarrait pas.</p>
-      <p>Les outils ProdPilot sont ceux que j'aurais voulu recevoir à mon premier poste : simples, exacts, utilisables dès le premier jour.</p>
-      <a class="btn btn-ghost" href="a-propos.html">En savoir plus</a>
+      <p>ProdPilot, c'est l'outil que j'aurais voulu recevoir à mon premier poste : simple, exact, utilisable dès le premier jour.</p>
+      <a class="btn btn-outline" href="a-propos.html">En savoir plus <span class="arrow">→</span></a>
     </div>
-    <div class="callout" style="background:#fff;border-left-color:var(--mint)">
-      <p style="font-size:20px;line-height:1.45;color:var(--steel)">« Un bon indicateur ne sert pas à savoir si l'équipe a bien travaillé. Il sert à savoir où le process empêche de produire. »</p>
-      <p class="small" style="margin:0">Ayoub Eljay — consultant indépendant</p>
+    <div class="callout" style="background:#fff">
+      <p style="font-size:19px;line-height:1.5;color:var(--ink)">« Un bon indicateur ne sert pas à savoir si l'équipe a bien travaillé. Il sert à savoir où le process empêche de produire. »</p>
+      <p class="small" style="margin:0;color:var(--muted)">Ayoub Eljay — fondateur de ProdPilot</p>
     </div>
   </div>
 </section>
 
 <section class="section">
   <div class="container narrow">
-    <div class="narrow"><div class="eyebrow">Questions fréquentes</div><h2>Ce que les dirigeants demandent avant d'acheter.</h2></div>
-    <div style="margin-top:26px">
-      <details class="faq"><summary>Est-ce que ça marche avec mon Excel actuel ?</summary><p>Oui. Les fichiers sont au format .xlsx standard, sans macro ni complément. Ils fonctionnent avec Excel 2016+, Microsoft 365, LibreOffice Calc et Google Sheets (import). Vous pouvez copier vos données existantes dans la feuille de saisie.</p></details>
-      <details class="faq"><summary>Combien de temps pour être opérationnel ?</summary><p>Environ une heure : 20 minutes pour adapter les listes (lignes, produits, temps de cycle), 30 minutes pour former les chefs d'équipe, 10 minutes pour saisir la première journée. Le guide PDF contient un plan de déploiement en 30 jours.</p></details>
-      <details class="faq"><summary>Comment se passe le paiement et la livraison ?</summary><p>Vous envoyez votre commande par email. Je confirme la disponibilité et j'envoie la facture avec les coordonnées bancaires. Après réception du virement, les fichiers sont envoyés par email sous 24 heures ouvrées, avec la facture acquittée.</p></details>
-      <details class="faq"><summary>Puis-je utiliser les fichiers pour plusieurs sites ?</summary><p>Oui. La licence couvre l'entreprise acheteuse et tous ses sites, sans limite de nombre. La revente, la redistribution publique et la mise en ligne des fichiers sont interdites.</p></details>
+    <div class="section-head center">
+      <div class="eyebrow">Questions fréquentes</div>
+      <h2>Ce que les dirigeants demandent avant de commencer.</h2>
     </div>
-    <div class="center" style="margin-top:30px"><a class="btn btn-ghost" href="faq.html">Toutes les questions</a></div>
-  </div>
-</section>
-<section class="section dark">
-  <div class="container narrow center">
-    <div class="eyebrow">Passer à l'action</div>
-    <h2>Prêt à mesurer votre production ?</h2>
-    <p class="lead">Commencez par le calculateur gratuit, ou commandez directement le pack qui correspond à votre atelier.</p>
-    <div class="btn-row" style="justify-content:center">
-      <a class="btn btn-primary" href="produits.html">Voir les produits</a>
-      <a class="btn btn-light" href="outil-trs.html">Tester l'outil gratuit</a>
-    </div>
-    <p class="small" style="margin-top:22px;color:#8FA3B5">Paiement par virement · Livraison par email sous 24 h ouvrées · Licence commerciale incluse</p>
+    <details class="faq"><summary>Est-ce que l'essai est vraiment gratuit ?</summary><p>Oui. 14 jours, sans carte bancaire et sans engagement. Vous pouvez importer vos données, tester les calculatrices et exporter un rapport.</p></details>
+<details class="faq"><summary>Puis-je importer mon Excel actuel ?</summary><p>Oui. Les imports Excel/CSV sont prévus pour les relevés de production. Vous gardez vos fichiers et vos définitions.</p></details>
+<details class="faq"><summary>Mes données sont-elles confidentielles ?</summary><p>Vos données servent uniquement à votre espace de travail. Elles ne sont ni revendues ni utilisées pour entraîner un modèle public. Vous pouvez les exporter et les supprimer.</p></details>
+<details class="faq"><summary>L'arabe et le RTL sont-ils vraiment supportés ?</summary><p>Oui. L'interface est disponible en français, arabe (RTL) et anglais, avec la même mise en page et les mêmes tableaux.</p></details>
+<details class="faq"><summary>Que se passe-t-il à la fin de l'essai ?</summary><p>Vous choisissez un plan ou vous arrêtez. Aucun prélèvement automatique n'est activé sans votre accord.</p></details>
   </div>
 </section>
 
-<footer class="site">
+<section class="section section--red">
+  <div class="container center narrow">
+    <div class="eyebrow" style="justify-content:center">ProdPilot</div>
+    <h2>Prêt à piloter votre production avec des chiffres ?</h2>
+    <p class="lead" style="margin-inline:auto">Commencez par la démo ou créez votre espace. Vous verrez en quelques minutes si ProdPilot correspond à votre atelier.</p>
+    <div class="btn-row center">
+      <a class="btn btn-light btn-lg" href="plateforme.html">Créer mon espace <span class="arrow">→</span></a>
+      <a class="btn btn-outline btn-lg" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.55)" href="plateforme.html">Découvrir la plateforme</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
   <div class="container">
-    <div class="cols">
-      <div>
-        <div class="brand"><img src="assets/img/logo-mark.svg" alt="" width="30" height="30" style="filter:invert(1)"><span>Prod<b>Pilot</b></span></div>
-        <p style="max-width:280px">Des outils de pilotage simples pour les PME industrielles. Mesurer juste, comprendre vite, agir court.</p>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img src="assets/img/logo-mark.svg" alt="" width="34" height="34"><span class="brand-word">Prod<span>Pilot</span></span></a>
+        <p>La plateforme de performance industrielle pour les PME. Mesurer juste, comprendre vite, agir court.</p>
         <p class="small">Kénitra, Maroc<br><a href="mailto:eljayayoub5@gmail.com">eljayayoub5@gmail.com</a></p>
       </div>
-      <div><h4>Produits</h4>
-        <a href="produits.html#pilotage">Pack Pilotage Production</a>
-        <a href="produits.html#5s">Pack 5S &amp; Audit</a>
-        <a href="produits.html#documents">12 documents</a>
-        <a href="produits.html#ebook">Guide PDF</a>
-      </div>
-      <div><h4>Services</h4>
-        <a href="service-production-kpi-dashboard.html">Tableau de bord KPI</a>
-        <a href="service-oee-trs-dashboard.html">OEE / TRS</a>
-        <a href="service-excel-reporting-automation.html">Automatisation Excel</a>
-        <a href="service-downtime-tracking.html">Suivi des arrêts</a>
-        <a href="outil-trs.html">Calculateur TRS</a>
-      </div>
-      <div><h4>Informations</h4>
-        <a href="a-propos.html">À propos</a>
-        <a href="faq.html">FAQ</a>
-        <a href="commander.html">Commander</a>
-        <a href="paiement.html">Paiement</a>
-        <a href="contact.html">Contact</a>
-        <a href="mentions-legales.html">Mentions légales</a>
-        <a href="confidentialite.html">Confidentialité</a>
-        <a href="cgv.html">CGV</a>
-      </div>
+      <div><h4>Plateforme</h4><a href="plateforme.html">Tableaux de bord</a><a href="outil-trs.html">Calculatrices</a><a href="plateforme.html">Business Intelligence</a><a href="#rapports">Rapports</a></div><div><h4>Solutions</h4><a href="diagnostic.html">Diagnostic OEE/TRS</a><a href="produits.html">Produits & fichiers</a><a href="services.html">Services</a><a href="#tarifs">Tarifs</a></div><div><h4>Entreprise</h4><a href="a-propos.html">À propos</a><a href="articles.html">Ressources</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a></div>
     </div>
-    <div class="bottom">
-      <span>© 2026 ProdPilot. Tous droits réservés.</span>
-      <span>Fait à Kénitra, Maroc. Paiement par virement bancaire.</span>
+    <div class="footer-bottom">
+      <span>© 2026 ProdPilot. Tous droits réservés. · Fait à Kénitra, Maroc.</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="cgv.html">CGV</a> · <a href="paiement.html">Paiement</a> · <a href="plateforme.html">Design system</a></span>
+      <span class="footer-lang"><a href="index.html" class="is-active">FR</a><a href="en/index.html" class="">EN</a><a href="ar/index.html" class="">AR</a></span>
     </div>
   </div>
 </footer>
-<script>
-document.querySelectorAll('details.faq').forEach(function(d){
-  d.addEventListener('toggle', function(){
-    if(d.open){ document.querySelectorAll('details.faq[open]').forEach(function(o){ if(o!==d) o.open=false; }); }
-  });
-});
-</script>
-<a class="mobile-cta" href="commander.html?item=Diagnostic%20donn%C3%A9es&amp;price=990">
-  <span><strong>Diagnostic OEE/TRS — 990 MAD</strong><small>5 jours de données · réponse sous 24 h</small></span>
-  <span class="cta-arrow">→</span>
-</a>
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>
