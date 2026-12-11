@@ -101,3 +101,28 @@
     update();
   }
 })();
+
+/* ProdPilot — WhatsApp conversion CTA (fixed, localized, no dependency) */
+(function () {
+  "use strict";
+  if (window.__ppWaLoaded) return;
+  window.__ppWaLoaded = true;
+  var lang = (document.documentElement.lang || "fr").toLowerCase();
+  var labels = { fr: "Diagnostic WhatsApp", ar: "تشخيص عبر واتساب", en: "WhatsApp diagnostic" };
+  var msgs = {
+    fr: "Bonjour, je souhaite un diagnostic TRS/OEE pour mon usine.",
+    ar: "مرحبًا، أرغب في تشخيص TRS/OEE لمصنعي.",
+    en: "Hello, I would like a TRS/OEE diagnostic for my factory."
+  };
+  var key = lang.indexOf("ar") === 0 ? "ar" : lang.indexOf("en") === 0 ? "en" : "fr";
+  var a = document.createElement("a");
+  a.className = "pp-wa";
+  a.href = "https://wa.me/212660090664?text=" + encodeURIComponent(msgs[key]);
+  a.target = "_blank";
+  a.rel = "noopener";
+  a.setAttribute("aria-label", labels[key]);
+  a.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.2-.2-.2-.4-.3z"/></svg><span>' + labels[key] + "</span>";
+  function mount() { if (!document.querySelector(".pp-wa")) document.body.appendChild(a); }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount);
+  else mount();
+})();
