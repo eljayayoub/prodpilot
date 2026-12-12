@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Production data diagnosis — 990 MAD | ProdPilot</title>
+<meta name="description" content="Production diagnosis for 990 MAD: 5 days of data, OEE/TRS calculation, top 3 losses and a written recommendation. Scope, deliverables and limits clearly defined.">
+<link rel="canonical" href="https://eljayayoub.github.io/prodpilot/en/diagnostic.html">
+<link rel="alternate" hreflang="fr" href="https://eljayayoub.github.io/prodpilot/diagnostic.html">
+<link rel="alternate" hreflang="ar" href="https://eljayayoub.github.io/prodpilot/ar/diagnostic.html">
+<link rel="alternate" hreflang="en" href="https://eljayayoub.github.io/prodpilot/en/diagnostic.html">
+<link rel="alternate" hreflang="x-default" href="https://eljayayoub.github.io/prodpilot/diagnostic.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Production data diagnosis — 990 MAD | ProdPilot">
+<meta property="og:description" content="Production diagnosis for 990 MAD: 5 days of data, OEE/TRS calculation, top 3 losses and a written recommendation. Scope, deliverables and limits clearly defined.">
+<meta property="og:url" content="https://eljayayoub.github.io/prodpilot/en/diagnostic.html">
+<meta property="og:image" content="https://eljayayoub.github.io/prodpilot/assets/img/preview-dashboard.png">
+<meta property="og:site_name" content="ProdPilot">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"ProdPilot",
+"url":"https://eljayayoub.github.io/prodpilot/","logo":"https://eljayayoub.github.io/prodpilot/assets/img/logo-mark.svg",
+"email":"eljayayoub5@gmail.com","description":"Production management tools and services for manufacturing SMEs.",
+"founder":{"@type":"Person","name":"Ayoub Eljay","jobTitle":"Independent consultant — Industrial performance"},
+"areaServed":["MA","FR","BE","CA","TN","SN"],"knowsLanguage":["fr","ar","en"]}
+</script>
+
+<meta name="theme-color" content="#D71920">
+</head>
+<body class="has-mobile-cta">
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="ProdPilot">
+      <img src="../assets/img/logo-mark.svg" alt="" width="38" height="38">
+      <span class="brand-word">Prod<span>Pilot</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation">
+      <a href="../index.html#plateforme">Platform</a>
+      <a href="../index.html#modules">Modules</a>
+      <a href="../outil-trs.html">Calculators</a>
+      <a href="../dashboard.html">Demo</a>
+      <a href="../index.html#tarifs">Pricing</a>
+      <a href="../articles.html">Resources</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button class="lang-button" type="button" data-lang-toggle aria-expanded="false" aria-label="English">EN <span aria-hidden="true">▾</span></button>
+        <div class="lang-menu" data-lang-menu>
+          <a href="../diagnostic.html" lang="fr" hreflang="fr">Français</a>
+          <a class="is-active" href="diagnostic.html" lang="en" hreflang="en">English</a>
+          <a href="../ar/diagnostic.html" lang="ar" hreflang="ar">العربية</a>
+        </div>
+      </div>
+      <a class="btn btn-ghost btn-sm hide-sm" href="../dashboard.html">Sign in</a>
+      <a class="btn btn-primary btn-sm" href="../plateforme.html#acces">Free trial</a>
+      <button class="nav-toggle" type="button" data-menu-toggle aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav" data-mobile-nav>
+    <a href="../index.html#plateforme">Platform</a>
+    <a href="../index.html#modules">Modules</a>
+    <a href="../outil-trs.html">Calculators</a>
+    <a href="../dashboard.html">Demo</a>
+    <a href="../index.html#tarifs">Pricing</a>
+    <a href="../articles.html">Resources</a>
+    <div class="mobile-actions">
+      <a class="btn btn-outline btn-sm" href="../dashboard.html">Sign in</a>
+      <a class="btn btn-primary btn-sm" href="../plateforme.html#acces">Free trial</a>
+    </div>
+  </div>
+</header>
+
+<section class="service-hero">
+  <div class="container">
+    <div class="eyebrow">Entry offer · limited spots</div>
+    <h1>Production data diagnosis — 990 MAD</h1>
+    <p class="lead" style="max-width:820px">Five days of your data, an OEE/TRS calculation on your real figures, the three main losses and a written recommendation. No site visit, no commitment, no promise of results.</p>
+    <div class="chip-row"><span>990 MAD / €99</span><span>3 working days</span><span>Deducted from a later service</span></div>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="order.html?item=Data%20diagnosis&amp;price=99">Order the diagnosis</a><a class="btn btn-outline" href="https://wa.me/212660090664?text=Hello%2C%20I%20would%20like%20the%20OEE%2FTRS%20diagnosis%20at%20990%20MAD%20for%20my%20factory." target="_blank" rel="noopener">WhatsApp — ask a question</a>
+      <a class="btn btn-ghost" href="#donnees">See the data required</a>
+      <a class="btn btn-ghost" href="../assets/downloads/ProdPilot_Diagnostic_990.pdf" download>PDF sheet</a>
+      <a class="btn btn-ghost" href="../assets/downloads/ProdPilot_Demo_Diagnostic.pdf" download>See a sample (fictional data)</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="donnees">
+  <div class="container grid-2" style="align-items:start">
+    <div>
+      <h2>What you need to provide</h2>
+      <p><strong>5 consecutive production days</strong>, on a single line or in a single workshop, in Excel or CSV format. The columns below are the minimum. If you do not have everything, send what you have: I will tell you within 48 h whether it is usable.</p>
+      <div class="table-scroll" style="overflow-x:auto">
+<table class="pricing" style="margin-top:18px">
+        <tr><th>Column</th><th>Content</th><th>Requirement</th></tr>
+        <tr><td>Date</td><td>Production day</td><td>Required</td></tr><tr><td>Line / cell</td><td>Line identification</td><td>Required</td></tr><tr><td>Shift</td><td>Morning / afternoon / night</td><td>Required</td></tr><tr><td>Product</td><td>Manufactured part reference</td><td>Required</td></tr><tr><td>Operating time</td><td>Planned minutes</td><td>Required</td></tr><tr><td>Planned downtime</td><td>Preventive maintenance, breaks, meetings</td><td>If available</td></tr><tr><td>Unplanned downtime</td><td>Breakdowns, material shortages, changeovers</td><td>Required</td></tr><tr><td>Good parts</td><td>Conforming on first pass</td><td>Required</td></tr><tr><td>Scrapped parts</td><td>Discarded or to be reworked</td><td>Required</td></tr><tr><td>Main downtime cause</td><td>Only one per line</td><td>If available</td></tr><tr><td>Cycle time</td><td>Minutes per part</td><td>Required (or product sheet)</td></tr>
+      </table>
+</div>
+      <p class="small muted">Add if possible: product list with cycle times, team organisation chart, and your current definitions (operating time, planned downtime, good part).</p>
+      <div class="btn-row"><a class="btn btn-ghost" style="white-space:normal" href="../assets/downloads/ProdPilot_Modele_Collecte_Donnees.xlsx" download>Download the data collection template (Excel)</a></div>
+    </div>
+    <div>
+      <div class="card">
+        <h3>What you receive</h3>
+        <ol style="margin-top:12px">
+          <li><strong>A calculation workbook</strong>: OEE/TRS, availability, performance, quality, day by day, with the definitions used.</li>
+          <li><strong>The loss ranking</strong>: the top 3 causes, in minutes and as a share of the total.</li>
+          <li><strong>A one-page memo</strong>: 3 recommended actions, ranked by estimated impact and effort.</li>
+          <li><strong>30 minutes of video call</strong> to explain the results and answer questions.</li>
+          <li><strong>Confidentiality</strong>: data used only for the diagnosis, deleted on request after delivery.</li>
+        </ol>
+        <p style="margin-top:14px"><a class="btn btn-primary" style="white-space:normal" href="../assets/downloads/ProdPilot_Demo_OEE_TRS_Rapport.pdf" target="_blank" rel="noopener">See a sample report (fictional data)</a></p>
+      </div>
+      <div class="card" style="margin-top:20px;background:var(--sand);border:0">
+        <h3>What it is not</h3>
+        <ul class="small">
+          <li>Not a site visit, not a shop-floor audit.</li>
+          <li>Not implementation of the actions: you remain the decision-maker.</li>
+          <li>Not a guarantee of quantified savings: the diagnosis measures, it does not promise.</li>
+          <li>Not a certification audit or legal advice.</li>
+          <li>Not full training: 30 minutes of feedback.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section sand">
+  <div class="container grid-3">
+    <div class="card"><h3>Lead time</h3><p>3 working days after receipt of the complete data. If the data is unusable, you are informed within 48 working hours, before any commitment.</p></div>
+    <div class="card"><h3>Data guarantee</h3><p>If the data does not allow a reliable OEE/TRS calculation, two options: a full refund, or a data collection template provided free of charge to restart on a sound basis.</p></div>
+    <div class="card"><h3>Price and next steps</h3><p>990 MAD / €99, paid by bank transfer after confirmation. The amount is deducted from any service ordered within the following 30 days.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <h2>Free option: a 15-minute preliminary review</h2>
+      <p>If you do not want to send data right away, start with a 15-minute conversation. Goal: understand how you currently track OEE/TRS and losses, and check whether a diagnosis makes sense for you.</p>
+      <p><strong>Already have the figures?</strong> The <a href="../trs-gratuit.html">free OEE/TRS calculation within 48 h</a> only needs three values over five days: operating time, unplanned downtime and good parts.</p>
+      <ul>
+        <li><strong>What it is:</strong> a discovery conversation, with no data analysis and no document delivered.</li>
+        <li><strong>What it is not:</strong> a free diagnosis, an audit, a promise of results.</li>
+        <li><strong>Data requested:</strong> none. No confidential data is required.</li>
+        <li><strong>Next step:</strong> if a real need emerges, the 990 MAD diagnosis is offered; otherwise, we stop there.</li>
+      </ul>
+      <div class="btn-row"><a class="btn btn-ghost" href="mailto:eljayayoub5@gmail.com?subject=15-minute%20preliminary%20review&amp;body=Hello%2C%20I%20would%20like%20a%2015-minute%20preliminary%20review.%20Context%3A%20sector%2C%20workshop%20size%2C%20how%20OEE%2FTRS%20is%20tracked%20today.">Request the 15-minute review</a></div>
+
+      <h2>Delivery criteria (verifiable)</h2>
+      <table class="pricing">
+        <tr><th>Deliverable</th><th>Acceptance criterion</th></tr>
+        <tr><td>Calculation workbook</td><td>All 5 days entered are present, formulas are visible and unlocked.</td></tr>
+        <tr><td>OEE/TRS calculation</td><td>At least 3 usable days, with availability, performance and quality calculated and definitions written.</td></tr>
+        <tr><td>Loss ranking</td><td>3 causes ranked, with minutes lost and share of the total.</td></tr>
+        <tr><td>Recommendation</td><td>2-page memo maximum, 3 actions, estimated impact as a range (never guaranteed), plus the effort required.</td></tr>
+        <tr><td>Feedback session</td><td>30-minute call held, written minutes sent.</td></tr>
+      </table>
+      <p class="small muted">If fewer than 3 days are usable, the diagnosis is refunded or converted into a free collection template.</p>
+
+      <h2>Frequently asked questions</h2>
+    <details class="faq"><summary>Why only 5 days?</summary><p>Because that is enough to see a trend and identify the dominant losses, without turning the diagnosis into a full assignment. A longer history is welcome if it is clean.</p></details>
+    <details class="faq"><summary>My data is confidential. How is it handled?</summary><p>It is used only for the calculation. It is not resold or published. You can request its deletion after delivery. A confidentiality agreement can be signed before sending.</p></details>
+    <details class="faq"><summary>What if I do not have a cycle time?</summary><p>I can estimate it from your data if you provide the quantities and running hours. If the estimate is too uncertain, I will tell you and the diagnosis is refunded.</p></details>
+    <details class="faq"><summary>Can I order a diagnosis for several lines?</summary><p>One diagnosis covers one line or one workshop. For several lines, the price is 300 MAD per additional line, or an audit quote.</p></details>
+    <details class="faq"><summary>Why is this price so low?</summary><p>It is an entry offer: it lets you check the quality of the work before a larger assignment. It is limited to 3 diagnoses per month.</p></details>
+    <section class="section"><div class="container">
+<h2>What does the deliverable look like?</h2>
+<p class="muted">Two extracts from the standard report: the OEE/TRS calculation and the downtime Pareto. You receive the same sections with your own data.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;align-items:start;margin:18px 0">
+  <figure style="margin:0"><img src="../assets/img/exemple-oee.png" alt="Sample OEE/TRS calculation" loading="lazy" style="width:100%;height:auto;border:1px solid #e5e7eb;border-radius:12px"><figcaption class="small muted">OEE/TRS: availability × performance × quality.</figcaption></figure>
+  <figure style="margin:0"><img src="../assets/img/exemple-pareto.png" alt="Sample downtime Pareto" loading="lazy" style="width:100%;height:auto;border:1px solid #e5e7eb;border-radius:12px"><figcaption class="small muted">Downtime Pareto: where the lost hours go.</figcaption></figure>
+</div>
+<p class="small muted">Illustrative examples — demonstration data, not client results.</p>
+<div class="card" style="margin:18px 0;background:#FFF7F7;border-color:#FECDD3">
+<h3>Calculation simulation (explicit assumptions)</h3>
+<p class="small">480 min planned · 45 min downtime · 30 s cycle · 800 parts · 720 good → OEE 75.0%.</p>
+<p class="small">If 20 min of downtime are recovered and produce 40 more parts (same cycle, same quality): OEE = 78.8%, i.e. +3.8 points.</p>
+<p class="small muted">This is not a promise of results: the gain depends on your data, demand and the actual causes of downtime.</p>
+</div>
+<div class="btn-row"><a class="btn btn-primary" style="white-space:normal" href="order.html?item=Data%20diagnosis&amp;price=99">Order the diagnosis — 990 MAD — delivered within 3 working days</a>
+<a class="btn btn-outline" href="https://wa.me/212660090664" target="_blank" rel="noopener">Quick question on WhatsApp</a></div>
+<div class="card" style="margin-top:18px"><h3>After you order</h3>
+<ol class="small" style="margin:0;padding-inline-start:18px">
+<li>You receive the exact list of data to provide and a start slot.</li>
+<li>Payment by bank transfer in MAD (990 MAD), invoice on request.</li>
+<li>Report delivered within 3 working days after receipt of the complete data.</li>
+</ol></div>
+</div></section>
+<div class="btn-row"><a class="btn btn-primary" href="order.html?item=Data%20diagnosis&amp;price=99">Order the diagnosis — 990 MAD</a><a class="btn btn-outline" href="https://wa.me/212660090664?text=Hello%2C%20I%20would%20like%20the%20OEE%2FTRS%20diagnosis%20at%20990%20MAD%20for%20my%20factory." target="_blank" rel="noopener">Quick question on WhatsApp</a><a class="btn btn-ghost" href="../services.html">See the other services</a></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img src="../assets/img/logo-mark.svg" alt="" width="34" height="34"><span class="brand-word">Prod<span>Pilot</span></span></a>
+        <p>The industrial performance platform for SMEs. Measure right, understand fast, act fast.</p>
+        <p class="small">Kénitra, Morocco<br><a href="mailto:eljayayoub5@gmail.com">eljayayoub5@gmail.com</a></p>
+      </div>
+      <div><h4>Platform</h4><a href="../dashboard.html">Dashboards</a><a href="../outil-trs.html">Calculators</a><a href="../dashboard.html#bi">Business Intelligence</a><a href="../index.html#rapports">Reports</a></div>
+      <div><h4>Solutions</h4><a href="diagnostic.html">OEE/TRS diagnosis</a><a href="../produits.html">Products &amp; files</a><a href="../services.html">Services</a><a href="../index.html#tarifs">Pricing</a></div>
+      <div><h4>Company</h4><a href="../a-propos.html">About</a><a href="../articles.html">Resources</a><a href="../contact.html">Contact</a><a href="../faq.html">FAQ</a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ProdPilot. All rights reserved. · Made in Kénitra, Morocco.</span>
+      <span><a href="../mentions-legales.html">Legal notice</a> · <a href="../confidentialite.html">Privacy</a> · <a href="../cgv.html">Terms of sale</a> · <a href="../paiement.html">Payment</a> · <a href="../design-system.html">Design system</a></span>
+      <span class="footer-lang"><a href="../diagnostic.html">FR</a><a href="diagnostic.html" class="is-active">EN</a><a href="../ar/diagnostic.html">AR</a></span>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('details.faq').forEach(function(d){
+  d.addEventListener('toggle', function(){
+    if(d.open){ document.querySelectorAll('details.faq[open]').forEach(function(o){ if(o!==d) o.open=false; }); }
+  });
+});
+</script>
+<a class="mobile-cta" href="order.html?item=Data%20diagnosis&amp;price=99">
+  <span><strong>OEE/TRS diagnosis — 990 MAD</strong><small>5 days of data · reply within 24 h</small></span>
+  <span class="cta-arrow">→</span>
+</a>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
