@@ -197,6 +197,7 @@
 
       <div class="calc-actions">
         <a class="btn btn-primary" id="sendCalc" href="mailto:eljayayoub5@gmail.com">Recevoir le calcul complet</a>
+        <a class="btn btn-outline" id="sendWa" href="https://wa.me/212660090664?text=Bonjour%2C%20je%20souhaite%20recevoir%20le%20calcul%20complet%20de%20mon%20TRS.%20%5Br%C3%A9f%3A%20trs-gratuit%5D" target="_blank" rel="noopener">Recevoir par WhatsApp</a>
         <button class="btn btn-ghost" type="button" id="copyCalc">Copier le récapitulatif</button>
       </div>
       <p class="calc-note">Le bouton ouvre votre messagerie avec les chiffres déjà écrits. Aucune donnée n'est envoyée à un serveur par cette page. Réponse sous 48 h ouvrées.</p>
@@ -325,7 +326,10 @@
 
   function updateMailto(){
     var subject = 'Calcul TRS gratuit' + ($('company').value.trim() ? ' — ' + $('company').value.trim() : '');
-    $('sendCalc').href = 'mailto:eljayayoub5@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyText());
+    var body = bodyText() + '\n\n[réf: trs-gratuit]';
+    $('sendCalc').href = 'mailto:eljayayoub5@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    var wa = $('sendWa');
+    if (wa) wa.href = 'https://wa.me/212660090664?text=' + encodeURIComponent(body);
   }
 
   fields.forEach(function(id){ $(id).addEventListener('input', compute); });
