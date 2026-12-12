@@ -39,6 +39,15 @@
     document.getElementById("loss-perf").textContent = Math.round(perfLoss) + " min";
     document.getElementById("loss-qual").textContent = Math.round(qualLoss) + " min";
 
+    var wa = document.getElementById("wa-review");
+    if (wa) {
+      var msg = "Bonjour, je souhaite faire vérifier mon calcul TRS. " +
+        "TRS " + pct(OEE) + " (D " + pct(D) + ", P " + pct(P) + ", Q " + pct(Q) + "). " +
+        "Arrêts non planifiés " + Math.round(stopLoss) + " min, perte vitesse " + Math.round(perfLoss) +
+        " min, perte qualité " + Math.round(qualLoss) + " min. [réf: calculateur]";
+      wa.href = "https://wa.me/212660090664?text=" + encodeURIComponent(msg);
+    }
+
     var verdict = document.getElementById("verdict");
     if (open <= 0 || total <= 0) {
       verdict.textContent = "Renseignez vos chiffres pour obtenir une lecture.";
