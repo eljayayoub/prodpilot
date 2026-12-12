@@ -658,7 +658,7 @@ footer.site .bottom{border-top:1px solid var(--line);padding-top:18px;display:fl
 /* ---------- Mobile CTA ---------- */
 .mobile-cta{display:none}
 @media(max-width:900px){
-  body.has-mobile-cta{padding-bottom:92px}
+  body.has-mobile-cta{padding-bottom:150px}
   .mobile-cta{
     display:flex;align-items:center;justify-content:space-between;gap:12px;position:fixed;left:12px;right:12px;bottom:12px;
     z-index:80;background:var(--red-600);color:#fff;text-decoration:none;border-radius:13px;padding:12px 16px;
