@@ -878,4 +878,5 @@ footer.site .bottom{border-top:1px solid var(--line);padding-top:18px;display:fl
 .pp-wa svg{flex:0 0 auto}
 [dir="rtl"] .pp-wa{inset-inline-end:auto;inset-inline-start:18px}
 @media(max-width:560px){.pp-wa{inset-inline-end:12px;bottom:12px;padding:10px 14px;font-size:13px}}
+@media(max-width:900px){body.has-mobile-cta .pp-wa{bottom:108px}}
 @media print{.pp-wa{display:none!important}}
