@@ -215,6 +215,7 @@
     var need=document.getElementById('ac-need').value.trim();
     var subject='Demande d\'accès plateforme ProdPilot — '+company;
     var body='Bonjour,\n\nJe souhaite un accès à la plateforme ProdPilot.\n\nNom : '+name+'\nEntreprise : '+company+'\nE-mail : '+email+'\nLignes / ateliers : '+(lines||'à préciser')+'\nContexte : '+(need||'à préciser')+'\n\nMerci.';
+    body += '\n\n[réf: plateforme]';
     location.href='mailto:eljayayoub5@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
   });
 })();

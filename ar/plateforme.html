@@ -226,6 +226,7 @@
     var need=document.getElementById('ac-need').value.trim();
     var subject='طلب وصول إلى منصة ProdPilot — '+company;
     var body='مرحبًا،\n\nأرغب في الحصول على وصول إلى منصة ProdPilot.\n\nالاسم: '+name+'\nالشركة: '+company+'\nالبريد الإلكتروني: '+email+'\nالخطوط / الورش: '+(lines||'غير محدد')+'\nالسياق: '+(need||'غير محدد')+'\n\nشكرًا.';
+    body += '\n\n[réf: plateforme-ar]';
     location.href='mailto:eljayayoub5@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
   });
 })();
