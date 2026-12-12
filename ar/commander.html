@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>طلب خدمة — ProdPilot</title>
+<meta name="description" content="اطلب خدمة ProdPilot: نموذج الطلب، الدفع بالتحويل البنكي، وخطوات التسليم. الأسعار بالدرهم المغربي.">
+<link rel="canonical" href="https://eljayayoub.github.io/prodpilot/ar/commander.html">
+<link rel="alternate" hreflang="fr" href="https://eljayayoub.github.io/prodpilot/commander.html">
+<link rel="alternate" hreflang="ar" href="https://eljayayoub.github.io/prodpilot/ar/commander.html">
+<link rel="alternate" hreflang="x-default" href="https://eljayayoub.github.io/prodpilot/commander.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="طلب خدمة — ProdPilot">
+<meta property="og:description" content="نموذج طلب خدمة، دفع بالتحويل البنكي، وتسليم بعد التحقق من التحويل.">
+<meta property="og:url" content="https://eljayayoub.github.io/prodpilot/ar/commander.html">
+<meta property="og:locale" content="ar_MA">
+<meta name="theme-color" content="#D71920">
+<link rel="icon" href="../assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/order.js" defer></script>
+</head>
+<body class="has-mobile-cta">
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="ProdPilot">
+      <img src="../assets/img/logo-mark.svg" alt="" width="38" height="38">
+      <span class="brand-word">Prod<span>Pilot</span></span>
+    </a>
+    <nav class="main-nav" aria-label="التنقل">
+      <a href="../plateforme.html">المنصة</a>
+      <a href="../index.html#modules">الوحدات</a>
+      <a href="../outil-trs.html">الحاسبات</a>
+      <a href="../dashboard.html?lang=ar">عرض تجريبي</a>
+      <a href="../index.html#tarifs">الأسعار</a>
+      <a href="../articles.html">الموارد</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button class="lang-button" type="button" data-lang-toggle aria-expanded="false" aria-label="العربية">AR <span aria-hidden="true">▾</span></button>
+        <div class="lang-menu" data-lang-menu>
+          <a href="../commander.html" lang="fr" hreflang="fr">Français</a>
+          <a href="../en/order.html" lang="en" hreflang="en">English</a>
+          <a class="is-active" href="commander.html" lang="ar" hreflang="ar">العربية</a>
+        </div>
+      </div>
+      <a class="btn btn-ghost btn-sm hide-sm" href="../dashboard.html?lang=ar">تسجيل الدخول</a>
+      <a class="btn btn-primary btn-sm" href="../plateforme.html#acces">تجربة مجانية</a>
+      <button class="nav-toggle" type="button" data-menu-toggle aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav" data-mobile-nav>
+    <a href="../plateforme.html">المنصة</a>
+    <a href="../index.html#modules">الوحدات</a>
+    <a href="../outil-trs.html">الحاسبات</a>
+    <a href="../dashboard.html?lang=ar">عرض تجريبي</a>
+    <a href="../index.html#tarifs">الأسعار</a>
+    <a href="../articles.html">الموارد</a>
+    <div class="mobile-actions">
+      <a class="btn btn-outline btn-sm" href="../dashboard.html?lang=ar">تسجيل الدخول</a>
+      <a class="btn btn-primary btn-sm" href="../plateforme.html#acces">تجربة مجانية</a>
+    </div>
+  </div>
+</header>
+
+<section class="service-hero">
+  <div class="container">
+    <div class="eyebrow">طلب</div>
+    <h1>اطلب خدمة.</h1>
+    <p class="lead" style="max-width:800px">صف حاجتك. تصلك رسالة تأكيد برقم طلب ومعطيات التحويل البنكي، ثم تُسلَّم الملفات أو الجدول الزمني بعد التحقق من الدفع.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid-2" style="align-items:start">
+    <div class="card">
+      <h3>طلبك</h3>
+      <form class="contact order-form" id="order-form">
+        <div class="quote-grid">
+          <div><label>الاسم الكامل *</label><input name="nom" required></div>
+          <div><label>الشركة</label><input name="entreprise"></div>
+          <div><label>البريد الإلكتروني *</label><input type="email" name="email" required dir="ltr"></div>
+          <div><label>الهاتف (اختياري)</label><input name="telephone" inputmode="tel" dir="ltr"></div>
+          <div class="full"><label>الخدمة أو المنتج *</label><select name="prestation" id="prestation" required><option value="لوحة مؤشرات أداء الإنتاج KPI" data-price="1900">لوحة مؤشرات أداء الإنتاج KPI — 1 900 MAD</option><option value="لوحة OEE / TRS" data-price="2500">لوحة OEE / TRS — 2 500 MAD</option><option value="أتمتة تقارير الإنتاج" data-price="1200">أتمتة تقارير الإنتاج — 1 200 MAD</option><option value="نظام تتبع التوقفات" data-price="1900">نظام تتبع التوقفات — 1 900 MAD</option><option value="نظام FTQ وPPM" data-price="1500">نظام FTQ وPPM — 1 500 MAD</option><option value="نماذج تدقيق 5S" data-price="900">نماذج تدقيق 5S — 900 MAD</option><option value="أدوات تخطيط ومتابعة الإنتاج" data-price="1500">أدوات تخطيط ومتابعة الإنتاج — 1 500 MAD</option><option value="أدوات إدارة الإنتاج بلغة Python" data-price="2900">أدوات إدارة الإنتاج بلغة Python — 2 900 MAD</option><option value="حزمة قيادة الإنتاج" data-price="349">حزمة قيادة الإنتاج — 349 MAD</option><option value="حزمة 5S وتدقيق الورشة" data-price="199">حزمة 5S وتدقيق الورشة — 199 MAD</option><option value="12 وثيقة إنتاج" data-price="249">12 وثيقة إنتاج — 249 MAD</option><option value="قيادة إنتاج مؤسسة صغيرة" data-price="149">قيادة إنتاج مؤسسة صغيرة — 149 MAD</option><option value="تشخيص البيانات" data-price="990">تشخيص البيانات — 990 MAD</option><option value="حاجة أخرى" data-price="">حاجة أخرى (بعرض سعر)</option></select></div>
+          <div><label>المبلغ (MAD) *</label><input name="montant" id="montant" required inputmode="numeric" dir="ltr"></div>
+          <div><label>لغة العمل</label><select name="langue"><option>العربية</option><option>الفرنسية</option><option>الإنجليزية</option></select></div>
+          <div class="full"><label>الأجل المطلوب</label><input name="delai" placeholder="مثال: قبل نهاية الشهر"></div>
+          <div class="full"><label>السياق والحاجة *</label><textarea name="besoin" required placeholder="الورشة، المشكلة الحالية، وما تنتظره."></textarea></div>
+        </div>
+        <button class="btn btn-primary" type="submit">أرسل طلبي</button>
+        <p class="form-note small muted">يفتح النموذج تطبيق البريد برسالة جاهزة. لا تُرسل أي بيانات إلى خادم. يمكنك أيضًا الكتابة مباشرة إلى eljayayoub5@gmail.com.</p>
+      </form>
+    </div>
+    <div>
+      <div class="card" style="background:var(--sand);border:0">
+        <h3>الدفع</h3>
+        <p class="small">تحويل بنكي فقط. تُرسل المعطيات الكاملة (IBAN / RIB / SWIFT) بالبريد بعد إنشاء الطلب، مع رقم الطلب الواجب ذكره.</p>
+        <table class="pricing" style="box-shadow:none;font-size:13.5px;margin-top:12px">
+          <tr><td style="white-space:nowrap"><strong>المستفيد</strong></td><td>يُبلَّغ مع الفاتورة</td></tr>
+          <tr><td style="white-space:nowrap"><strong>البنك</strong></td><td>يُبلَّغ مع الفاتورة</td></tr>
+        </table>
+        <p class="small muted" style="margin-top:12px">لا يُؤكَّد الدفع إلا بعد التحقق من وصول المبلغ إلى الحساب.</p>
+      </div>
+      <div class="card" style="margin-top:20px">
+        <h3>بعد الإرسال</h3>
+        <ol class="small" style="margin-top:10px;padding-inline-start:18px">
+          <li>تصلك رسالة تأكيد برقم طلب PP-…</li>
+          <li>تنفّذ التحويل البنكي مع ذكر هذا الرقم كمرجع.</li>
+          <li>ترسل وصل التحويل إلى eljayayoub5@gmail.com.</li>
+          <li>أتحقق من وصول المبلغ، ثم أسلّم.</li>
+        </ol>
+        <p class="small" style="margin-top:12px"><a href="../paiement.html">صفحة الدفع الكاملة ←</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section sand">
+  <div class="container narrow">
+    <h2>قبل الطلب</h2>
+    <details class="faq"><summary>أي مبلغ أذكر؟</summary><p>السعر المعروض في صفحة الخدمة. للحاجات الخاصة اكتب «بعرض سعر» وصف الحاجة: أعود إليك بسعر ثابت.</p></details>
+    <details class="faq"><summary>هل يمكنني الطلب دون رقم طلب؟</summary><p>نعم. أرسل طلبك: أنشئ الرقم وأبلغك به. إن كنت قد دفعت، اذكر اسم شركتك كمرجع وأرفق الوصل.</p></details>
+    <details class="faq"><summary>هل تُرسل الملفات تلقائيًا؟</summary><p>لا. التسليم يدوي بعد التحقق من الدفع، عبر البريد. لا يوجد رابط عام يفتح الملفات المدفوعة.</p></details>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img src="../assets/img/logo-mark.svg" alt="" width="34" height="34"><span class="brand-word">Prod<span>Pilot</span></span></a>
+        <p>منصة الأداء الصناعي للمؤسسات الصغيرة والمتوسطة. قِس بدقة، افهم بسرعة، تصرف بسرعة.</p>
+        <p class="small">القنيطرة، المغرب<br><a href="mailto:eljayayoub5@gmail.com">eljayayoub5@gmail.com</a></p>
+      </div>
+      <div><h4>المنصة</h4><a href="../dashboard.html?lang=ar">لوحات القيادة</a><a href="../outil-trs.html">الحاسبات</a><a href="../dashboard.html?lang=ar#bi">التحليل الذكي</a><a href="../index.html#rapports">التقارير</a></div>
+      <div><h4>الحلول</h4><a href="diagnostic.html">تشخيص OEE/TRS</a><a href="../produits.html">المنتجات والملفات</a><a href="../services.html">الخدمات</a><a href="../index.html#tarifs">الأسعار</a></div>
+      <div><h4>الشركة</h4><a href="../a-propos.html">حول</a><a href="../articles.html">الموارد</a><a href="../contact.html">اتصل</a><a href="../faq.html">الأسئلة الشائعة</a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 برودبايلوت. جميع الحقوق محفوظة. · صُنع في القنيطرة، المغرب.</span>
+      <span><a href="../mentions-legales.html">الإشعارات القانونية</a> · <a href="../confidentialite.html">الخصوصية</a> · <a href="../cgv.html">الشروط</a> · <a href="../paiement.html">الدفع</a> · <a href="../design-system.html">نظام التصميم</a></span>
+      <span class="footer-lang"><a href="../diagnostic.html">FR</a><a href="../en/diagnostic.html">EN</a><a href="diagnostic.html" class="is-active">AR</a></span>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('details.faq').forEach(function(d){
+  d.addEventListener('toggle', function(){
+    if(d.open){ document.querySelectorAll('details.faq[open]').forEach(function(o){ if(o!==d) o.open=false; }); }
+  });
+});
+</script>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
