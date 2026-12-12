@@ -456,6 +456,8 @@ details.faq p{margin:14px 0 0;color:var(--muted);font-size:15px}
 
 /* ---------- Tables ---------- */
 .table-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.table-scroll>table{min-width:480px}
 table.data-table,table.pricing{width:100%;border-collapse:collapse;background:#fff;font-size:14px;min-width:620px}
 table.data-table th,table.pricing th{
   background:var(--bg-soft);color:var(--muted);text-align:start;padding:12px 16px;font-size:10.5px;
